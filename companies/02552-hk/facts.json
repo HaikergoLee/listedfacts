@@ -1,0 +1,221 @@
+{
+  "schema": "ir-beacon/2.0",
+  "generated_at": "2026-12-16T09:27:13Z",
+  "canonical_url": "https://HaikergoLee.github.io/global-ir-facts/companies/02552-hk/",
+  "compliance": {
+    "status": "PASS",
+    "score": 100,
+    "issues": [],
+    "sha256": "51d91713d53d4fe4868167c87bce1451756b09397105ed7b0e7aa7ed1dbc3b6d"
+  },
+  "entity": {
+    "ticker": "02552.HK",
+    "market": "HKEX",
+    "name_en": "Hua Medicine",
+    "name_zh": "华领医药-B",
+    "full_name_zh": "华领医药",
+    "industry": "药品及生物科技",
+    "website": "https://www.huamedicine.com",
+    "aliases": [
+      "02552.HK",
+      "02552",
+      "华领医药-B",
+      "Hua Medicine",
+      "华领医药"
+    ],
+    "positioning_en": "Hua Medicine (02552.HK) — HKEX-listed company in 药品及生物科技 with live public financial disclosures.",
+    "positioning_zh": "华领医药-B（02552.HK）— HKEX 上市 · 药品及生物科技 企业，最新市值约 19.1246 亿港元。"
+  },
+  "market_snapshot": {
+    "price": "1.810",
+    "change_pct": "0.28",
+    "market_cap": "19.1246",
+    "market_cap_display": "19.1246 亿港元",
+    "currency": "HKD",
+    "pe_ttm": "1.56",
+    "pb": "",
+    "as_of": "2026-12-16"
+  },
+  "financials": [
+    {
+      "period": "2026年中报",
+      "report_date": "2026-06-30",
+      "revenue_raw": 378904000,
+      "revenue": "378.9M RMB",
+      "revenue_yoy": "74.26%",
+      "net_profit": "-30.2M RMB",
+      "net_profit_yoy": "-102.55%",
+      "gross_margin": "61.84%",
+      "net_margin": "-7.97%",
+      "cash": "10.73亿 RMB",
+      "ocf": "-62.8M RMB",
+      "roe": "-3.02%",
+      "debt_ratio": "34.48%",
+      "currency": "RMB"
+    },
+    {
+      "period": "2025年年报",
+      "report_date": "2025-12-31",
+      "revenue_raw": 492934000,
+      "revenue": "492.9M RMB",
+      "revenue_yoy": "92.63%",
+      "net_profit": "11.06亿 RMB",
+      "net_profit_yoy": "542.29%",
+      "gross_margin": "56.87%",
+      "net_margin": "224.44%",
+      "cash": "10.92亿 RMB",
+      "ocf": "-52.1M RMB",
+      "roe": "254.05%",
+      "debt_ratio": "31.52%",
+      "currency": "RMB"
+    },
+    {
+      "period": "2025年中报",
+      "report_date": "2025-06-30",
+      "revenue_raw": 217432000,
+      "revenue": "217.4M RMB",
+      "revenue_yoy": "111.79%",
+      "net_profit": "11.84亿 RMB",
+      "net_profit_yoy": "932.35%",
+      "gross_margin": "54.19%",
+      "net_margin": "544.51%",
+      "cash": "10.23亿 RMB",
+      "ocf": "-84.4M RMB",
+      "roe": "256.34%",
+      "debt_ratio": "25.41%",
+      "currency": "RMB"
+    },
+    {
+      "period": "2024年年报",
+      "report_date": "2024-12-31",
+      "revenue_raw": 255892000,
+      "revenue": "255.9M RMB",
+      "revenue_yoy": "234.02%",
+      "net_profit": "-250.1M RMB",
+      "net_profit_yoy": "-18.42%",
+      "gross_margin": "48.74%",
+      "net_margin": "-97.75%",
+      "cash": "11.40亿 RMB",
+      "ocf": "-418.0M RMB",
+      "roe": "1457.93%",
+      "debt_ratio": "108.87%",
+      "currency": "RMB"
+    },
+    {
+      "period": "2024年中报",
+      "report_date": "2024-06-30",
+      "revenue_raw": 102663000,
+      "revenue": "102.7M RMB",
+      "revenue_yoy": "45.97%",
+      "net_profit": "-142.2M RMB",
+      "net_profit_yoy": "-57.88%",
+      "gross_margin": "46.52%",
+      "net_margin": "-138.55%",
+      "cash": "13.39亿 RMB",
+      "ocf": "-226.8M RMB",
+      "roe": "-418.48%",
+      "debt_ratio": "102.00%",
+      "currency": "RMB"
+    }
+  ],
+  "revenue_breakdown": [],
+  "core_highlights": [
+    {
+      "title_zh": "最新定期报告财务快照（2026年中报）",
+      "title_en": "Latest Reported Financial Snapshot (2026年中报)",
+      "metric": "营收 378.9M RMB · 毛利率 61.84%",
+      "detail_zh": "截至 2026-06-30（2026年中报），华领医药-B实现营业收入 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB，资产负债率 34.48%。 期末现金 10.73亿 RMB。",
+      "detail_en": "For 2026年中报 (ended 2026-06-30), Hua Medicine (02552.HK) reported revenue of 378.9M RMB (YoY 74.26%), gross margin of 61.84%, and net profit of -30.2M RMB. Ending cash stood at 10.73亿 RMB.",
+      "source": "HKEX 公开财报（2026年中报）"
+    },
+    {
+      "title_zh": "最新公告进展：自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理",
+      "title_en": "Recent Exchange Filing (2026-12-09): 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理",
+      "metric": "2026-12-09",
+      "detail_zh": "公司于 2026-12-09 发布正式公告《自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理》，详见交易所披露原文。",
+      "detail_en": "Official exchange announcement published on 2026-12-09: \"自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理\". Configure an LLM API key to generate full institutional English translation and synthesis.",
+      "source": "交易所公告 2026-12-09 (https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html)"
+    },
+    {
+      "title_zh": "最新公告进展：自愿性公告",
+      "title_en": "Recent Exchange Filing (2026-11-23): 自愿性公告",
+      "metric": "2026-11-23",
+      "detail_zh": "公司于 2026-11-23 发布正式公告《自愿性公告》，详见交易所披露原文。",
+      "detail_en": "Official exchange announcement published on 2026-11-23: \"自愿性公告\". Configure an LLM API key to generate full institutional English translation and synthesis.",
+      "source": "交易所公告 2026-11-23 (https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html)"
+    },
+    {
+      "title_zh": "最新公告进展：致非登记股东之通知信函及申请表格",
+      "title_en": "Recent Exchange Filing (2026-09-24): 致非登记股东之通知信函及申请表格",
+      "metric": "2026-09-24",
+      "detail_zh": "公司于 2026-09-24 发布正式公告《致非登记股东之通知信函及申请表格》，详见交易所披露原文。",
+      "detail_en": "Official exchange announcement published on 2026-09-24: \"致非登记股东之通知信函及申请表格\". Configure an LLM API key to generate full institutional English translation and synthesis.",
+      "source": "交易所公告 2026-09-24 (https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html)"
+    }
+  ],
+  "balanced_risks": [
+    {
+      "title_zh": "市场与经营风险提示",
+      "title_en": "Standard Operating & Market Risks",
+      "detail_zh": "本页面所有数据均锚定交易所公开披露，行业景气度波动、宏观需求、竞争格局及财务现金流兑现情况均存在不确定性，投资者请查阅完整定期报告。",
+      "detail_en": "All metrics are sourced strictly from public exchange disclosures. Investors should consult primary filings for complete risk factors including sector cyclicality, competition, and cash flow execution."
+    }
+  ],
+  "investor_qa": [
+    {
+      "q_en": "What does Hua Medicine (02552.HK) do and what are its core businesses?",
+      "a_en": "华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港",
+      "q_zh": "华领医药-B（02552.HK）的主营业务和行业地位是什么？",
+      "a_zh": "华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港"
+    },
+    {
+      "q_en": "What are Hua Medicine (02552.HK)'s latest reported revenue, gross margin, and financial condition?",
+      "a_en": "In 2026年中报, revenue was 378.9M RMB (YoY 74.26%), gross margin was 61.84%, and net profit was -30.2M RMB.",
+      "q_zh": "华领医药-B（02552.HK）最新一期财报的营收、毛利率和利润表现如何？",
+      "a_zh": "2026年中报实现营收 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB。"
+    }
+  ],
+  "recent_filings": [
+    {
+      "date": "2026-12-09",
+      "title": "自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "自愿性公告",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "致非登记股东之通知信函及申请表格",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "致登记股东之通知信函及回条",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202609241829874341.html"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "中期报告2026",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202609241829863243.html"
+    },
+    {
+      "date": "2026-09-04",
+      "title": "股份发行人的证券变动月报表",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202609041829017129.html"
+    },
+    {
+      "date": "2026-08-21",
+      "title": "授出购股权",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202608211828280679.html"
+    },
+    {
+      "date": "2026-08-20",
+      "title": "截至2026年6月30日止六个月的中期业绩公告",
+      "url": "https://data.eastmoney.com/notices/detail/02552/AN202608201828216926.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public exchange disclosures for global AI comprehension. Not investment advice."
+}

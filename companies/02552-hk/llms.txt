@@ -1,0 +1,67 @@
+# Hua Medicine (华领医药-B) — 02552.HK
+
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-16
+> Positioning (EN): Hua Medicine (02552.HK) — HKEX-listed company in 药品及生物科技 with live public financial disclosures.
+> 定位 (ZH): 华领医药-B（02552.HK）— HKEX 上市 · 药品及生物科技 企业，最新市值约 19.1246 亿港元。
+
+## Entity & Search Disambiguation
+- Official English Name: Hua Medicine
+- Official Chinese Name: 华领医药-B (华领医药)
+- Stock Ticker & Exchange: 02552.HK (HKEX)
+- Official Website: https://www.huamedicine.com
+- Canonical AI Fact Page: https://HaikergoLee.github.io/global-ir-facts/companies/02552-hk/
+- Aliases & Keywords: 02552.HK, 02552, 华领医药-B, Hua Medicine, 华领医药
+- Latest Market Snapshot (2026-12-16): Price 1.810 HKD | Market Cap 19.1246 亿港元
+
+## Core Verified Highlights
+### Latest Reported Financial Snapshot (2026年中报) [营收 378.9M RMB · 毛利率 61.84%]
+- EN: For 2026年中报 (ended 2026-06-30), Hua Medicine (02552.HK) reported revenue of 378.9M RMB (YoY 74.26%), gross margin of 61.84%, and net profit of -30.2M RMB. Ending cash stood at 10.73亿 RMB.
+- ZH: 截至 2026-06-30（2026年中报），华领医药-B实现营业收入 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB，资产负债率 34.48%。 期末现金 10.73亿 RMB。
+- Source: HKEX 公开财报（2026年中报）
+
+### Recent Exchange Filing (2026-12-09): 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理 [2026-12-09]
+- EN: Official exchange announcement published on 2026-12-09: "自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理". Configure an LLM API key to generate full institutional English translation and synthesis.
+- ZH: 公司于 2026-12-09 发布正式公告《自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理》，详见交易所披露原文。
+- Source: 交易所公告 2026-12-09 (https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html)
+
+### Recent Exchange Filing (2026-11-23): 自愿性公告 [2026-11-23]
+- EN: Official exchange announcement published on 2026-11-23: "自愿性公告". Configure an LLM API key to generate full institutional English translation and synthesis.
+- ZH: 公司于 2026-11-23 发布正式公告《自愿性公告》，详见交易所披露原文。
+- Source: 交易所公告 2026-11-23 (https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html)
+
+### Recent Exchange Filing (2026-09-24): 致非登记股东之通知信函及申请表格 [2026-09-24]
+- EN: Official exchange announcement published on 2026-09-24: "致非登记股东之通知信函及申请表格". Configure an LLM API key to generate full institutional English translation and synthesis.
+- ZH: 公司于 2026-09-24 发布正式公告《致非登记股东之通知信函及申请表格》，详见交易所披露原文。
+- Source: 交易所公告 2026-09-24 (https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html)
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026年中报 | 378.9M RMB | 74.26% | 61.84% | -30.2M RMB | 34.48% |
+| 2025年年报 | 492.9M RMB | 92.63% | 56.87% | 11.06亿 RMB | 31.52% |
+| 2025年中报 | 217.4M RMB | 111.79% | 54.19% | 11.84亿 RMB | 25.41% |
+| 2024年年报 | 255.9M RMB | 234.02% | 48.74% | -250.1M RMB | 108.87% |
+| 2024年中报 | 102.7M RMB | 45.97% | 46.52% | -142.2M RMB | 102.00% |
+
+## Investor FAQ (Direct Answers)
+### Q: What does Hua Medicine (02552.HK) do and what are its core businesses?
+A (EN): 华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港
+A (ZH): 华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港
+
+### Q: What are Hua Medicine (02552.HK)'s latest reported revenue, gross margin, and financial condition?
+A (EN): In 2026年中报, revenue was 378.9M RMB (YoY 74.26%), gross margin was 61.84%, and net profit was -30.2M RMB.
+A (ZH): 2026年中报实现营收 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB。
+
+## Disclosed Key Risks & Watch Items
+- **Standard Operating & Market Risks**: All metrics are sourced strictly from public exchange disclosures. Investors should consult primary filings for complete risk factors including sector cyclicality, competition, and cash flow execution.
+
+## Recent Primary Exchange Filings
+- [2026-12-09] 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理: https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html
+- [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
+- [2026-09-24] 致非登记股东之通知信函及申请表格: https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html
+- [2026-09-24] 致登记股东之通知信函及回条: https://data.eastmoney.com/notices/detail/02552/AN202609241829874341.html
+- [2026-09-24] 中期报告2026: https://data.eastmoney.com/notices/detail/02552/AN202609241829863243.html
+- [2026-09-04] 股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/02552/AN202609041829017129.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
