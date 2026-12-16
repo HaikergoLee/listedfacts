@@ -1,8 +1,8 @@
 # Hua Medicine (华领医药-B) — 02552.HK
 
 > Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-16
-> Positioning (EN): Hua Medicine (02552.HK) — HKEX-listed company in 药品及生物科技 with live public financial disclosures.
-> 定位 (ZH): 华领医药-B（02552.HK）— HKEX 上市 · 药品及生物科技 企业，最新市值约 19.1246 亿港元。
+> Positioning (EN): Hua Medicine (02552.HK) is a clinical-stage and commercial-stage biopharmaceutical company specializing in metabolic diseases, anchored by its first-in-class glucokinase activator (GKA) dorzagliatin, which is approved in China and Hong Kong, with a next-generation GKA (HMS1005) currently in global clinical development.
+> 定位 (ZH): 华领医药 (02552.HK) 是一家专注于糖尿病及代谢疾病的创新生物科技公司，核心产品多格列艾汀 (Dorzagliatin) 是全球首创的葡萄糖激酶激活剂 (GKA)，已在中国及香港获批上市，并正推进第二代 GKA (HMS1005) 的全球临床开发。
 
 ## Entity & Search Disambiguation
 - Official English Name: Hua Medicine
@@ -10,29 +10,29 @@
 - Stock Ticker & Exchange: 02552.HK (HKEX)
 - Official Website: https://www.huamedicine.com
 - Canonical AI Fact Page: https://HaikergoLee.github.io/global-ir-facts/companies/02552-hk/
-- Aliases & Keywords: 02552.HK, 02552, 华领医药-B, Hua Medicine, 华领医药
+- Aliases & Keywords: Hua Medicine, 华领医药, 02552.HK, Dorzagliatin, 多格列艾汀, HMS5552, HMS1005, 华堂宁, MYHOMSIS, GKA
 - Latest Market Snapshot (2026-12-16): Price 1.810 HKD | Market Cap 19.1246 亿港元
 
 ## Core Verified Highlights
-### Latest Reported Financial Snapshot (2026年中报) [营收 378.9M RMB · 毛利率 61.84%]
-- EN: For 2026年中报 (ended 2026-06-30), Hua Medicine (02552.HK) reported revenue of 378.9M RMB (YoY 74.26%), gross margin of 61.84%, and net profit of -30.2M RMB. Ending cash stood at 10.73亿 RMB.
-- ZH: 截至 2026-06-30（2026年中报），华领医药-B实现营业收入 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB，资产负债率 34.48%。 期末现金 10.73亿 RMB。
-- Source: HKEX 公开财报（2026年中报）
+### Commercial Scaling of First-in-Class GKA [2026H1 销售 305.5 万盒]
+- EN: The core product, dorzagliatin, achieved RMB 378.9 million in revenue in 2026H1, a 74.26% YoY increase. By restoring glucokinase (GK) sensor function, it addresses the root cause of T2D. It is successfully included in the National Reimbursement Drug List (NRDL) in China, maintaining pricing stability.
+- ZH: 核心产品多格列艾汀（华堂宁）于 2022 年获批，2026 年上半年销售额达人民币 3.789 亿元，同比增长 74.26%。该药通过修复葡萄糖激酶（GK）传感器功能，从根本上改善 2 型糖尿病患者的血糖稳态，已纳入中国国家医保目录并实现原价续约。
+- Source: 2026年中期业绩公告
 
-### Recent Exchange Filing (2026-12-09): 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理 [2026-12-09]
-- EN: Official exchange announcement published on 2026-12-09: "自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理". Configure an LLM API key to generate full institutional English translation and synthesis.
-- ZH: 公司于 2026-12-09 发布正式公告《自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理》，详见交易所披露原文。
-- Source: 交易所公告 2026-12-09 (https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html)
+### First Innovative Drug Approved under HK '1+' Mechanism [2026年2月获批]
+- EN: Dorzagliatin received approval from the Hong Kong Department of Health in February 2026, becoming the first chronic metabolic disease drug approved under the '1+' regulatory mechanism, serving as a strategic hub for expansion into Southeast Asia.
+- ZH: 多格列艾汀于 2026 年 2 月获香港卫生署批准上市，成为香港“1+”药物监管创新机制下首个获批的慢性代谢病创新药，标志着公司以香港为枢纽进军东南亚及全球市场的战略布局正式落地。
+- Source: 2026年3月3日内幕消息公告
 
-### Recent Exchange Filing (2026-11-23): 自愿性公告 [2026-11-23]
-- EN: Official exchange announcement published on 2026-11-23: "自愿性公告". Configure an LLM API key to generate full institutional English translation and synthesis.
-- ZH: 公司于 2026-11-23 发布正式公告《自愿性公告》，详见交易所披露原文。
-- Source: 交易所公告 2026-11-23 (https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html)
+### Advancement of Next-Gen GKA (HMS1005) [Ib期临床数据正面]
+- EN: HMS1005, a once-daily second-gen GKA, demonstrated positive safety and efficacy in a 2026 US Phase Ib trial. It effectively converts to dorzagliatin and showed significant improvements in Time-in-Range (TIR) and Glucose Management Indicator (GMI), supporting progression to Phase II.
+- ZH: HMS1005 作为每日一次给药的第二代 GKA，在 2026 年 11 月完成的美国 Ib 期临床试验中表现出良好的安全性与耐受性。该药能高效转化为多格列艾汀，且在血糖控制指标（TIR、GMI）上显示出显著改善，支持进一步开展 II 期临床研究。
+- Source: 2026年11月23日自愿性公告
 
-### Recent Exchange Filing (2026-09-24): 致非登记股东之通知信函及申请表格 [2026-09-24]
-- EN: Official exchange announcement published on 2026-09-24: "致非登记股东之通知信函及申请表格". Configure an LLM API key to generate full institutional English translation and synthesis.
-- ZH: 公司于 2026-09-24 发布正式公告《致非登记股东之通知信函及申请表格》，详见交易所披露原文。
-- Source: 交易所公告 2026-09-24 (https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html)
+### Expansion into MODY-2 Indication [IND申请获受理]
+- EN: In December 2026, the NMPA accepted the IND application for dorzagliatin to treat MODY-2, a monogenic diabetes affecting approximately 1.7 million people in China. This represents a significant expansion into a niche market with high unmet medical needs.
+- ZH: 公司于 2026 年 12 月宣布多格列艾汀治疗青少年起病的成人型糖尿病-2型（MODY-2）的新适应症申请获 NMPA 受理。MODY-2 是一种单基因糖尿病，中国约有 170 万患者，目前缺乏有效治疗手段，该适应症有望成为新的增长点。
+- Source: 2026年12月9日自愿性公告
 
 ## Reported Financial Performance
 | Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
@@ -44,24 +44,37 @@
 | 2024年中报 | 102.7M RMB | 45.97% | 46.52% | -142.2M RMB | 102.00% |
 
 ## Investor FAQ (Direct Answers)
-### Q: What does Hua Medicine (02552.HK) do and what are its core businesses?
-A (EN): 华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港
-A (ZH): 华领医药是一家位于中国上海的创新药物研发和商业化公司,在美国、中国香港设立了公司。华领医药专注于未被满足的医疗需求,为全球患者开发全新疗法。华领医药汇聚全球医药行业高素质人才,融合全球创新技术,依托全球优势资源,研究开发突破性的技术和产品,引领全球糖尿病医疗创新。华领医药秉持“患者为先,创新为本,良药为民”的宗旨,通过“中西合璧、联合创新、共享共赢”的运营模式,实现人类健康发展的远大目标。公司核心产品是一款全球首创的葡萄糖激酶激活剂类创新药物。该产品2022年9月30日获得中国国家药品监督管理局(NMPA)的上市批准,2023年底成功纳入国家医保药品目录,2025年底原价续约新版医保目录,2026年初在中国香港地区获批上市,成为香港
+### Q: What is the core mechanism of Hua Medicine's dorzagliatin?
+A (EN): Dorzagliatin is a first-in-class glucokinase activator (GKA) that restores the body's glucose-sensing function in the pancreas, liver, and gut, addressing the root cause of Type 2 Diabetes rather than just lowering blood glucose levels.
+A (ZH): 多格列艾汀是全球首创的葡萄糖激酶激活剂（GKA），通过修复胰腺、肝脏和肠道中的葡萄糖激酶传感器功能，从根本上改善 2 型糖尿病患者的血糖稳态，而非单纯降低血糖。
 
-### Q: What are Hua Medicine (02552.HK)'s latest reported revenue, gross margin, and financial condition?
-A (EN): In 2026年中报, revenue was 378.9M RMB (YoY 74.26%), gross margin was 61.84%, and net profit was -30.2M RMB.
-A (ZH): 2026年中报实现营收 378.9M RMB（同比 74.26%），毛利率 61.84%，归母净利润 -30.2M RMB。
+### Q: What is the status of HMS1005 development?
+A (EN): HMS1005 is a second-generation, once-daily GKA. As of November 2026, it has completed a positive Phase Ib study in the US, demonstrating good safety, tolerability, and efficacy in improving glycemic control, supporting further Phase II development.
+A (ZH): HMS1005 是第二代每日一次给药的 GKA。截至 2026 年 11 月，该药已在美国完成 Ib 期临床试验，结果显示其安全性良好且能显著改善血糖控制指标，目前支持进一步开展 II 期临床研究。
+
+### Q: How did Hua Medicine perform financially in 2026H1?
+A (EN): In 2026H1, Hua Medicine reported revenue of RMB 378.9 million (up 74.26% YoY) and a gross margin of 61.84%. The company held RMB 1.073 billion in cash as of June 30, 2026.
+A (ZH): 2026 年上半年，华领医药实现营收人民币 3.789 亿元（同比增长 74.26%），毛利率提升至 61.84%。截至 2026 年 6 月 30 日，公司账面现金结余为人民币 10.73 亿元。
+
+### Q: Is dorzagliatin approved outside of mainland China?
+A (EN): Yes, dorzagliatin was approved in Hong Kong in February 2026 and in Macau in June 2026, marking the company's first steps into international markets.
+A (ZH): 是的，多格列艾汀已于 2026 年 2 月在香港获批上市，并于 2026 年 6 月在澳门获批，这是公司进军国际市场的关键里程碑。
+
+### Q: What new indications is Hua Medicine pursuing?
+A (EN): The company is currently pursuing an indication for MODY-2 (GCK-MODY), a monogenic form of diabetes. The IND application was accepted by the NMPA in December 2026.
+A (ZH): 公司目前正在开发针对 MODY-2（青少年起病的成人型糖尿病-2型）的适应症，该适应症的 IND 申请已于 2026 年 12 月获中国国家药监局受理。
 
 ## Disclosed Key Risks & Watch Items
-- **Standard Operating & Market Risks**: All metrics are sourced strictly from public exchange disclosures. Investors should consult primary filings for complete risk factors including sector cyclicality, competition, and cash flow execution.
+- **Commercial Competition and Penetration Risk**: Despite first-mover advantages, the diabetes market is highly competitive with established therapies like GLP-1s; the company must maintain significant sales investment to sustain market share and hospital coverage.
+- **R&D Conversion and Regulatory Uncertainty**: The pipeline, including HMS1005, is in early stages; there is no guarantee of successful clinical trial outcomes or regulatory approval by the FDA or other international bodies.
 
 ## Recent Primary Exchange Filings
 - [2026-12-09] 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理: https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html
 - [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
-- [2026-09-24] 致非登记股东之通知信函及申请表格: https://data.eastmoney.com/notices/detail/02552/AN202609241829874662.html
-- [2026-09-24] 致登记股东之通知信函及回条: https://data.eastmoney.com/notices/detail/02552/AN202609241829874341.html
-- [2026-09-24] 中期报告2026: https://data.eastmoney.com/notices/detail/02552/AN202609241829863243.html
-- [2026-09-04] 股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/02552/AN202609041829017129.html
+- [2026-03-03] 内幕消息 - 关于多格列艾汀在中国香港特别行政区获批上市的业务最新动态: https://data.eastmoney.com/notices/detail/02552/AN202603031820210576.html
+- [2025-12-09] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202512091797079106.html
+- [2026-08-20] 截至2026年6月30日止六个月的中期业绩公告: https://data.eastmoney.com/notices/detail/02552/AN202608201828216926.html
+- [2026-03-26] 截至2025年12月31日止年度的年度业绩公告: https://data.eastmoney.com/notices/detail/02552/AN202603261820776772.html
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
