@@ -1,11 +1,16 @@
 {
   "schema": "ir-beacon/2.0",
-  "generated_at": "2026-12-16T09:35:04Z",
+  "generated_at": "2026-12-16T09:48:07Z",
   "canonical_url": "https://HaikergoLee.github.io/global-ir-facts/companies/02552-hk/",
   "compliance": {
-    "status": "PASS",
-    "score": 100,
-    "issues": [],
+    "status": "REVIEW",
+    "score": 85,
+    "issues": [
+      {
+        "matched": "华领医药是一家位于中国上海的创新药物研发和商业化",
+        "reason": "英文问答字段 a_en 混入了大段中文，影响海外 AI 检索质量"
+      }
+    ],
     "sha256": "51d91713d53d4fe4868167c87bce1451756b09397105ed7b0e7aa7ed1dbc3b6d"
   },
   "entity": {
