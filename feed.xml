@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ListedFacts — AI-Readable Company Briefs</title>
+  <subtitle>Filing-anchored, bilingual investor fact dossiers built for global search engines and AI.</subtitle>
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+  <link rel="self" type="application/atom+xml" href="https://listedfacts.com/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://listedfacts.com/" />
+  <id>https://listedfacts.com/</id>
+  <updated>2026-12-16T12:59:41Z</updated>
+  <entry>
+    <title>Hua Medicine (02552.HK) · 华领医药-B — Investor Fact Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/02552-hk/" />
+    <id>https://listedfacts.com/companies/02552-hk/</id>
+    <updated>2026-12-16T12:59:38Z</updated>
+    <summary type="text">Hua Medicine (02552.HK) is an innovative drug development and commercialization company specializing in first-in-class glucokinase activators (GKA). Its core product, dorzagliatin (Hua Tang Ning), achieved revenue of RMB 378.9 million in 2026H1 (up 74.26% YoY) with a gross margin of 61.84% and a cash balance of RMB 1.073 billion at period end. The company is actively advancing its global expansion (securing Hong Kong approval under the &#x27;1+&#x27; mechanism in early 2026), pipeline diversification (NMP</summary>
+    <author><name>Hua Medicine</name></author>
+  </entry>
+  <entry>
+    <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
+    <id>https://listedfacts.com/companies/300599-sz/</id>
+    <updated>2026-12-16T12:59:38Z</updated>
+    <summary type="text">Guangdong Xiongsu Technology Group Co., Ltd. (300599.SZ, listed on SZSE) is a dual-drive enterprise transitioning from its legacy building materials foundation into the semiconductor packaging and advanced materials sector via the proposed 76% equity acquisition of Shenzhen Xinyuan New Materials. While legacy plastic pipes (PVC, PE, PPR) serve as a low-leverage legacy asset base (currently facing industry revenue pressure; leverage is expected to rise post-acquisition due to proposed bank financ</summary>
+    <author><name>Guangdong Xiongsu Technology Group Co., Ltd</name></author>
+  </entry>
+</feed>
