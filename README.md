@@ -17,4 +17,4 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
   - Guangdong Xiongsu Technology Group Co., Ltd. (300599.SZ, listed on SZSE) is a dual-drive enterprise transitioning from its legacy building materials foundation into the semiconductor packaging and advanced materials sect
 
 ---
-*Updated 2026-12-16 via IR-Beacon. Strictly factual summaries of public exchange disclosures; not investment advice.*
+*Updated 2026-12-16 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
