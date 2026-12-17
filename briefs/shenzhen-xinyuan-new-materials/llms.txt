@@ -1,0 +1,119 @@
+# Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials
+
+> Verified bilingual profile of Shenzhen Xinyuan New Materials (founded 2022), covering its sintered silver/copper packaging products, BYD and CRRC client disclosures, pre-deal shareholders, and audited FY2025–H1 2026 financials.
+> 中文标题：深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务
+> 中文摘要：深圳芯源新材料（2022年成立）独立公开事实档案，汇总其烧结银/烧结铜产品矩阵、比亚迪与中车时代披露客户、交易前股权结构（含比亚迪8.50%、小米智造8.26%）及2025–2026H1经审计财务与现金流。
+
+- **Category**: target (TARGET PROFILE)
+- **As of**: 2026-12-17
+- **Canonical URL**: https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/
+- **Primary Company Dossier**: https://listedfacts.com/companies/300599-sz/
+- **Status**: Proposed 76% Acquisition · EGM Dec 21, 2026
+
+## Key Verified Facts
+- **Founded / Base**: Apr 12, 2022 (Shenzhen, China)
+- **Implied 100% Value**: RMB 800M (Dec 4, 2026 Deal)
+- **FY2025 Revenue**: RMB 137.99M (Audited (12M))
+- **H1 2026 Revenue**: RMB 87.20M (Audited (6M))
+- **Book Net Assets**: RMB 303.72M (Jun 30, 2026)
+- **Receivables Items**: RMB 121.28M (Jun 30, 2026)
+
+## English Brief
+
+## 1. Company Identity & Technical Background
+
+**Shenzhen Xinyuan New Materials Co., Ltd.** (深圳芯源新材料有限公司) was incorporated on **April 12, 2022** in Shenzhen, China. Its core R&D foundation draws on materials science expertise from **Harbin Institute of Technology (HIT)** (HIT Shenzhen independently lists Xinyuan as a cooperative talent-training base). Xinyuan specializes in nano-metal thermal and interconnect materials for power semiconductors (IGBT and SiC), RF/optoelectronic packaging, advanced IC packaging, and new energy vehicles (NEVs).
+
+## 2. Disclosed Product Portfolio (Public Catalog Reference)
+
+Based on public disclosures and archived supplier product specifications (manufacturer-stated values; not independent lab rankings):
+
+| Position / Category | Representative Model | Material & Stated Thermal Conductivity (k) | Stated Process Window |
+|---|---|---|---|
+| **Die Attach (Backside)** | PA-100A06A | Pressure-assisted sintered silver; ≥ 200 W/(m·K) | 250°C / 15 MPa / 5 min (Au/Ag/Cu, dry) |
+| **Small Die / RF PA** | PF-02A795A3 | Pressureless sintered silver; ≥ 100 W/(m·K) | 200°C / 60 min (1×1–3×3 mm², Au/Ag) |
+| **Module Base (System-Level)** | PA-400A05 | Pressure-assisted sintered silver; ≥ 200 W/(m·K) | 200°C / 10 MPa / 10 min (≥ 2,000 mm², wet) |
+| **Front-Side Interconnect** | PA-300A03-507A | DTC sintered copper electrode; ≥ 250 W/(m·K) | 250°C / 25 MPa / 5 min (300–400 μm Cu wire) |
+| **Copper Sintering (Cu)** | PA-700C01A / PA-600C01A | Chip-level / system-level copper; ≥ 200 W/(m·K) | 250°C/20 MPa/5 min; 220°C/7 MPa/10 min |
+
+*Note: Individual SKU revenue mix is not publicly disclosed. Manufacturer specifications should not be averaged or compared without matching test substrates, thickness, and power-cycling criteria.*
+
+## 3. Pre-Deal Ownership Structure
+
+Prior to the proposed 76% acquisition, founding team members and strategic industrial investors included:
+- **Founding Control Group (54.30% voting control):** Hu Bo (胡博) held **25.07%** directly; together with Jiang Liang (姜亮) and Yang Fan (杨帆), direct holdings totaled **42.87%**, plus **11.43%** via two partnership platforms.
+- **BYD (比亚迪):** **8.50%** (selling full stake in the transaction; supply framework reported to continue through 2027).
+- **Beijing Xiaomi Zhizao Fund (北京小米智造基金):** **8.26%** (selling full stake in the transaction).
+
+## 4. Audited Financials & Cash-Flow Bridge (RMB)
+
+| Line Item | FY 2025 (Audited) | H1 2026 (Audited) | 18M Combined / Context |
+|---|---:|---:|---|
+| **Revenue** | 137.99M | 87.20M | H1 is a 6-month period |
+| **Net Profit** | 57.99M | 26.93M | 18M combined: **84.91M** |
+| **Operating Cash Flow (OCF)** | -11.47M | +4.82M | 18M combined: **-6.66M** |
+| **OCF / Net Profit Ratio** | -19.8% | +17.9% | Key watch item post-closing |
+| **Total Receivables Items** | 103.20M | 121.28M | Includes notes & receivables financing |
+| **Book Net Assets** | — | 303.72M | Debt-to-asset ratio ~6% (IR record) |
+
+## 5. Valuation & Three-Year Commitment Summary
+
+- **100% Equity Price:** RMB 800.0M (vs. RMB 803.94M appraised value as of June 30, 2026; **+164.70%** above book net assets).
+- **76% Acquisition Price:** RMB 608.0M cash (implying **~13.8×** FY2025 audited net profit of RMB 57.99M and **~13.8×** the FY2026 commitment of RMB 58.0M on a 100% basis, excluding M&A loan interest, PPA amortization, and any excess earn-out bonus).
+- **Earnings Commitment (2026–2028):** ≥ RMB 58M (2026), ≥ RMB 122M cumulative (2026–2027), ≥ RMB 192M cumulative (2026–2028), capped at after-tax net proceeds received by committing parties.
+
+## 中文专题
+
+## 一、公司身份与技术渊源
+
+**深圳芯源新材料有限公司**成立于 **2022年4月12日**，注册位于深圳。其核心技术基于**哈尔滨工业大学（哈工大）**材料学积累（哈工大深圳公开名单亦列出“芯源新材料合作人才培养基地”）。公司专注于以纳米金属为代表的半导体高导热封装互连材料，面向功率半导体（IGBT/SiC）、新能源汽车、射频/光电封装及先进集成电路封装。
+
+## 二、公开产品矩阵（厂商公开资料口径）
+
+以下参数整理自公开资料与厂商规格表，**非独立第三方实验室排名**：
+
+| 封装位置 / 品类 | 代表型号 | 材料与标称导热率 k | 标称工艺窗口 |
+|---|---|---|---|
+| **芯片背面连接** | PA-100A06A | 有压烧结银；≥ 200 W/(m·K) | 250℃ / 15 MPa / 5 min（金/银/铜，干贴） |
+| **小芯片 / 射频 PA** | PF-02A795A3 | 无压烧结银；≥ 100 W/(m·K) | 200℃ / 60 min（1×1–3×3 mm²，金/银） |
+| **模块底部（系统级）** | PA-400A05 | 有压烧结银；≥ 200 W/(m·K) | 200℃ / 10 MPa / 10 min（≥ 2,000 mm²，湿贴） |
+| **芯片正面互连** | PA-300A03-507A | DTC 烧结铜电极；≥ 250 W/(m·K) | 250℃ / 25 MPa / 5 min（适配300–400 μm铜线） |
+| **铜替银路线** | PA-700C01A / PA-600C01A | 芯片级 / 系统级烧结铜；均 ≥ 200 W/(m·K) | 250℃/20 MPa/5 min；220℃/7 MPa/10 min |
+
+*注：各具体型号的收入占比未公开披露。*
+
+## 三、交易前核心股权结构
+
+- **创始控制团队（合计 54.30% 表决权）**：胡博直接持股 **25.07%**，与姜亮、杨帆合计直接持股 **42.87%**，经两个合伙平台间接控制 **11.43%**。
+- **比亚迪**：持股 **8.50%**（本次出售全部股权；雄塑12月9日调研称既有供货框架协议覆盖至2027年）。
+- **北京小米智造基金**：持股 **8.26%**（本次出售全部股权）。
+
+## 四、经审计财务与估值倍数（人民币）
+
+| 科目 | 2025年度（经审计） | 2026年1–6月（经审计） | 说明 |
+|---|---:|---:|---|
+| 营业收入 | 1.3799 亿元 | 8,720.28 万元 | 半年不可直接同比全年 |
+| 净利润 | 5,798.82 万元 | 2,692.66 万元 | 18个月合计 **8,491.48 万元** |
+| 经营现金流（OCF） | -1,147.46 万元 | +481.74 万元 | 18个月合计 **-665.72 万元** |
+| 净利转 OCF 比例 | -19.8% | +17.9% | 交割后重点验证指标 |
+| 应收类项目合计 | 1.0320 亿元 | 1.2128 亿元 | 含票据、应收款项融资等 |
+| 净资产 | — | 3.0372 亿元 | 资产负债率约 **6%** |
+
+- **估值参考**：100% 定价 **8.00 亿元** ÷ 2025 年经审计净利 5,798.82 万元 ≈ **13.8 倍**；对应 2026 年 5,800 万元承诺净利 ≈ **13.8 倍**（尚未计入并购贷款利息、PPA 摊销与超额奖励）。
+
+## Key Q&A
+### Q: Is Shenzhen Xinyuan New Materials a publicly traded company?
+No. Shenzhen Xinyuan New Materials Co., Ltd. is a privately held company founded on April 12, 2022. On December 4, 2026, SZSE-listed Guangdong Xiongsu Technology Group (300599.SZ) signed a formal conditional agreement to acquire a 76% stake for RMB 608 million in cash, pending shareholder approval on December 21, 2026.
+**问：深圳芯源新材料是独立上市公司吗？** 不是。深圳芯源新材料成立于2022年4月12日，目前为非上市企业。2026年12月4日，深交所创业板上市公司雄塑科技（300599.SZ）签署正式附条件协议，拟以现金6.08亿元收购其76%股权，尚待12月21日临时股东会表决。
+
+### Q: Does Xinyuan's 'over 90%' statement mean 90% global sintered silver market share?
+No. In Xiongsu's December 9, 2026 IR record, management stated Xinyuan's sintered silver series covers over 90% of downstream power module packaging plant customers (customer coverage, not global market share). Earlier May 2025 company self-description separately referred to over 90% share specifically for DTC sintered copper electrodes without publishing independent third-party denominator statistics.
+**问：管理层提到的「超过90%」是指全球烧结银90%的市场份额吗？** 不是。2026年12月9日调研记录中「覆盖超90%」指的是下游功率模块封装厂客户覆盖率（管理层口径），并非独立统计的全球烧结银市场份额；另公司2025年5月官网自述将「超90%」限定于DTC烧结铜电极，但未提供第三方统计分母。
+
+## Primary Sources
+- [2026-12-05] 雄塑科技：关于现金收购深圳芯源新材料76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+- [2026-12-05] 雄塑科技：深圳芯源新材料2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
+- [2026-12-05] 雄塑科技：深圳芯源新材料股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
+- [2026-12-09] 雄塑科技：2026年12月9日投资者关系活动记录表（编号 2026-003）: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

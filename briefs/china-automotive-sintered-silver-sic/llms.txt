@@ -1,0 +1,109 @@
+# Sintered Silver for 800V SiC Power Modules: Technology, Global Leaders & China's Supply Chain
+
+> Objective technical and industry overview of why sintered silver replaces conventional solder in automotive SiC/IGBT power modules, comparing disclosed specifications from Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers.
+> 中文标题：800V SiC 功率模块用烧结银：技术原理、国际巨头与国产供应链格局
+> 中文摘要：客观梳理新能源汽车 800V SiC/IGBT 功率模块采用烧结银替代传统焊料的技术原因，并基于公开产品资料对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局与边界。
+
+- **Category**: industry (INDUSTRY EXPLAINER)
+- **As of**: 2026-12-17
+- **Canonical URL**: https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/
+- **Primary Company Dossier**: https://listedfacts.com/companies/300599-sz/
+
+## Key Verified Facts
+- **Typical Sintering Temp**: 200–280°C (Low-temp bonding)
+- **Pure Ag Melting Point**: ~961°C (High-temp operation)
+- **Typical Thermal k**: 130–250 W/m·K (vs. ~50 for SAC solder)
+- **Primary End-Market**: EV SiC / IGBT (800V traction inverters)
+
+## English Brief
+
+## 1. The Engineering Bottleneck: Why Solder Falls Short in SiC
+
+In an electric vehicle (EV) traction inverter, silicon carbide (SiC) power chips generate intense localized heat across a small die footprint while cycling rapidly between high load and idle. Conventional lead-free solder (such as Sn-Ag-Cu / SAC) faces two physical limits:
+- **Melting & creep limit:** SAC solder melts around ~217°C; running near 175°C puts the joint above 80% of its homologous melting temperature (in Kelvin), accelerating thermal fatigue and cracking.
+- **Thermal conductivity limit:** Typical solder conducts ~50–60 W/(m·K), creating a thermal bottleneck between chip and DBC/AMB ceramic substrate.
+
+**Silver sintering** solves this through solid-state atomic diffusion: micro- and nano-silver particles are bonded at **200–280°C** (with or without mechanical pressure), yielding a dense silver interconnect with a melting point approaching **~961°C** and thermal conductivity typically in the **130–250 W/(m·K)** range.
+
+## 2. Where Sintering Is Used Inside a Power Module
+
+1. **Chip Backside (Die Attach):** Bonding the SiC/IGBT die to the DBC/AMB substrate (pressure-assisted or pressureless silver paste/film).
+2. **Chip Frontside Interconnect:** Adding a sintered copper foil or electrode (e.g., Heraeus DTS, Alpha BondPad, Xinyuan DTC) so heavy copper wire or ribbon can be bonded safely to the die top surface, replacing weaker aluminum wire bonds.
+3. **Module Base (System-Level Attach):** Large-area bonding (often >2,000 mm²) between substrate and baseplate/heatsink.
+4. **Emerging Copper Sintering (Cu):** Replacing silver with copper to reduce precious-metal cost, though copper adds stricter oxidation-control (nitrogen/formic acid/vacuum) requirements.
+
+## 3. Global vs. Domestic Suppliers — Public Specification Overview
+
+The table below compiles **manufacturer-published specifications** from public datasheets and filings for reference only. *Because test substrates, sample sizes, bondline thickness, and power-cycling standards differ across vendors, these rows cannot be used as a strict performance ranking.*
+
+| Supplier | Representative Products | Focus / Disclosed Feature | Publicly Listed Parent / Status |
+|---|---|---|---|
+| **Heraeus Electronics** (Germany) | mAgic PE338 / PE340 / PE360; DTS | PE338: >200 W/(m·K), 230–280°C / 10–30 MPa / 2–5 min; PE340 bare-Cu <230°C; full DTS front-side system | Privately held (Heraeus Group) |
+| **MacDermid Alpha** (US) | Argomax 2020 / 5022; BondPad; ActiveCopper | Die-attach pastes/films (incl. bare-Cu DBC), BondPad Cu-foil + Ag-film front-side preview (Nov 2026) | Element Solutions Inc. (NYSE: ESI) |
+| **TANAKA** (Japan) | TS-985 / TS-987 series | Hybrid & pressureless sintering (k=130–240 W/m·K) emphasizing lower stress for large/mismatched dies | Privately held (TANAKA) |
+| **Shenzhen Xinyuan** (China) | PA-100 / PF-02 / PA-400 / DTC / PA-700C | Pressure & pressureless Ag, DTC front-side Cu, Cu sintering; BYD/CRRC named; management reports automotive mass production | Proposed 76% acquisition by **Xiongsu Technology (300599.SZ)** *(EGM Dec 21, 2026)* |
+| **Guangzhou Hanyuan** (China) | Pressure/pressureless Ag paste, Ag film, Cu paste | Domestic multi-product sintering catalog | Privately held |
+
+## 4. What Actually Determines Competitive Advantage
+
+In automotive power modules, buyers evaluate **total cost per qualified module** — not simply price per gram of silver paste or a single peak thermal-conductivity number:
+- Material & precious-metal cost + substrate plating savings (e.g., bare-copper compatibility)
+- Equipment throughput (sintering time, temperature, pressure, nitrogen/vacuum)
+- Production yield, rework, and long-term automotive warranty reliability
+- **Re-qualification switching cost:** Automotive-grade power-cycling and thermal-shock validation typically takes years; once qualified on a platform, incumbent suppliers enjoy high stickiness — while losing a single anchor customer creates concentration risk.
+
+## 5. Note on Remote/Future Applications
+
+While industry commentary occasionally links sintered silver to AI GPUs, HBM, or optical transceivers, **current verified public revenue disclosures** for China's domestic suppliers remain primarily anchored in **automotive and industrial power modules**. Any AI/GPU/optical adoption should be treated strictly as a prospective application until verified in audited customer or filing disclosures.
+
+## 中文专题
+
+## 一、为什么 800V SiC 功率模块需要「烧结银」？
+
+在新能源汽车电驱逆变器中，SiC 碳化硅芯片面积更小、功率密度更高、工作结温常达 **175℃ 及以上**。传统无铅锡银铜（SAC）焊料面临两大物理瓶颈：
+- **耐温与蠕变瓶颈**：SAC 焊料熔点约 **217℃**，在 175℃ 下已接近其绝对熔点的 80% 以上，频繁热循环极易产生热疲劳开裂。
+- **导热瓶颈**：传统焊料导热率通常只有 **50–60 W/(m·K)**，难以快速导走芯片热量。
+
+**烧结银（Silver Sintering）**通过微纳米银颗粒的固态原子扩散，在 **200–280℃** 的相对低温下完成连接，成型后得到耐高温的银连接层——熔点接近纯银（约 **961℃**），导热率常见于 **130–250 W/(m·K)**，大幅延长功率循环寿命。
+
+## 二、功率模块中的 4 个烧结环节
+
+1. **芯片背面（Die Attach）**：连接 SiC/IGBT 芯片与 DBC/AMB 陶瓷基板（有压或无压烧结银膏/银膜）。
+2. **芯片正面互连**：在芯片表面贴合预覆银烧结铜箔/电极（如贺利氏 DTS、Alpha BondPad、芯源 DTC），以承接更粗的铜线/铜带键合，替代传统铝线。
+3. **模块底部（系统级连接）**：基板与散热底板的大面积连接（常 > 2,000 mm²）。
+4. **铜替银演进（烧结铜）**：用铜替代银降低贵金属成本，但对防氧化气氛（氮气/甲酸/真空）与工艺控制要求更高。
+
+## 三、国际龙头 vs 国内供应商公开对比
+
+下表汇总各厂商公开规格表与公告信息，**因各家试样尺寸、层厚、基板材质与测试标准不同，不构成性能高低排名**：
+
+| 厂商 | 代表产品 | 公开特征 | 资本市场归属 / 状态 |
+|---|---|---|---|
+| **贺利氏 Heraeus**（德国） | mAgic PE338 / PE340 / PE360；DTS | PE338 导热 >200 W/(m·K)；PE340 支持裸铜 <230℃；具备完整 DTS 正面系统 | 非上市（贺利氏集团） |
+| **MacDermid Alpha**（美国） | Argomax 2020 / 5022；BondPad；ActiveCopper | 银膏/银膜全覆盖；2026年11月预告 BondPad 铜箔+银膜正面方案 | Element Solutions（NYSE: ESI） |
+| **田中贵金属 TANAKA**（日本） | TS-985 / TS-987 系列 | 无压/Hybrid 低应力体系（k=130–240），适配大尺寸失配结构 | 非上市（TANAKA） |
+| **深圳芯源新材料**（中国） | PA-100 / PF-02 / PA-400 / DTC / PA-700C | 有压/无压银、DTC 正面铜、烧结铜；披露比亚迪/中车时代；管理层称已量产上车 | **雄塑科技（300599.SZ）**拟现金收购76%股权 *（待12/21股东会表决）* |
+| **广州汉源**（中国） | 有压/无压银膏、银膜、烧结铜膏 | 国内多品类重叠供给目录 | 非上市 |
+
+## 四、真正决定护城河的指标：单模块总成本，而非单克报价
+
+下游模块厂选型时看的是**「每个合格模块的总成本」**= 材料与贵金属 + 表面镀层节省（能否裸铜烧结）+ 设备节拍/气氛能耗 + 良率返工 + 车规质保。由于车规级认证周期长、切换需重新调参验证，**已量产导入的供应商具备一定黏性**，但同时也伴随客户集中度风险。
+
+## 五、关于 AI GPU / 光模块等远期线索的边界
+
+市场讨论常将烧结银延伸至 AI GPU、HBM 或光模块散热，但截至目前公开经审计披露显示，国内厂商收入仍主要锚定**新能源汽车与工业功率模块**。在未经正式财报或公告验证前，AI/GPU/光模块应用应仅视为远期业务线索。
+
+## Key Q&A
+### Q: Why do 800V SiC power modules use sintered silver instead of conventional solder?
+Silicon carbide (SiC) MOSFETs operate at higher junction temperatures (often 175°C and above) and higher power density than traditional silicon chips. Conventional tin-silver-copper (SAC) solder melts near 217°C and typically offers thermal conductivity around 50–60 W/(m·K). Sintered silver bonds at low temperatures (~200–280°C) using nano/micro silver particles, yet forms a porous silver joint whose melting point approaches ~961°C with thermal conductivity commonly reaching 130–250 W/(m·K), substantially improving power-cycling reliability.
+**问：为什么 800V SiC 功率模块要用烧结银替代传统焊料？** SiC MOSFET 芯片结温更高（常达 175℃ 及以上）、功率密度更大。传统锡银铜焊料熔点仅约 217℃，导热率通常在 50–60 W/(m·K) 左右；而烧结银可在 200–280℃ 低温下完成烧结，成型后形成耐高温银连接层（纯银熔点约 961℃），导热率常见于 130–250 W/(m·K)，显著提升功率循环寿命与高温可靠性。
+
+### Q: Who are the major global suppliers of sintered silver materials?
+Established international suppliers include Heraeus Electronics (Germany, mAgic PE338/PE340/PE360 & DTS), MacDermid Alpha (US, Argomax & BondPad), TANAKA Precious Metals (Japan, TS-985/TS-987 hybrid/sintering series), Kyocera, and Sumitomo. In China, domestic suppliers cited in public filings and catalogs include Shenzhen Xinyuan New Materials (proposed 76% acquisition by 300599.SZ) and Guangzhou Hanyuan.
+**问：全球烧结银材料的主要供应商有哪些？** 国际老牌龙头包括德国贺利氏（Heraeus Electronics，mAgic 系列及 DTS）、美国 MacDermid Alpha（Argomax / BondPad，乐思）、日本田中贵金属（TANAKA）、京瓷（Kyocera）与住友（Sumitomo）。国内公开资料与公告提及的代表厂商包括深圳芯源新材料（雄塑科技 300599.SZ 拟收购76%股权）与广州汉源等。
+
+## Primary Sources
+- [2026-12-09] Xiongsu Technology IR Activity Record (No. 2026-003) — Competitive Landscape: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+- [2026-12-05] Xiongsu Technology Formal Acquisition Announcement: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

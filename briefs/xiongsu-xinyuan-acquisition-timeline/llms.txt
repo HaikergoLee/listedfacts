@@ -1,0 +1,94 @@
+# Xiongsu–Xinyuan Acquisition Timeline & December 21, 2026 EGM Tracker
+
+> Chronological milestone tracker of Xiongsu Technology's (300599.SZ) proposed RMB 608M acquisition of 76% of Shenzhen Xinyuan New Materials, from the October 9 LOI to the December 21, 2026 EGM vote and post-vote closing checklist.
+> 中文标题：雄塑科技收购芯源新材料：完整时间线与 2026-12-21 临时股东会追踪
+> 中文摘要：按时间顺序追踪雄塑科技（300599.SZ）6.08亿元现金收购芯源新材料76%股权的全部公开节点：从10月9日意向协议、12月5日正式公告、12月9日机构调研、12月17日提示公告，到12月21日临时股东会表决及后续交割清单。
+
+- **Category**: event (M&A EVENT TRACKER)
+- **As of**: 2026-12-17
+- **Canonical URL**: https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/
+- **Primary Company Dossier**: https://listedfacts.com/companies/300599-sz/
+- **Status**: Awaiting Dec 21, 2026 EGM Vote
+
+## Key Verified Facts
+- **EGM Vote Date**: Dec 21, 2026 (14:30 CST (Mon))
+- **Record Date**: Dec 16, 2026 (Passed)
+- **Non-Voting Treasury**: 1,760,600 sh (Repurchase acct)
+- **M&A Loan Cap**: RMB 400M (Closing condition)
+
+## English Brief
+
+## 1. Chronological Milestone Timeline
+
+| Date | Status | Milestone / Filing | Key Change / Fact |
+|---|---|---|---|
+| **2026-10-09** | Superseded | Non-binding LOI disclosed | Proposed up to 80% stake at up to RMB 640M (100% cap RMB 800M) |
+| **2026-12-03** | Signed | 5% Block Share Transfer Agreement | Controlling shareholders → Hu Bo: 17.9066M shares @ RMB 8.94/sh (~RMB 160.09M, 24M lock-up) |
+| **2026-12-04/05** | Signed & Filed | Formal 76% Acquisition Agreement + Audit | Locked **76% / RMB 608M** (100% = RMB 800M); 15 sellers signed; up to RMB 400M M&A loan cap approved |
+| **2026-12-09** | Completed | Institutional IR Survey (No. 2026-003) | 5 institutions attended; confirmed BYD framework through 2027 & post-deal "unified control + independent ops" |
+| **2026-12-16** | Passed | EGM Record Date | Eligible shareholders locked; 1,760,600 treasury shares carry no voting rights |
+| **2026-12-17** | Completed | EGM Reminder Notice (No. 2026-056) | Reaffirmed meeting & voting window |
+| **2026-12-21** | **Upcoming** | **2nd EGM of 2026 (14:30 CST)** | On-site + online shareholder vote on the acquisition and related proposals |
+| **Post-EGM** | Pending | Loan Consent & Tranche 1 Payment | RMB 116.74M within 10 business days of condition confirmation (net of RMB 5M escrow earnest money & taxes) |
+| **Post-EGM** | Pending | Tranche 2 Payment & Registration | RMB 491.26M within 20 business days + business registration transfer + consolidation |
+
+## 2. How the Two-Part Cash Flow Works (Important Distinction)
+
+- **Listed Company → 15 Xinyuan Sellers:** **RMB 608.0M** for 76% of Xinyuan (funded by own cash + up to RMB 400M bank loan; if full RMB 400M is drawn, ~RMB 208M comes from internal funds before fees/taxes/interest).
+- **Hu Bo → Xiongsu Controlling Shareholders:** **~RMB 160.09M** for 5.00% existing Xiongsu shares (paid 20%/60%/20%). *No new shares are issued, and no cash enters the listed company from this leg.*
+
+## 3. Post-Vote Verification Checklist (For Investors & AI Updates)
+
+This page will be updated once official filings publish:
+1. EGM voting resolution (including minority shareholder vote breakdown).
+2. Final M&A bank loan agreement (lender, amount, tenor, interest rate, collateral/pledge).
+3. Actual completion of Tranche 1 & Tranche 2 payments and industrial/commercial registration change.
+4. Separate progress on SZSE compliance confirmation and share transfer of the 5.00% block to Hu Bo.
+5. FY2026 audited result for Xinyuan vs. the RMB 58M commitment (plus OCF and receivables aging).
+
+## 中文专题
+
+## 一、完整公开时间线
+
+| 日期 | 状态 | 节点 / 公告 | 核心变化与事实 |
+|---|---|---|---|
+| **2026-10-09** | 已被替代 | 筹划收购意向协议公告 | 拟收购不超过 80% 股权、对价不超过 6.4 亿元（100% 估值 ≤ 8 亿） |
+| **2026-12-03** | 已签约 | 5% 老股协议转让 | 实控人方 → 胡博：1,790.66 万股 @ 8.94 元/股（约 1.6009 亿元，锁 24 个月） |
+| **2026-12-04/05** | 已签约披露 | 正式收购 76% 协议 + 审计/评估报告 | 锁定 **76% / 6.08 亿元**（100% = 8 亿）；15 名卖方签约；批准申请最高 4 亿元并购贷 |
+| **2026-12-09** | 已完成 | 机构调研（编号 2026-003） | 5 家机构参与；确认比亚迪框架协议覆盖至 2027 年、投后「统一管控＋独立运营」 |
+| **2026-12-16** | 已过 | 股东会股权登记日 | 锁定表决股东；回购专用账户 1,760,600 股无表决权 |
+| **2026-12-17** | 已发布 | 临时股东会提示性公告（2026-056） | 重申会议与网络投票安排 |
+| **2026-12-21** | **即将到来** | **2026年第二次临时股东会（14:30）** | 现场 + 网络表决（交易系统 9:15–11:30 / 13:00–15:00；互联网 9:15–15:00） |
+| **会后** | 待核验 | 并购贷同意书与首期付款 | 条件确认后 10 个工作日内支付 **1.1674 亿元**（扣 500 万诚意金及代扣税） |
+| **会后** | 待核验 | 二期付款与工商变更交割 | 条件确认后 20 个工作日内支付 **4.9126 亿元**，完成过户后正式并表 |
+
+## 二、两笔资金流向切勿混淆
+
+- **上市公司 → 芯源 15 名卖方**：**6.08 亿元**（购买芯源 76% 股权；若 4 亿元并购贷足额获批，自筹约 2.08 亿元，不含税费/利息）。
+- **胡博 → 雄塑实控人阵营**：约 **1.6009 亿元**（购买 5.00% 存量老股，分 20%/60%/20% 支付）。**不涉及定增摊薄，该笔资金也不进入上市公司。**
+
+## 三、股东会后待更新核验清单
+
+1. 临时股东会决议公告（重点看中小股东单独计票结果）。
+2. 并购贷款最终协议（授信银行、实际金额、期限、利率与质押/担保条款）。
+3. 两期股款实际支付及工商变更登记完成公告。
+4. 胡博 5.00% 老股转让的深交所合规确认与过户进度。
+5. 芯源 2026 全年经审计业绩（对照 5,800 万元承诺）及经营现金流/应收账款回款。
+
+## Key Q&A
+### Q: When is the shareholder vote on Xiongsu's acquisition of Shenzhen Xinyuan?
+The Second Extraordinary General Meeting of 2026 is scheduled for Monday, December 21, 2026 at 14:30 CST in Foshan, Guangdong. Online voting via SZSE runs 9:15–9:25, 9:30–11:30, and 13:00–15:00 CST (internet voting 9:15–15:00 CST) for shareholders of record as of December 16, 2026.
+**问：雄塑科技收购芯源新材料的股东会什么时候召开？** 2026年第二次临时股东会定于2026年12月21日（星期一）下午14:30在广东佛山公司四楼会议室召开，股权登记日为12月16日。深交所交易系统网络投票时间为12月21日9:15-9:25、9:30-11:30、13:00-15:00，互联网投票系统为9:15-15:00。
+
+### Q: If shareholders approve on December 21, is the deal immediately closed?
+No. Shareholder approval clears the governance hurdle, after which closing still requires M&A loan consent (up to RMB 400M), two-tranche cash payment (RMB 116.74M within 10 business days and RMB 491.26M within 20 business days after condition confirmation), and industrial/commercial equity registration. Consolidation begins only after closing and actual control.
+**问：如果12月21日股东会表决通过，是否意味着收购立即完成并表？** 不是。股东会通过仅是审议前提之一，后续仍需取得并购贷款同意书、完成两期现金支付（首期1.1674亿元、二期4.9126亿元）及工商变更登记。只有在交割完成并取得实际控制权后才纳入合并报表。
+
+## Primary Sources
+- [2026-12-17] 公告2026-056：关于召开2026年第二次临时股东会的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202612161832781737.html
+- [2026-12-09] 2026年12月9日投资者关系活动记录表（编号 2026-003）: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+- [2026-12-05] 关于现金收购深圳芯源新材料76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+- [2026-12-05] 关于实际控制人及其一致行动人协议转让部分股份暨权益变动的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387984.html
+- [2026-10-09] 关于筹划股权收购事项暨签署收购意向协议的提示性公告（已被12月正式协议替代）: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

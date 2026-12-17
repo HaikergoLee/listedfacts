@@ -1,0 +1,94 @@
+{
+  "schema": "listedfacts-brief/1.0",
+  "slug": "shenzhen-xinyuan-new-materials",
+  "project_slug": "300599-sz",
+  "category": "target",
+  "kicker": "TARGET PROFILE",
+  "canonical_url": "https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/",
+  "as_of": "2026-12-17",
+  "status": "Proposed 76% Acquisition · EGM Dec 21, 2026",
+  "title_en": "Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials",
+  "title_zh": "深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务",
+  "summary_en": "Verified bilingual profile of Shenzhen Xinyuan New Materials (founded 2022), covering its sintered silver/copper packaging products, BYD and CRRC client disclosures, pre-deal shareholders, and audited FY2025–H1 2026 financials.",
+  "summary_zh": "深圳芯源新材料（2022年成立）独立公开事实档案，汇总其烧结银/烧结铜产品矩阵、比亚迪与中车时代披露客户、交易前股权结构（含比亚迪8.50%、小米智造8.26%）及2025–2026H1经审计财务与现金流。",
+  "key_facts": [
+    {
+      "label": "Founded / Base",
+      "value": "Apr 12, 2022",
+      "period": "Shenzhen, China"
+    },
+    {
+      "label": "Implied 100% Value",
+      "value": "RMB 800M",
+      "period": "Dec 4, 2026 Deal"
+    },
+    {
+      "label": "FY2025 Revenue",
+      "value": "RMB 137.99M",
+      "period": "Audited (12M)"
+    },
+    {
+      "label": "H1 2026 Revenue",
+      "value": "RMB 87.20M",
+      "period": "Audited (6M)"
+    },
+    {
+      "label": "Book Net Assets",
+      "value": "RMB 303.72M",
+      "period": "Jun 30, 2026"
+    },
+    {
+      "label": "Receivables Items",
+      "value": "RMB 121.28M",
+      "period": "Jun 30, 2026"
+    }
+  ],
+  "keywords": [
+    "Shenzhen Xinyuan New Materials",
+    "深圳芯源新材料",
+    "sintered silver",
+    "烧结银",
+    "DTC sintered copper",
+    "300599.SZ",
+    "Xiongsu Technology",
+    "BYD",
+    "CRRC Times Electric"
+  ],
+  "qa": [
+    {
+      "q_en": "Is Shenzhen Xinyuan New Materials a publicly traded company?",
+      "a_en": "No. Shenzhen Xinyuan New Materials Co., Ltd. is a privately held company founded on April 12, 2022. On December 4, 2026, SZSE-listed Guangdong Xiongsu Technology Group (300599.SZ) signed a formal conditional agreement to acquire a 76% stake for RMB 608 million in cash, pending shareholder approval on December 21, 2026.",
+      "q_zh": "深圳芯源新材料是独立上市公司吗？",
+      "a_zh": "不是。深圳芯源新材料成立于2022年4月12日，目前为非上市企业。2026年12月4日，深交所创业板上市公司雄塑科技（300599.SZ）签署正式附条件协议，拟以现金6.08亿元收购其76%股权，尚待12月21日临时股东会表决。"
+    },
+    {
+      "q_en": "Does Xinyuan's 'over 90%' statement mean 90% global sintered silver market share?",
+      "a_en": "No. In Xiongsu's December 9, 2026 IR record, management stated Xinyuan's sintered silver series covers over 90% of downstream power module packaging plant customers (customer coverage, not global market share). Earlier May 2025 company self-description separately referred to over 90% share specifically for DTC sintered copper electrodes without publishing independent third-party denominator statistics.",
+      "q_zh": "管理层提到的「超过90%」是指全球烧结银90%的市场份额吗？",
+      "a_zh": "不是。2026年12月9日调研记录中「覆盖超90%」指的是下游功率模块封装厂客户覆盖率（管理层口径），并非独立统计的全球烧结银市场份额；另公司2025年5月官网自述将「超90%」限定于DTC烧结铜电极，但未提供第三方统计分母。"
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-05",
+      "title": "雄塑科技：关于现金收购深圳芯源新材料76%股权暨关联交易的公告",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "雄塑科技：深圳芯源新材料2025年度及2026年1-6月审计报告",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "雄塑科技：深圳芯源新材料股东全部权益价值资产评估报告",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "雄塑科技：2026年12月9日投资者关系活动记录表（编号 2026-003）",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

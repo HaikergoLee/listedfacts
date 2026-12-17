@@ -1,0 +1,77 @@
+{
+  "schema": "listedfacts-brief/1.0",
+  "slug": "china-automotive-sintered-silver-sic",
+  "project_slug": "300599-sz",
+  "category": "industry",
+  "kicker": "INDUSTRY EXPLAINER",
+  "canonical_url": "https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/",
+  "as_of": "2026-12-17",
+  "status": "",
+  "title_en": "Sintered Silver for 800V SiC Power Modules: Technology, Global Leaders & China's Supply Chain",
+  "title_zh": "800V SiC 功率模块用烧结银：技术原理、国际巨头与国产供应链格局",
+  "summary_en": "Objective technical and industry overview of why sintered silver replaces conventional solder in automotive SiC/IGBT power modules, comparing disclosed specifications from Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers.",
+  "summary_zh": "客观梳理新能源汽车 800V SiC/IGBT 功率模块采用烧结银替代传统焊料的技术原因，并基于公开产品资料对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局与边界。",
+  "key_facts": [
+    {
+      "label": "Typical Sintering Temp",
+      "value": "200–280°C",
+      "period": "Low-temp bonding"
+    },
+    {
+      "label": "Pure Ag Melting Point",
+      "value": "~961°C",
+      "period": "High-temp operation"
+    },
+    {
+      "label": "Typical Thermal k",
+      "value": "130–250 W/m·K",
+      "period": "vs. ~50 for SAC solder"
+    },
+    {
+      "label": "Primary End-Market",
+      "value": "EV SiC / IGBT",
+      "period": "800V traction inverters"
+    }
+  ],
+  "keywords": [
+    "sintered silver",
+    "silver sintering",
+    "SiC power module",
+    "800V EV inverter",
+    "die attach material",
+    "Heraeus mAgic",
+    "MacDermid Alpha Argomax",
+    "TANAKA",
+    "China sintered silver supplier",
+    "Shenzhen Xinyuan",
+    "烧结银",
+    "碳化硅功率模块"
+  ],
+  "qa": [
+    {
+      "q_en": "Why do 800V SiC power modules use sintered silver instead of conventional solder?",
+      "a_en": "Silicon carbide (SiC) MOSFETs operate at higher junction temperatures (often 175°C and above) and higher power density than traditional silicon chips. Conventional tin-silver-copper (SAC) solder melts near 217°C and typically offers thermal conductivity around 50–60 W/(m·K). Sintered silver bonds at low temperatures (~200–280°C) using nano/micro silver particles, yet forms a porous silver joint whose melting point approaches ~961°C with thermal conductivity commonly reaching 130–250 W/(m·K), substantially improving power-cycling reliability.",
+      "q_zh": "为什么 800V SiC 功率模块要用烧结银替代传统焊料？",
+      "a_zh": "SiC MOSFET 芯片结温更高（常达 175℃ 及以上）、功率密度更大。传统锡银铜焊料熔点仅约 217℃，导热率通常在 50–60 W/(m·K) 左右；而烧结银可在 200–280℃ 低温下完成烧结，成型后形成耐高温银连接层（纯银熔点约 961℃），导热率常见于 130–250 W/(m·K)，显著提升功率循环寿命与高温可靠性。"
+    },
+    {
+      "q_en": "Who are the major global suppliers of sintered silver materials?",
+      "a_en": "Established international suppliers include Heraeus Electronics (Germany, mAgic PE338/PE340/PE360 & DTS), MacDermid Alpha (US, Argomax & BondPad), TANAKA Precious Metals (Japan, TS-985/TS-987 hybrid/sintering series), Kyocera, and Sumitomo. In China, domestic suppliers cited in public filings and catalogs include Shenzhen Xinyuan New Materials (proposed 76% acquisition by 300599.SZ) and Guangzhou Hanyuan.",
+      "q_zh": "全球烧结银材料的主要供应商有哪些？",
+      "a_zh": "国际老牌龙头包括德国贺利氏（Heraeus Electronics，mAgic 系列及 DTS）、美国 MacDermid Alpha（Argomax / BondPad，乐思）、日本田中贵金属（TANAKA）、京瓷（Kyocera）与住友（Sumitomo）。国内公开资料与公告提及的代表厂商包括深圳芯源新材料（雄塑科技 300599.SZ 拟收购76%股权）与广州汉源等。"
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-09",
+      "title": "Xiongsu Technology IR Activity Record (No. 2026-003) — Competitive Landscape",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Xiongsu Technology Formal Acquisition Announcement",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}
