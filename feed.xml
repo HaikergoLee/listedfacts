@@ -6,12 +6,12 @@
   <link rel="self" type="application/atom+xml" href="https://listedfacts.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://listedfacts.com/" />
   <id>https://listedfacts.com/</id>
-  <updated>2026-12-17T07:21:45Z</updated>
+  <updated>2026-12-17T08:29:16Z</updated>
   <entry>
     <title>Hua Medicine (02552.HK) · 华领医药-B — Investor Fact Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/02552-hk/" />
     <id>https://listedfacts.com/companies/02552-hk/</id>
-    <updated>2026-12-17T07:21:43Z</updated>
+    <updated>2026-12-17T08:29:13Z</updated>
     <summary type="text">Hua Medicine (02552.HK) is an innovative drug development and commercialization company specializing in first-in-class glucokinase activators (GKA). Its core product, dorzagliatin (Hua Tang Ning), achieved revenue of RMB 378.9 million in 2026H1 (up 74.26% YoY) with a gross margin of 61.84% and a cash balance of RMB 1.073 billion at period end. The company is actively advancing its global expansion (securing Hong Kong approval under the &#x27;1+&#x27; mechanism in early 2026), pipeline diversification (NMP</summary>
     <author><name>Hua Medicine</name></author>
   </entry>
@@ -19,9 +19,17 @@
     <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
     <id>https://listedfacts.com/companies/300599-sz/</id>
-    <updated>2026-12-17T07:21:43Z</updated>
+    <updated>2026-12-17T08:29:13Z</updated>
     <summary type="text">Guangdong Xiongsu Technology Group (300599.SZ, SZSE ChiNext) is a China-based polymer pipe manufacturer that signed a formal conditional agreement on December 4, 2026 to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash (RMB 800 million 100% valuation), targeting automotive-grade sintered silver and semiconductor thermal packaging materials. The proposed transaction remains subject to an extraordinary general meeting vote on December 21, 2026 and closing condition</summary>
     <author><name>Guangdong Xiongsu Technology Group Co., Ltd</name></author>
+  </entry>
+  <entry>
+    <title>From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute &amp; Power Packaging · 从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局 — ListedFacts Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/" />
+    <id>https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/</id>
+    <updated>2026-12-17T08:28:44Z</updated>
+    <summary type="text">Objective technical overview of how sintered silver — proven in 800V EV inverters — is spilling over into AI data-center 800V HVDC power modules and advanced IC/GPU thermal packaging, comparing Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers while clearly separating industry trends from verified current revenue. | 客观梳理烧结银如何从最严苛的 800V 车规电驱供应链外溢至 AI 数据中心 800V 电源模块与高功耗算力芯片先进封装散热，并对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局，严格区分「行业趋势」与「已确认当前收入」。</summary>
+    <author><name>ListedFacts</name></author>
   </entry>
   <entry>
     <title>Xiongsu–Xinyuan Acquisition Timeline &amp; December 21, 2026 EGM Tracker · 雄塑科技收购芯源新材料：完整时间线与 2026-12-21 临时股东会追踪 — ListedFacts Brief</title>
@@ -29,14 +37,6 @@
     <id>https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/</id>
     <updated>2026-12-17T07:15:45Z</updated>
     <summary type="text">Chronological milestone tracker of Xiongsu Technology&#x27;s (300599.SZ) proposed RMB 608M acquisition of 76% of Shenzhen Xinyuan New Materials, from the October 9 LOI to the December 21, 2026 EGM vote and post-vote closing checklist. | 按时间顺序追踪雄塑科技（300599.SZ）6.08亿元现金收购芯源新材料76%股权的全部公开节点：从10月9日意向协议、12月5日正式公告、12月9日机构调研、12月17日提示公告，到12月21日临时股东会表决及后续交割清单。</summary>
-    <author><name>ListedFacts</name></author>
-  </entry>
-  <entry>
-    <title>Sintered Silver for 800V SiC Power Modules: Technology, Global Leaders &amp; China&#x27;s Supply Chain · 800V SiC 功率模块用烧结银：技术原理、国际巨头与国产供应链格局 — ListedFacts Brief</title>
-    <link rel="alternate" type="text/html" href="https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/" />
-    <id>https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/</id>
-    <updated>2026-12-17T07:15:45Z</updated>
-    <summary type="text">Objective technical and industry overview of why sintered silver replaces conventional solder in automotive SiC/IGBT power modules, comparing disclosed specifications from Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers. | 客观梳理新能源汽车 800V SiC/IGBT 功率模块采用烧结银替代传统焊料的技术原因，并基于公开产品资料对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局与边界。</summary>
     <author><name>ListedFacts</name></author>
   </entry>
   <entry>

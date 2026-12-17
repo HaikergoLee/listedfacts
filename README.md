@@ -18,8 +18,8 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute & Power Packaging · 从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
 - **[Xiongsu–Xinyuan Acquisition Timeline & December 21, 2026 EGM Tracker · 雄塑科技收购芯源新材料：完整时间线与 2026-12-21 临时股东会追踪](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/)** — [llms.txt](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/llms.txt)
-- **[Sintered Silver for 800V SiC Power Modules: Technology, Global Leaders & China's Supply Chain · 800V SiC 功率模块用烧结银：技术原理、国际巨头与国产供应链格局](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
 - **[Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials · 深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/)** — [llms.txt](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/llms.txt)
 
 ---
