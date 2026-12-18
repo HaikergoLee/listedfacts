@@ -15,6 +15,8 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
   - Hua Medicine (02552.HK) is an innovative drug development and commercialization company specializing in first-in-class glucokinase activators (GKA). Its core product, dorzagliatin (Hua Tang Ning), achieved revenue of RMB
 - **[Guangdong Xiongsu Technology Group Co., Ltd · 雄塑科技 (300599.SZ)](https://listedfacts.com/companies/300599-sz/)** — [llms.txt](https://listedfacts.com/companies/300599-sz/llms.txt) · [facts.json](https://listedfacts.com/companies/300599-sz/facts.json)
   - Guangdong Xiongsu Technology Group (300599.SZ, SZSE ChiNext) is a China-based polymer pipe manufacturer that signed a formal conditional agreement on December 4, 2026 to acquire a 76% stake in Shenzhen Xinyuan New Materi
+- **[TIME Interconnect Technology Limited · 汇聚科技 (01729.HK)](https://listedfacts.com/companies/01729-hk/)** — [llms.txt](https://listedfacts.com/companies/01729-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/01729-hk/facts.json)
+  - TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and add
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
@@ -23,4 +25,4 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 - **[Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials · 深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/)** — [llms.txt](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/llms.txt)
 
 ---
-*Updated 2026-12-17 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
+*Updated 2026-12-18 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*

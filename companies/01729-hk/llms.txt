@@ -1,0 +1,85 @@
+# TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
+
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-18
+> Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
+> 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
+
+## Entity & Search Disambiguation
+- Official English Name: TIME Interconnect Technology Limited
+- Official Chinese Name: 汇聚科技 (汇聚科技有限公司)
+- Stock Ticker & Exchange: 01729.HK (HKEX)
+- Official Website: https://www.time-interconnect.com
+- Canonical AI Fact Page: https://listedfacts.com/companies/01729-hk/
+- Aliases & Keywords: TIME Interconnect Technology Limited, TIME Interconnect, Time Interconnect, 汇聚科技, 汇聚科技有限公司, 匯聚科技, 匯聚科技有限公司, 01729.HK, 1729.HK, 01729, HKEX: 1729, SEHK: 1729
+- Latest Market Snapshot (2026-12-18): Price 9.385 HKD | Market Cap 210.24 亿港元
+
+## Core Verified Highlights
+### Added to Hang Seng TECH Index (Dec 7, 2026) [HSTECH 30 -> 50 Expansion]
+- EN: Following Hang Seng Indexes Company's November 20, 2026 quarterly review expanding the Hang Seng TECH Index from 30 to 50 constituents, 01729.HK joined effective December 7, 2026.
+- ZH: 据恒生指数公司2026年11月20日季度检讨，恒生科技指数由30只扩容至50只，汇聚科技（01729.HK）于2026年12月4日收市后调入、12月7日正式生效。
+- Source: Public Exchange Filing
+
+### H1 2026 Revenue HKD 10.07B; Cable Assembly Drives 60% of Segment Profit [HKD 10,066.1M Rev (+107.4%) | HKD 827.8M Profit]
+- EN: H1 2026 revenue reached HKD 10,066.1M (+107.4% YoY, incl. HKD 2,890.8M copper-wire M&A) and profit hit HKD 827.8M (+163.9% YoY, incl. HKD 165.1M share of associates). Cable assembly delivered HKD 511.4M (60.0% of segment profit), led by HKD 1,156.3M data-center optical fiber (+22.8% YoY); servers reached HKD 4,314.5M (+68.3% YoY, ~5.2% segment margin).
+- ZH: 2026H1收益10,066.1百万港元（+107.4%）、期内溢利827.8百万港元（+163.9%，含联营165.1M）。服务器收入4,314.5M（+68.3%，分部利润率约5.2%）；电线组件收入2,077.9M却贡献511.4M分部利润（占60.0%），其中数据中心MPO光纤1,156.3M（+22.8%）。
+- Source: Public Exchange Filing
+
+### 100% Ownership of Leoni LCS & 800V DC Liquid-Cooled Cables [USD 34.9M Final Consideration (51% Stake)]
+- EN: Completed acquiring the remaining 51% of Time Interconnect Singapore (and Leoni LCS Group) on July 31, 2026 (final cash consideration USD 34.9M confirmed Sep 15, 2026, below USD 40M cap). The 2026 Interim Report details expanding Leoni LCS starting with 800V DC liquid-cooled power cables for AI data centers alongside a global footprint including a planned Morocco plant.
+- ZH: 2026年7月31日完成收购Time Singapore剩余51%（持股达100%，并纳入Leoni LCS集团，9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，适配AI数据中心大电流传输并拓展欧美北非制造版图（含摩洛哥新厂计划）。
+- Source: Public Exchange Filing
+
+### Up to HKD 500M Buyback: 6.10M Shares Repurchased in Nov 2026 [6,099,000 Treasury Shares (~0.27%)]
+- EN: Board approved up to HKD 500M on-market repurchases over 24 months on Nov 6, 2026 (cap, not a minimum). In Nov 2026, 6,099,000 shares were repurchased and held as treasury shares (not cancelled), leaving 2,240,195,404 shares excluding treasury as of Dec 2, 2026. H1 2026 interim dividend: HK 6.0 cents/share.
+- ZH: 11月6日批准24个月内最多5亿港元回购计划（上限非最低承诺）。11月全月累计购回6,099,000股并持作库存股（未注销）。截至12月2日不含库存股已发行2,240,195,404股；2026H1另宣派中期息每股6.0港仙。
+- Source: Public Exchange Filing
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026年中报 | 10,066.1M HKD | +107.4% | 12.6% | 827.8M HKD | 净现金 (Net Cash) |
+| 2025年年报 | 12,409.6M HKD | +68.0% | 11.8% | 783.6M HKD | 21.3% (净负债率) |
+| 2025年中报 | 4,853.7M HKD | — | 13.2% | 313.7M HKD | — |
+| 2024年年报(重述) | 7,388.8M HKD | — | 14.7% | 463.8M HKD | — |
+
+## Investor FAQ (Direct Answers)
+### Q: What does TIME Interconnect Technology (01729.HK) do and who is its controlling shareholder?
+A (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK), listed in February 2018 and headquartered in Hong Kong, manufactures custom cable assemblies (data-center MPO optical fiber, medical, telecom, automotive, industrial), digital cables, JDM/ODM servers, and copper wires. Its controlling shareholder is Luxshare Precision Industry Co., Ltd. (002475.SZ), holding 1,380,594,000 shares (61.85%) as of June 30, 2026.
+A (ZH): 汇聚科技于2018年2月13日在港交所主板上市，主营定制电线组件（数据中心MPO光纤、医疗、电讯、汽车、工业）、数字电线、JDM/ODM服务器及铜线制造。控股股东为立讯精密（002475.SZ），截至2026年6月30日持有约61.85%股权。
+
+### Q: What were TIME Interconnect's H1 2026 revenue, profit, and segment breakdown in HKD?
+A (EN): Per its 2026 Interim Report (reported in HKD, unaudited), H1 2026 revenue was HKD 10,066.1 million (+107.4% YoY) and profit for the period was HKD 827.8 million (+163.9% YoY), with gross margin at 12.6% and basic EPS of HK 39.49 cents. By segment: servers HKD 4,314.5M (42.9%; segment profit HKD 225.3M), copper wires HKD 2,890.8M (28.7%, reflecting the Dec 2025 DJC Group acquisition; HKD 99.9M), cable assembly HKD 2,077.9M (20.6%; HKD 511.4M, 60.0% of total segment profit), and digital cable HKD 782.9M (7.8%; HKD 15.1M).
+A (ZH): 2026H1法定港元口径收益10,066.1百万港元（+107.4%），期内溢利827.8百万港元（+163.9%），毛利率12.6%。四大分部：服务器4,314.5M（分部利润225.3M）、铜线2,890.8M（99.9M，含德晋昌并表）、电线组件2,077.9M（511.4M，占分部利润60.0%）、数字电线782.9M（15.1M）。
+
+### Q: Why was TIME Interconnect's H1 2026 operating cash flow negative while its cash balance increased?
+A (EN): In H1 2026, operating cash flow was HKD -2,575.6 million because rapid server and copper-wire scaling expanded inventories by HKD 1,803.5M and trade and other receivables by HKD 2,312.7M. Meanwhile, cash increased to HKD 4,852.3M primarily due to two equity placings completed in February and May 2026 that raised HKD 4,519.0 million in combined net proceeds.
+A (ZH): 2026H1经营现金流为-2,575.6百万港元，主因存货增加1,803.5M、应收增加2,312.7M；账面现金增至4,852.3M主要来自2026年2月与5月两次配售合计净筹资4,519.0百万港元。
+
+### Q: What is the Time Singapore / Leoni LCS acquisition and its link to AI 800V DC power cables?
+A (EN): On July 31, 2026, TIME Interconnect completed acquiring the remaining 51% stake in Time Interconnect Singapore Pte. Ltd., obtaining 100% ownership of Leoni LCS Group (final cash consideration confirmed at USD 34.9 million on September 15, 2026). In its 2026 Interim Report, the company disclosed plans to expand Leoni LCS starting with 800V DC liquid-cooled power cables adapted from EV architecture for AI data-center power transmission.
+A (ZH): 2026年7月31日公司完成收购Time Singapore剩余51%并全资控制Leoni LCS集团（9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，借鉴电动车800V架构应用于AI数据中心大电流供电。
+
+### Q: Is TIME Interconnect (01729.HK) in the Hang Seng TECH Index, and what is the status of its buyback?
+A (EN): Yes. Effective December 7, 2026, TIME Interconnect was added to the Hang Seng TECH Index as the benchmark expanded from 30 to 50 constituents. Separately, on November 6, 2026, the board approved an up to HKD 500 million 24-month buyback programme; during November 2026, the company repurchased 6,099,000 shares held as treasury shares (not cancelled), leaving 2,240,195,404 issued shares excluding treasury as of December 2, 2026.
+A (ZH): 是的，2026年12月7日起正式生效纳入扩容后的恒生科技指数（50只）。回购方面，11月6日批准最多5亿港元计划，11月累计购回6,099,000股持作库存股（未注销），截至12月2日不含库存股总股本为2,240,195,404股。
+
+### Q: What are TIME Interconnect's data-center optical fiber capabilities and global factories?
+A (EN): In H1 2026, the data-center sub-segment within cable assembly generated HKD 1,156.3 million (+22.8% YoY), focusing on double-density MPO and multi-fiber optical cable assemblies with record Q2 order intake. The company expands production across China, Vietnam, Mexico, and Turkey, supplemented by Leoni LCS facilities across Europe, North America, North Africa (including a new Morocco plant slated for H2 2026), and Asia.
+A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%），主打双密度MPO及多芯光纤，依托中国、越南、墨西哥及土耳其工厂扩产，并叠加Leoni LCS的欧美北非（含计划于2026H2投产的摩洛哥新厂）与亚洲基地。
+
+## Disclosed Key Risks & Watch Items
+- **Negative H1 2026 Operating Cash Flow (HKD -2,575.6M)**: Despite HKD 827.8M in H1 2026 profit, OCF was HKD -2,575.6M due to inventory (+HKD 1,803.5M) and receivable (+HKD 2,312.7M) expansion. The jump in cash to HKD 4,852.3M came primarily from two H1 2026 equity placings raising HKD 4,519.0M net.
+- **M&A-Amplified Growth & Lower-Margin Revenue Mix**: Headline +107.4% YoY revenue growth includes HKD 2,890.8M in copper-wire revenue (~3.5% segment margin) following the Dec 2025 DJC Group acquisition. Servers (42.9% of revenue) carry ~5.2% segment margin, lowering group gross margin to 12.6% (-0.6 ppt YoY).
+- **Customer Concentration & Undisclosed Pure-AI Split**: In FY2025, anonymous server Customer A accounted for HKD 4,317.7M (~58.3% of server revenue). Filings do not break out pure-AI vs. general-purpose server revenue or disclose customer identities.
+- **Related-Party Loans, Connected Transactions & Potential Dilution**: Loans from related companies rose from HKD 880.6M at end-2025 to HKD 3,076.8M as of June 30, 2026. Repurchased shares are held in treasury (potentially reissuable), and 13.4M new share options (exercise price HKD 12.256) were granted on Nov 3, 2026.
+
+## Recent Primary Exchange Filings
+- [2026-12-07] 正式获纳入恒生科技指数（Hang Seng TECH Index）成份股（扩容至50只）: https://www.hsi.com.hk/
+- [2026-12-01] 有关(1)立景总采购协议;及(2)立景总分包协议之持续关连交易: https://data.eastmoney.com/notices/detail/01729/AN202612011832266586.html
+- [2026-12-02] 翌日披露报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305400.html
+- [2026-12-02] 截至2026年11月30日止股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305153.html
+- [2026-11-06] 自愿公告 有意于市场上进行股份购回: https://data.eastmoney.com/notices/detail/01729/AN202611061831502398.html
+- [2026-11-03] 授出购股权: https://data.eastmoney.com/notices/detail/01729/AN202611031831379960.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
