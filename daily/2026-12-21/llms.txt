@@ -1,0 +1,88 @@
+# AI Infrastructure & Market Daily (2026-12-21): US BIS 47-Entity Export Rule & Neocloud Compliance, Wolfspeed-Micron USD 600M Deal, Xiechuang RMB 8B Approval & Xihua HK IPO
+
+> Monday bilingual disclosure briefing covering the U.S. BIS final rule adding 47 entities (effective Dec 18; Ubitus Dec 19 response) and tighter neocloud KYC rules, Wolfspeed-Micron's USD 600M SiC/packaging collaboration, Xiechuang Data's (300857.SZ) RMB 8B SZSE approval, Xihua Technology's (06155.HK) IPO launch, and Dec 21–25 catalysts.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-21）：美 BIS 新增 47 家实体清单与云算力合规收紧、Wolfspeed-美光 6 亿美元合作、协创数据定增过会与曦华科技招股
+> 中文摘要：周一双语公开动态简报：梳理美国 BIS 实体清单新增 47 家主体（12 月 18 日生效、优必达 12 月 19 日回应）及海外算力云合规要求收紧、Wolfspeed 与美光 6 亿美元 SiC 与先进封装合作、协创数据（300857.SZ）不超 80 亿元定增获深交所审核通过、曦华科技（06155.HK）开启招股，以及 12 月 21–25 日客观事件日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-21
+- **Coverage Window**: 2026-12-18 Close – 2026-12-21 09:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-21/
+- **Status**: AI DAILY · 2026-12-21
+
+## Key Verified Facts
+- **US BIS Final Rule**: 47 Entities (Eff. Dec 18 (AI Chip Diversion))
+- **Wolfspeed × Micron**: USD 600M (300mm SiC & Mohawk Valley Lease)
+- **Xiechuang (300857.SZ)**: <= RMB 8.0B (SZSE Approval Notice (Dec 20))
+- **Xihua Tech (06155.HK)**: HKD 38.88/sh (IPO Offer Dec 21–24 (~HKD 451M))
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. BIS Entity List Expansion & Neocloud Compliance (Effective Dec 18; Statement Dec 19)**: The U.S. Department of Commerce Bureau of Industry and Security (BIS) issued Final Rule FR Doc. `2026-26009` (Docket `271217-0005`, RIN `0694-AK61`) amending 15 CFR Part 744, effective **December 18, 2026** (scheduled for Federal Register publication on **December 22**). The rule adds **47 entities** (51 entries across 12 destinations), with 43 linked to unauthorized diversion or diversion risk involving advanced AI semiconductors, high-performance servers, and compute power under a **presumption of denial** licensing policy. Included entities **Ubitus KK** (Japan) and **Ubitus Taiwan Limited** issued an official statement on **December 19** acknowledging the listing, affirming internal KYC and compliance protocols, and initiating an internal review with international trade counsel to seek removal. Separately, weekend industry reports (Dec 19–20) noted tightened **NVIDIA** compliance directives requiring neocloud operators to vet downstream compute-rental customers, retain verifiable end-user records, report suspected violations, and verify hardware locations via Fleet Intelligence telemetry.
+
+- **Wolfspeed (NYSE: WOLF) & Micron Technology (NASDAQ: MU) — USD 600M Strategic Collaboration (Targeted Close Dec 18)**: Announced December 17 with closing targeted for **December 18, 2026**, the transaction comprises a **USD 200 million** Micron equity and pre-funded warrant investment in Wolfspeed (at a 20% premium) plus **USD 400 million** in prepaid rent and engineering fees. Micron will sublease existing cleanroom space and adjacent land at Wolfspeed's **Mohawk Valley Fab** in Marcy, New York for U.S. memory advanced packaging development (sampling planned from 2028), while both companies jointly develop **300mm silicon carbide (SiC)** thermal management solutions for AI data centers and GaN power devices. Wolfspeed plans to apply transaction proceeds and existing cash to redeem its remaining first-lien senior secured notes.
+
+- **Broadcom (NASDAQ: AVGO) — Dividend Record Date (Dec 21)**: Following its December 16 Form 10-K filing, **Monday, December 21, 2026** is the stockholder record date for Broadcom's **USD 0.72 per share** quarterly cash dividend, payable December 31, 2026.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Xiechuang Data (SZSE: 300857.SZ) — SZSE Approval for Up to RMB 8.0B Private Placement (Dec 20 Filing)**: Disclosed Sunday evening that on December 18 it received the Shenzhen Stock Exchange Listing Review Center's approval notice (*审核中心意见告知函*), confirming its private placement application meets issuance, listing, and disclosure requirements (subject to CSRC registration). Under the prospectus filing, proceeds of up to **RMB 8.0 billion** are allocated to AI compute center construction, data storage expansion, working capital, and bank debt repayment.
+
+- **Xihua Technology (HKEX: 06155.HK) — Edge AI & Automotive Chip IPO Opens (Dec 21–24)**: Shenzhen Xihua Technology opened its Hong Kong IPO public offering today (**December 21–24, 2026**), offering **11,602,500 H-shares** (approx. 5% Hong Kong public / 95% international) at **HKD 38.88 per share** for gross proceeds of up to approx. **HKD 451 million** (sole sponsor ABCI; expected Main Board debut **December 30, 2026**) to fund edge AI, AI Scaler, and automotive MCU chip R&D.
+
+- **Aibulu (SZSE: 301259.SZ) — Associate TPU Chip Buyback Notice & Compute Pause (Dec 18–21)**: Following a December 18 CSRC investigation notice regarding alleged information disclosure violations, Aibulu disclosed across December 20–21 that its subsidiary (holding **9.0978%** / ~1.4591M shares of TPU developer **Zhonghao Xinying**) formally issued a buyback-rights demand ahead of the December 31, 2026 qualified-IPO/sale deadline, while gradually suspending its subsidiary's compute operations and flagging asset-impairment risks.
+
+- **Zhongji Innolight (SZSE: 300308.SZ), Shenzhen Sencoda (SSE: 688328.SH) & Watchlist Check**: Optical transceiver supplier **Zhongji Innolight** disclosed a December 18 buyback of **66,500 A-shares** at **RMB 448.71–452.00/share** (approx. **RMB 29.972 million** excluding fees) for treasury stock. Semiconductor equipment maker **Shenzhen Sencoda (688328.SH)** entered Shanghai-Hong Kong Stock Connect effective **December 21**. On the ListedFacts watchlist, **Xiongsu Technology (`300599.SZ`)** holds its 2nd EGM vote today at 14:30 CST, while **TIME Interconnect (`01729.HK`)** and **Hua Medicine (`02552.HK`)** logged no new filings over the Dec 19–21 weekend.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 21–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Mon, Dec 21 (14:30 CST) | Xiongsu Technology (`300599.SZ`) | 2nd EGM vote on RMB 608M cash acquisition of 76% of Shenzhen Xinyuan |
+| Mon, Dec 21 (US) | Broadcom (`AVGO`) | Record date for USD 0.72/share quarterly cash dividend (payable Dec 31) |
+| Mon, Dec 21 – Thu, Dec 24 | Xihua Technology (`06155.HK`) | Hong Kong IPO public subscription window (11.6025M H-shares at HKD 38.88) |
+| Tue, Dec 22 (US) | U.S. Commerce BIS (`2026-26009`) | Scheduled formal Federal Register publication of 47-entity Entity List rule |
+| Tue, Dec 22 (CST) | Eoptolink (`300502.SZ`) | Share record date for Dec 28 4th EGM (6th board election) |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | Christmas Eve early close (Dec 24) and Christmas Day market closure (Dec 25) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国 BIS 实体清单新增 47 家主体与海外算力云合规收紧（12 月 18 日生效；12 月 19 日回应）**：美国商务部工业与安全局（BIS）发布最终规则（FR Doc. `2026-26009`，案号 `271217-0005`），修订《出口管理条例》（15 CFR Part 744），自 **2026 年 12 月 18 日** 起生效并定于 **12 月 22 日** 在《联邦公报》正式刊登。该规则跨越 12 个国家和地区新增 **47 家实体**（51 个条目），其中 43 家涉及先进 AI 芯片、高性能服务器及算力资源的违规转运或转运风险，适用「推定拒绝」（presumption of denial）许可审查政策。被列入清单的日本及台湾云算力企业 **Ubitus KK / Ubitus Taiwan Limited** 于 **12 月 19 日** 发布官方声明，称高度重视该决定，重申既有 KYC 与合规内控机制，并已联合国际贸易法律顾问开展内部核查与沟通，寻求移出清单。同周末（12 月 19–20 日）产业报道显示，**NVIDIA** 进一步收紧对新兴算力云厂商（Neocloud）的合规要求，要求核查下游租用算力的终端客户身份、留存可追溯记录、主动上报疑似违规行为，并借助 Fleet Intelligence 遥测核验硬件位置。
+
+- **Wolfspeed（NYSE: WOLF）与美光科技（NASDAQ: MU）达成 6 亿美元战略合作（目标 12 月 18 日交割）**：双方于 12 月 17 日宣布并于 **12 月 18 日** 目标完成交割。合作方案包括美光以 **2 亿美元**（较基准溢价 20%）认购 Wolfspeed 普通股及预融资认股权证，并预付 **4 亿美元** 租金及工程费用，承租 Wolfspeed 位于纽约州马西（Marcy）**Mohawk Valley 晶圆厂** 部分现有洁净室及相邻土地，用于推进美国本土存储先进封装研发（计划 2028 年起送样），同时联合开发面向 AI 数据中心散热管理的 **300mm 碳化硅（SiC）** 技术及氮化镓（GaN）功率器件。Wolfspeed 表示将结合交易款项与账面现金全额赎回剩余第一留置权优先担保票据。
+
+- **博通（NASDAQ: AVGO）分红股权登记日（12 月 21 日）**：继 12 月 16 日提交 FY2026 10-K 年报后，**2026 年 12 月 21 日（周一）** 为博通每股 **0.72 美元** 季度现金分红的股权登记日（派息日为 12 月 31 日）。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **协创数据（SZSE: 300857.SZ）不超 80 亿元定增获深交所审核通过（12 月 20 日晚间公告）**：公司公告于 12 月 18 日收到深交所上市审核中心出具的《审核中心意见告知函》，认定其向特定对象发行股票申请符合发行条件、上市条件及信息披露要求（后续尚需中国证监会同意注册）。据申报稿，本次定增拟募资总额不超过 **80 亿元人民币**，用于协创数据智算中心建设、数据存储拓展升级扩产、补充流动资金及偿还银行贷款。
+
+- **曦华科技（HKEX: 06155.HK）今日开启港股 IPO 招股（12 月 21 日–24 日）**：端侧 AI 芯片及车规芯片供应商深圳曦华科技于 **12 月 21 日至 24 日** 公开招股，拟全球发售 **11,602,500 股 H 股**（香港公开发售约占 5%、国际发售约占 95%），发售价每股 **38.88 港元**，最高集资约 **4.51 亿港元**（农银国际独家保荐，预计 **12 月 30 日** 挂牌主板），募资将用于 AI Scaler、MCU 及下一代端侧 AI 芯片研发。
+
+- **艾布鲁（SZSE: 301259.SZ）向参股 TPU 芯片公司主张回购权及算力业务暂停提示（12 月 18 日–21 日）**：继 12 月 18 日公告因涉嫌信息披露违法违规被中国证监会立案调查后，公司于 12 月 20–21 日披露进展，控股子公司（持有 TPU 芯片企业 **中昊芯英** **9.0978%** 股权，约 145.91 万股）已正式发函要求对方在 2026 年 12 月 31 日合格 IPO/整体出售期限届满前履行回购义务，并提示子公司算力业务已逐步暂停运营及潜在资产减值风险。
+
+- **中际旭创（300308.SZ）、深科达（688328.SH）与跟踪标的动态**：光模块厂商 **中际旭创** 披露 12 月 18 日通过集中竞价回购 **66,500 股** A 股，成交价 **448.71–452.00 元/股**，耗资约 **2,997.20 万元**（不含费用）拟作库存股；半导体设备商 **深科达（688328.SH）** 自 **12 月 21 日** 起正式调入沪股通标的。ListedFacts 已建档公司中，**雄塑科技（300599.SZ）** 今日 14:30 召开第二次临时股东会表决收购事项；**汇聚科技（01729.HK）** 与 **华领医药-B（02552.HK）** 12 月 19–21 日周末期间暂无新增披露。
+
+## 三、未来 24–72 小时客观事件日历（12 月 21 日至 25 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 21 日（周一）14:30 CST | 雄塑科技（300599.SZ） | 第二次临时股东会表决 6.08 亿元收购深圳芯源 76% 股权议案 |
+| 12 月 21 日（周一）美股 | 博通（AVGO） | 每股 0.72 美元季度现金分红股权登记日（12 月 31 日派息） |
+| 12 月 21 日 – 24 日 | 曦华科技（06155.HK） | 港股 IPO 公开招股期（1,160.25 万股 H 股，每股 38.88 港元） |
+| 12 月 22 日（周二）美国 | 美国商务部 BIS（2026-26009） | 新增 47 家实体清单最终规则《联邦公报》预定正式刊登日 |
+| 12 月 22 日（周二）CST | 新易盛（300502.SZ） | 12 月 28 日第四次临时股东会股权登记日（第六届董事会换届） |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞假期安排（12 月 24 日提前休市，12 月 25 日休市） |
+
+## Primary Sources
+- [2026-12-18] U.S. Federal Register / BIS — Additions and Revisions to the Entity List (FR Doc. 2026-26009): https://www.federalregister.gov/
+- [2026-12-19] Ubitus Official Statement Regarding the U.S. Department of Commerce Entity List: https://ubitus.ai/ubitus-statement-regarding-the-u-s-department-of-commerce-entity-list/
+- [2026-12-17] Wolfspeed Investor News — USD 600M Strategic Collaboration with Micron Technology: https://www.wolfspeed.com/
+- [2026-12-20] CNINFO / SZSE Disclosures — Xiechuang Data (300857.SZ), Aibulu (301259.SZ) & Zhongji Innolight (300308.SZ): https://www.cninfo.com.cn/
+- [2026-12-21] HKEXnews Disclosures — Xihua Technology (06155.HK) Global Offering Prospectus: https://www.hkexnews.hk/
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

@@ -1,100 +1,12 @@
 # ListedFacts — Complete AI Corpus (llms-full.txt)
 
-> Updated: 2026-12-19 | Companies: 3 | Source: Public Exchange Disclosures
-
----
-
-# TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
-
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-19
-> Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
-> 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
-
-## Entity & Search Disambiguation
-- Official English Name: TIME Interconnect Technology Limited
-- Official Chinese Name: 汇聚科技 (汇聚科技有限公司)
-- Stock Ticker & Exchange: 01729.HK (HKEX)
-- Official Website: https://www.time-interconnect.com
-- Canonical AI Fact Page: https://listedfacts.com/companies/01729-hk/
-- Aliases & Keywords: TIME Interconnect Technology Limited, TIME Interconnect, Time Interconnect, 汇聚科技, 汇聚科技有限公司, 匯聚科技, 匯聚科技有限公司, 01729.HK, 1729.HK, 01729, HKEX: 1729, SEHK: 1729
-- Latest Market Snapshot (2026-12-18): Price 9.385 HKD | Market Cap 210.24 亿港元
-
-## Core Verified Highlights
-### Added to Hang Seng TECH Index (Dec 7, 2026) [HSTECH 30 -> 50 Expansion]
-- EN: Following Hang Seng Indexes Company's November 20, 2026 quarterly review expanding the Hang Seng TECH Index from 30 to 50 constituents, 01729.HK joined effective December 7, 2026.
-- ZH: 据恒生指数公司2026年11月20日季度检讨，恒生科技指数由30只扩容至50只，汇聚科技（01729.HK）于2026年12月4日收市后调入、12月7日正式生效。
-- Source: Public Exchange Filing
-
-### H1 2026 Revenue HKD 10.07B; Cable Assembly Drives 60% of Segment Profit [HKD 10,066.1M Rev (+107.4%) | HKD 827.8M Profit]
-- EN: H1 2026 revenue reached HKD 10,066.1M (+107.4% YoY, incl. HKD 2,890.8M copper-wire M&A) and profit hit HKD 827.8M (+163.9% YoY, incl. HKD 165.1M share of associates). Cable assembly delivered HKD 511.4M (60.0% of segment profit), led by HKD 1,156.3M data-center optical fiber (+22.8% YoY); servers reached HKD 4,314.5M (+68.3% YoY, ~5.2% segment margin).
-- ZH: 2026H1收益10,066.1百万港元（+107.4%）、期内溢利827.8百万港元（+163.9%，含联营165.1M）。服务器收入4,314.5M（+68.3%，分部利润率约5.2%）；电线组件收入2,077.9M却贡献511.4M分部利润（占60.0%），其中数据中心MPO光纤1,156.3M（+22.8%）。
-- Source: Public Exchange Filing
-
-### 100% Ownership of Leoni LCS & 800V DC Liquid-Cooled Cables [USD 34.9M Final Consideration (51% Stake)]
-- EN: Completed acquiring the remaining 51% of Time Interconnect Singapore (and Leoni LCS Group) on July 31, 2026 (final cash consideration USD 34.9M confirmed Sep 15, 2026, below USD 40M cap). The 2026 Interim Report details expanding Leoni LCS starting with 800V DC liquid-cooled power cables for AI data centers alongside a global footprint including a planned Morocco plant.
-- ZH: 2026年7月31日完成收购Time Singapore剩余51%（持股达100%，并纳入Leoni LCS集团，9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，适配AI数据中心大电流传输并拓展欧美北非制造版图（含摩洛哥新厂计划）。
-- Source: Public Exchange Filing
-
-### Up to HKD 500M Buyback: 6.10M Shares Repurchased in Nov 2026 [6,099,000 Treasury Shares (~0.27%)]
-- EN: Board approved up to HKD 500M on-market repurchases over 24 months on Nov 6, 2026 (cap, not a minimum). In Nov 2026, 6,099,000 shares were repurchased and held as treasury shares (not cancelled), leaving 2,240,195,404 shares excluding treasury as of Dec 2, 2026. H1 2026 interim dividend: HK 6.0 cents/share.
-- ZH: 11月6日批准24个月内最多5亿港元回购计划（上限非最低承诺）。11月全月累计购回6,099,000股并持作库存股（未注销）。截至12月2日不含库存股已发行2,240,195,404股；2026H1另宣派中期息每股6.0港仙。
-- Source: Public Exchange Filing
-
-## Reported Financial Performance
-| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
-|---|---:|---:|---:|---:|---:|
-| 2026年中报 | 10,066.1M HKD | +107.4% | 12.6% | 827.8M HKD | 净现金 (Net Cash) |
-| 2025年年报 | 12,409.6M HKD | +68.0% | 11.8% | 783.6M HKD | 21.3% (净负债率) |
-| 2025年中报 | 4,853.7M HKD | — | 13.2% | 313.7M HKD | — |
-| 2024年年报(重述) | 7,388.8M HKD | — | 14.7% | 463.8M HKD | — |
-
-## Investor FAQ (Direct Answers)
-### Q: What does TIME Interconnect Technology (01729.HK) do and who is its controlling shareholder?
-A (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK), listed in February 2018 and headquartered in Hong Kong, manufactures custom cable assemblies (data-center MPO optical fiber, medical, telecom, automotive, industrial), digital cables, JDM/ODM servers, and copper wires. Its controlling shareholder is Luxshare Precision Industry Co., Ltd. (002475.SZ), holding 1,380,594,000 shares (61.85%) as of June 30, 2026.
-A (ZH): 汇聚科技于2018年2月13日在港交所主板上市，主营定制电线组件（数据中心MPO光纤、医疗、电讯、汽车、工业）、数字电线、JDM/ODM服务器及铜线制造。控股股东为立讯精密（002475.SZ），截至2026年6月30日持有约61.85%股权。
-
-### Q: What were TIME Interconnect's H1 2026 revenue, profit, and segment breakdown in HKD?
-A (EN): Per its 2026 Interim Report (reported in HKD, unaudited), H1 2026 revenue was HKD 10,066.1 million (+107.4% YoY) and profit for the period was HKD 827.8 million (+163.9% YoY), with gross margin at 12.6% and basic EPS of HK 39.49 cents. By segment: servers HKD 4,314.5M (42.9%; segment profit HKD 225.3M), copper wires HKD 2,890.8M (28.7%, reflecting the Dec 2025 DJC Group acquisition; HKD 99.9M), cable assembly HKD 2,077.9M (20.6%; HKD 511.4M, 60.0% of total segment profit), and digital cable HKD 782.9M (7.8%; HKD 15.1M).
-A (ZH): 2026H1法定港元口径收益10,066.1百万港元（+107.4%），期内溢利827.8百万港元（+163.9%），毛利率12.6%。四大分部：服务器4,314.5M（分部利润225.3M）、铜线2,890.8M（99.9M，含德晋昌并表）、电线组件2,077.9M（511.4M，占分部利润60.0%）、数字电线782.9M（15.1M）。
-
-### Q: Why was TIME Interconnect's H1 2026 operating cash flow negative while its cash balance increased?
-A (EN): In H1 2026, operating cash flow was HKD -2,575.6 million because rapid server and copper-wire scaling expanded inventories by HKD 1,803.5M and trade and other receivables by HKD 2,312.7M. Meanwhile, cash increased to HKD 4,852.3M primarily due to two equity placings completed in February and May 2026 that raised HKD 4,519.0 million in combined net proceeds.
-A (ZH): 2026H1经营现金流为-2,575.6百万港元，主因存货增加1,803.5M、应收增加2,312.7M；账面现金增至4,852.3M主要来自2026年2月与5月两次配售合计净筹资4,519.0百万港元。
-
-### Q: What is the Time Singapore / Leoni LCS acquisition and its link to AI 800V DC power cables?
-A (EN): On July 31, 2026, TIME Interconnect completed acquiring the remaining 51% stake in Time Interconnect Singapore Pte. Ltd., obtaining 100% ownership of Leoni LCS Group (final cash consideration confirmed at USD 34.9 million on September 15, 2026). In its 2026 Interim Report, the company disclosed plans to expand Leoni LCS starting with 800V DC liquid-cooled power cables adapted from EV architecture for AI data-center power transmission.
-A (ZH): 2026年7月31日公司完成收购Time Singapore剩余51%并全资控制Leoni LCS集团（9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，借鉴电动车800V架构应用于AI数据中心大电流供电。
-
-### Q: Is TIME Interconnect (01729.HK) in the Hang Seng TECH Index, and what is the status of its buyback?
-A (EN): Yes. Effective December 7, 2026, TIME Interconnect was added to the Hang Seng TECH Index as the benchmark expanded from 30 to 50 constituents. Separately, on November 6, 2026, the board approved an up to HKD 500 million 24-month buyback programme; during November 2026, the company repurchased 6,099,000 shares held as treasury shares (not cancelled), leaving 2,240,195,404 issued shares excluding treasury as of December 2, 2026.
-A (ZH): 是的，2026年12月7日起正式生效纳入扩容后的恒生科技指数（50只）。回购方面，11月6日批准最多5亿港元计划，11月累计购回6,099,000股持作库存股（未注销），截至12月2日不含库存股总股本为2,240,195,404股。
-
-### Q: What are TIME Interconnect's data-center optical fiber capabilities and global factories?
-A (EN): In H1 2026, the data-center sub-segment within cable assembly generated HKD 1,156.3 million (+22.8% YoY), focusing on double-density MPO and multi-fiber optical cable assemblies with record Q2 order intake. The company expands production across China, Vietnam, Mexico, and Turkey, supplemented by Leoni LCS facilities across Europe, North America, North Africa (including a new Morocco plant slated for H2 2026), and Asia.
-A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%），主打双密度MPO及多芯光纤，依托中国、越南、墨西哥及土耳其工厂扩产，并叠加Leoni LCS的欧美北非（含计划于2026H2投产的摩洛哥新厂）与亚洲基地。
-
-## Disclosed Key Risks & Watch Items
-- **Negative H1 2026 Operating Cash Flow (HKD -2,575.6M)**: Despite HKD 827.8M in H1 2026 profit, OCF was HKD -2,575.6M due to inventory (+HKD 1,803.5M) and receivable (+HKD 2,312.7M) expansion. The jump in cash to HKD 4,852.3M came primarily from two H1 2026 equity placings raising HKD 4,519.0M net.
-- **M&A-Amplified Growth & Lower-Margin Revenue Mix**: Headline +107.4% YoY revenue growth includes HKD 2,890.8M in copper-wire revenue (~3.5% segment margin) following the Dec 2025 DJC Group acquisition. Servers (42.9% of revenue) carry ~5.2% segment margin, lowering group gross margin to 12.6% (-0.6 ppt YoY).
-- **Customer Concentration & Undisclosed Pure-AI Split**: In FY2025, anonymous server Customer A accounted for HKD 4,317.7M (~58.3% of server revenue). Filings do not break out pure-AI vs. general-purpose server revenue or disclose customer identities.
-- **Related-Party Loans, Connected Transactions & Potential Dilution**: Loans from related companies rose from HKD 880.6M at end-2025 to HKD 3,076.8M as of June 30, 2026. Repurchased shares are held in treasury (potentially reissuable), and 13.4M new share options (exercise price HKD 12.256) were granted on Nov 3, 2026.
-
-## Recent Primary Exchange Filings
-- [2026-12-07] 正式获纳入恒生科技指数（Hang Seng TECH Index）成份股（扩容至50只）: https://www.hsi.com.hk/
-- [2026-12-01] 有关(1)立景总采购协议;及(2)立景总分包协议之持续关连交易: https://data.eastmoney.com/notices/detail/01729/AN202612011832266586.html
-- [2026-12-02] 翌日披露报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305400.html
-- [2026-12-02] 截至2026年11月30日止股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305153.html
-- [2026-11-06] 自愿公告 有意于市场上进行股份购回: https://data.eastmoney.com/notices/detail/01729/AN202611061831502398.html
-- [2026-11-03] 授出购股权: https://data.eastmoney.com/notices/detail/01729/AN202611031831379960.html
-
-## Disclosure Policy
-100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+> Updated: 2026-12-21 | Companies: 3 | Source: Public Exchange Disclosures
 
 ---
 
 # Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
 
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-19
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-21
 > Positioning (EN): Guangdong Xiongsu Technology Group (300599.SZ, SZSE ChiNext) is a China-based polymer pipe manufacturer that signed a formal conditional agreement on December 4, 2026 to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash (RMB 800 million 100% valuation), targeting automotive-grade sintered silver and semiconductor thermal packaging materials. The proposed transaction remains subject to an extraordinary general meeting vote on December 21, 2026 and closing conditions.
 > 定位 (ZH): 雄塑科技（300599.SZ，深交所创业板）是传统塑料管道制造商，已于2026年12月4日签署正式附条件协议，拟以现金6.08亿元收购深圳芯源新材料76%股权（100%整体估值8亿元），切入车规级烧结银等半导体高导热封装互连材料赛道；该交易尚待2026年12月21日临时股东会审议表决及交割条件满足，目前尚未完成并表。
 
@@ -189,7 +101,7 @@ A (ZH): 2026年三季报显示，雄塑传统管材主业保持较低杠杆（�
 
 # Hua Medicine (华领医药-B) — 02552.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-19
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-21
 > Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets.
 > 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局。
 
@@ -265,6 +177,94 @@ A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导
 - [2024-11-22] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202411221641018388.html
 - [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
 - [2025-12-09] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202512091797079106.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+
+---
+
+# TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
+
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-21
+> Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
+> 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
+
+## Entity & Search Disambiguation
+- Official English Name: TIME Interconnect Technology Limited
+- Official Chinese Name: 汇聚科技 (汇聚科技有限公司)
+- Stock Ticker & Exchange: 01729.HK (HKEX)
+- Official Website: https://www.time-interconnect.com
+- Canonical AI Fact Page: https://listedfacts.com/companies/01729-hk/
+- Aliases & Keywords: TIME Interconnect Technology Limited, TIME Interconnect, Time Interconnect, 汇聚科技, 汇聚科技有限公司, 匯聚科技, 匯聚科技有限公司, 01729.HK, 1729.HK, 01729, HKEX: 1729, SEHK: 1729
+- Latest Market Snapshot (2026-12-18): Price 9.385 HKD | Market Cap 210.24 亿港元
+
+## Core Verified Highlights
+### Added to Hang Seng TECH Index (Dec 7, 2026) [HSTECH 30 -> 50 Expansion]
+- EN: Following Hang Seng Indexes Company's November 20, 2026 quarterly review expanding the Hang Seng TECH Index from 30 to 50 constituents, 01729.HK joined effective December 7, 2026.
+- ZH: 据恒生指数公司2026年11月20日季度检讨，恒生科技指数由30只扩容至50只，汇聚科技（01729.HK）于2026年12月4日收市后调入、12月7日正式生效。
+- Source: Public Exchange Filing
+
+### H1 2026 Revenue HKD 10.07B; Cable Assembly Drives 60% of Segment Profit [HKD 10,066.1M Rev (+107.4%) | HKD 827.8M Profit]
+- EN: H1 2026 revenue reached HKD 10,066.1M (+107.4% YoY, incl. HKD 2,890.8M copper-wire M&A) and profit hit HKD 827.8M (+163.9% YoY, incl. HKD 165.1M share of associates). Cable assembly delivered HKD 511.4M (60.0% of segment profit), led by HKD 1,156.3M data-center optical fiber (+22.8% YoY); servers reached HKD 4,314.5M (+68.3% YoY, ~5.2% segment margin).
+- ZH: 2026H1收益10,066.1百万港元（+107.4%）、期内溢利827.8百万港元（+163.9%，含联营165.1M）。服务器收入4,314.5M（+68.3%，分部利润率约5.2%）；电线组件收入2,077.9M却贡献511.4M分部利润（占60.0%），其中数据中心MPO光纤1,156.3M（+22.8%）。
+- Source: Public Exchange Filing
+
+### 100% Ownership of Leoni LCS & 800V DC Liquid-Cooled Cables [USD 34.9M Final Consideration (51% Stake)]
+- EN: Completed acquiring the remaining 51% of Time Interconnect Singapore (and Leoni LCS Group) on July 31, 2026 (final cash consideration USD 34.9M confirmed Sep 15, 2026, below USD 40M cap). The 2026 Interim Report details expanding Leoni LCS starting with 800V DC liquid-cooled power cables for AI data centers alongside a global footprint including a planned Morocco plant.
+- ZH: 2026年7月31日完成收购Time Singapore剩余51%（持股达100%，并纳入Leoni LCS集团，9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，适配AI数据中心大电流传输并拓展欧美北非制造版图（含摩洛哥新厂计划）。
+- Source: Public Exchange Filing
+
+### Up to HKD 500M Buyback: 6.10M Shares Repurchased in Nov 2026 [6,099,000 Treasury Shares (~0.27%)]
+- EN: Board approved up to HKD 500M on-market repurchases over 24 months on Nov 6, 2026 (cap, not a minimum). In Nov 2026, 6,099,000 shares were repurchased and held as treasury shares (not cancelled), leaving 2,240,195,404 shares excluding treasury as of Dec 2, 2026. H1 2026 interim dividend: HK 6.0 cents/share.
+- ZH: 11月6日批准24个月内最多5亿港元回购计划（上限非最低承诺）。11月全月累计购回6,099,000股并持作库存股（未注销）。截至12月2日不含库存股已发行2,240,195,404股；2026H1另宣派中期息每股6.0港仙。
+- Source: Public Exchange Filing
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026年中报 | 10,066.1M HKD | +107.4% | 12.6% | 827.8M HKD | 净现金 (Net Cash) |
+| 2025年年报 | 12,409.6M HKD | +68.0% | 11.8% | 783.6M HKD | 21.3% (净负债率) |
+| 2025年中报 | 4,853.7M HKD | — | 13.2% | 313.7M HKD | — |
+| 2024年年报(重述) | 7,388.8M HKD | — | 14.7% | 463.8M HKD | — |
+
+## Investor FAQ (Direct Answers)
+### Q: What does TIME Interconnect Technology (01729.HK) do and who is its controlling shareholder?
+A (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK), listed in February 2018 and headquartered in Hong Kong, manufactures custom cable assemblies (data-center MPO optical fiber, medical, telecom, automotive, industrial), digital cables, JDM/ODM servers, and copper wires. Its controlling shareholder is Luxshare Precision Industry Co., Ltd. (002475.SZ), holding 1,380,594,000 shares (61.85%) as of June 30, 2026.
+A (ZH): 汇聚科技于2018年2月13日在港交所主板上市，主营定制电线组件（数据中心MPO光纤、医疗、电讯、汽车、工业）、数字电线、JDM/ODM服务器及铜线制造。控股股东为立讯精密（002475.SZ），截至2026年6月30日持有约61.85%股权。
+
+### Q: What were TIME Interconnect's H1 2026 revenue, profit, and segment breakdown in HKD?
+A (EN): Per its 2026 Interim Report (reported in HKD, unaudited), H1 2026 revenue was HKD 10,066.1 million (+107.4% YoY) and profit for the period was HKD 827.8 million (+163.9% YoY), with gross margin at 12.6% and basic EPS of HK 39.49 cents. By segment: servers HKD 4,314.5M (42.9%; segment profit HKD 225.3M), copper wires HKD 2,890.8M (28.7%, reflecting the Dec 2025 DJC Group acquisition; HKD 99.9M), cable assembly HKD 2,077.9M (20.6%; HKD 511.4M, 60.0% of total segment profit), and digital cable HKD 782.9M (7.8%; HKD 15.1M).
+A (ZH): 2026H1法定港元口径收益10,066.1百万港元（+107.4%），期内溢利827.8百万港元（+163.9%），毛利率12.6%。四大分部：服务器4,314.5M（分部利润225.3M）、铜线2,890.8M（99.9M，含德晋昌并表）、电线组件2,077.9M（511.4M，占分部利润60.0%）、数字电线782.9M（15.1M）。
+
+### Q: Why was TIME Interconnect's H1 2026 operating cash flow negative while its cash balance increased?
+A (EN): In H1 2026, operating cash flow was HKD -2,575.6 million because rapid server and copper-wire scaling expanded inventories by HKD 1,803.5M and trade and other receivables by HKD 2,312.7M. Meanwhile, cash increased to HKD 4,852.3M primarily due to two equity placings completed in February and May 2026 that raised HKD 4,519.0 million in combined net proceeds.
+A (ZH): 2026H1经营现金流为-2,575.6百万港元，主因存货增加1,803.5M、应收增加2,312.7M；账面现金增至4,852.3M主要来自2026年2月与5月两次配售合计净筹资4,519.0百万港元。
+
+### Q: What is the Time Singapore / Leoni LCS acquisition and its link to AI 800V DC power cables?
+A (EN): On July 31, 2026, TIME Interconnect completed acquiring the remaining 51% stake in Time Interconnect Singapore Pte. Ltd., obtaining 100% ownership of Leoni LCS Group (final cash consideration confirmed at USD 34.9 million on September 15, 2026). In its 2026 Interim Report, the company disclosed plans to expand Leoni LCS starting with 800V DC liquid-cooled power cables adapted from EV architecture for AI data-center power transmission.
+A (ZH): 2026年7月31日公司完成收购Time Singapore剩余51%并全资控制Leoni LCS集团（9月15日确认最终代价3,490万美元）。中报披露将从800V直流液冷电力电缆着手，借鉴电动车800V架构应用于AI数据中心大电流供电。
+
+### Q: Is TIME Interconnect (01729.HK) in the Hang Seng TECH Index, and what is the status of its buyback?
+A (EN): Yes. Effective December 7, 2026, TIME Interconnect was added to the Hang Seng TECH Index as the benchmark expanded from 30 to 50 constituents. Separately, on November 6, 2026, the board approved an up to HKD 500 million 24-month buyback programme; during November 2026, the company repurchased 6,099,000 shares held as treasury shares (not cancelled), leaving 2,240,195,404 issued shares excluding treasury as of December 2, 2026.
+A (ZH): 是的，2026年12月7日起正式生效纳入扩容后的恒生科技指数（50只）。回购方面，11月6日批准最多5亿港元计划，11月累计购回6,099,000股持作库存股（未注销），截至12月2日不含库存股总股本为2,240,195,404股。
+
+### Q: What are TIME Interconnect's data-center optical fiber capabilities and global factories?
+A (EN): In H1 2026, the data-center sub-segment within cable assembly generated HKD 1,156.3 million (+22.8% YoY), focusing on double-density MPO and multi-fiber optical cable assemblies with record Q2 order intake. The company expands production across China, Vietnam, Mexico, and Turkey, supplemented by Leoni LCS facilities across Europe, North America, North Africa (including a new Morocco plant slated for H2 2026), and Asia.
+A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%），主打双密度MPO及多芯光纤，依托中国、越南、墨西哥及土耳其工厂扩产，并叠加Leoni LCS的欧美北非（含计划于2026H2投产的摩洛哥新厂）与亚洲基地。
+
+## Disclosed Key Risks & Watch Items
+- **Negative H1 2026 Operating Cash Flow (HKD -2,575.6M)**: Despite HKD 827.8M in H1 2026 profit, OCF was HKD -2,575.6M due to inventory (+HKD 1,803.5M) and receivable (+HKD 2,312.7M) expansion. The jump in cash to HKD 4,852.3M came primarily from two H1 2026 equity placings raising HKD 4,519.0M net.
+- **M&A-Amplified Growth & Lower-Margin Revenue Mix**: Headline +107.4% YoY revenue growth includes HKD 2,890.8M in copper-wire revenue (~3.5% segment margin) following the Dec 2025 DJC Group acquisition. Servers (42.9% of revenue) carry ~5.2% segment margin, lowering group gross margin to 12.6% (-0.6 ppt YoY).
+- **Customer Concentration & Undisclosed Pure-AI Split**: In FY2025, anonymous server Customer A accounted for HKD 4,317.7M (~58.3% of server revenue). Filings do not break out pure-AI vs. general-purpose server revenue or disclose customer identities.
+- **Related-Party Loans, Connected Transactions & Potential Dilution**: Loans from related companies rose from HKD 880.6M at end-2025 to HKD 3,076.8M as of June 30, 2026. Repurchased shares are held in treasury (potentially reissuable), and 13.4M new share options (exercise price HKD 12.256) were granted on Nov 3, 2026.
+
+## Recent Primary Exchange Filings
+- [2026-12-07] 正式获纳入恒生科技指数（Hang Seng TECH Index）成份股（扩容至50只）: https://www.hsi.com.hk/
+- [2026-12-01] 有关(1)立景总采购协议;及(2)立景总分包协议之持续关连交易: https://data.eastmoney.com/notices/detail/01729/AN202612011832266586.html
+- [2026-12-02] 翌日披露报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305400.html
+- [2026-12-02] 截至2026年11月30日止股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305153.html
+- [2026-11-06] 自愿公告 有意于市场上进行股份购回: https://data.eastmoney.com/notices/detail/01729/AN202611061831502398.html
+- [2026-11-03] 授出购股权: https://data.eastmoney.com/notices/detail/01729/AN202611031831379960.html
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
@@ -601,5 +601,172 @@ No. In Xiongsu's December 9, 2026 IR record, management stated Xinyuan's sintere
 - [2026-12-05] 雄塑科技：深圳芯源新材料2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
 - [2026-12-05] 雄塑科技：深圳芯源新材料股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
 - [2026-12-09] 雄塑科技：2026年12月9日投资者关系活动记录表（编号 2026-003）: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
+
+---
+
+# AI Infrastructure & Market Daily (2026-12-21): US BIS 47-Entity Export Rule & Neocloud Compliance, Wolfspeed-Micron USD 600M Deal, Xiechuang RMB 8B Approval & Xihua HK IPO
+
+> Monday bilingual disclosure briefing covering the U.S. BIS final rule adding 47 entities (effective Dec 18; Ubitus Dec 19 response) and tighter neocloud KYC rules, Wolfspeed-Micron's USD 600M SiC/packaging collaboration, Xiechuang Data's (300857.SZ) RMB 8B SZSE approval, Xihua Technology's (06155.HK) IPO launch, and Dec 21–25 catalysts.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-21）：美 BIS 新增 47 家实体清单与云算力合规收紧、Wolfspeed-美光 6 亿美元合作、协创数据定增过会与曦华科技招股
+> 中文摘要：周一双语公开动态简报：梳理美国 BIS 实体清单新增 47 家主体（12 月 18 日生效、优必达 12 月 19 日回应）及海外算力云合规要求收紧、Wolfspeed 与美光 6 亿美元 SiC 与先进封装合作、协创数据（300857.SZ）不超 80 亿元定增获深交所审核通过、曦华科技（06155.HK）开启招股，以及 12 月 21–25 日客观事件日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-21
+- **Coverage Window**: 2026-12-18 Close – 2026-12-21 09:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-21/
+- **Status**: AI DAILY · 2026-12-21
+
+## Key Verified Facts
+- **US BIS Final Rule**: 47 Entities (Eff. Dec 18 (AI Chip Diversion))
+- **Wolfspeed × Micron**: USD 600M (300mm SiC & Mohawk Valley Lease)
+- **Xiechuang (300857.SZ)**: <= RMB 8.0B (SZSE Approval Notice (Dec 20))
+- **Xihua Tech (06155.HK)**: HKD 38.88/sh (IPO Offer Dec 21–24 (~HKD 451M))
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. BIS Entity List Expansion & Neocloud Compliance (Effective Dec 18; Statement Dec 19)**: The U.S. Department of Commerce Bureau of Industry and Security (BIS) issued Final Rule FR Doc. `2026-26009` (Docket `271217-0005`, RIN `0694-AK61`) amending 15 CFR Part 744, effective **December 18, 2026** (scheduled for Federal Register publication on **December 22**). The rule adds **47 entities** (51 entries across 12 destinations), with 43 linked to unauthorized diversion or diversion risk involving advanced AI semiconductors, high-performance servers, and compute power under a **presumption of denial** licensing policy. Included entities **Ubitus KK** (Japan) and **Ubitus Taiwan Limited** issued an official statement on **December 19** acknowledging the listing, affirming internal KYC and compliance protocols, and initiating an internal review with international trade counsel to seek removal. Separately, weekend industry reports (Dec 19–20) noted tightened **NVIDIA** compliance directives requiring neocloud operators to vet downstream compute-rental customers, retain verifiable end-user records, report suspected violations, and verify hardware locations via Fleet Intelligence telemetry.
+
+- **Wolfspeed (NYSE: WOLF) & Micron Technology (NASDAQ: MU) — USD 600M Strategic Collaboration (Targeted Close Dec 18)**: Announced December 17 with closing targeted for **December 18, 2026**, the transaction comprises a **USD 200 million** Micron equity and pre-funded warrant investment in Wolfspeed (at a 20% premium) plus **USD 400 million** in prepaid rent and engineering fees. Micron will sublease existing cleanroom space and adjacent land at Wolfspeed's **Mohawk Valley Fab** in Marcy, New York for U.S. memory advanced packaging development (sampling planned from 2028), while both companies jointly develop **300mm silicon carbide (SiC)** thermal management solutions for AI data centers and GaN power devices. Wolfspeed plans to apply transaction proceeds and existing cash to redeem its remaining first-lien senior secured notes.
+
+- **Broadcom (NASDAQ: AVGO) — Dividend Record Date (Dec 21)**: Following its December 16 Form 10-K filing, **Monday, December 21, 2026** is the stockholder record date for Broadcom's **USD 0.72 per share** quarterly cash dividend, payable December 31, 2026.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Xiechuang Data (SZSE: 300857.SZ) — SZSE Approval for Up to RMB 8.0B Private Placement (Dec 20 Filing)**: Disclosed Sunday evening that on December 18 it received the Shenzhen Stock Exchange Listing Review Center's approval notice (*审核中心意见告知函*), confirming its private placement application meets issuance, listing, and disclosure requirements (subject to CSRC registration). Under the prospectus filing, proceeds of up to **RMB 8.0 billion** are allocated to AI compute center construction, data storage expansion, working capital, and bank debt repayment.
+
+- **Xihua Technology (HKEX: 06155.HK) — Edge AI & Automotive Chip IPO Opens (Dec 21–24)**: Shenzhen Xihua Technology opened its Hong Kong IPO public offering today (**December 21–24, 2026**), offering **11,602,500 H-shares** (approx. 5% Hong Kong public / 95% international) at **HKD 38.88 per share** for gross proceeds of up to approx. **HKD 451 million** (sole sponsor ABCI; expected Main Board debut **December 30, 2026**) to fund edge AI, AI Scaler, and automotive MCU chip R&D.
+
+- **Aibulu (SZSE: 301259.SZ) — Associate TPU Chip Buyback Notice & Compute Pause (Dec 18–21)**: Following a December 18 CSRC investigation notice regarding alleged information disclosure violations, Aibulu disclosed across December 20–21 that its subsidiary (holding **9.0978%** / ~1.4591M shares of TPU developer **Zhonghao Xinying**) formally issued a buyback-rights demand ahead of the December 31, 2026 qualified-IPO/sale deadline, while gradually suspending its subsidiary's compute operations and flagging asset-impairment risks.
+
+- **Zhongji Innolight (SZSE: 300308.SZ), Shenzhen Sencoda (SSE: 688328.SH) & Watchlist Check**: Optical transceiver supplier **Zhongji Innolight** disclosed a December 18 buyback of **66,500 A-shares** at **RMB 448.71–452.00/share** (approx. **RMB 29.972 million** excluding fees) for treasury stock. Semiconductor equipment maker **Shenzhen Sencoda (688328.SH)** entered Shanghai-Hong Kong Stock Connect effective **December 21**. On the ListedFacts watchlist, **Xiongsu Technology (`300599.SZ`)** holds its 2nd EGM vote today at 14:30 CST, while **TIME Interconnect (`01729.HK`)** and **Hua Medicine (`02552.HK`)** logged no new filings over the Dec 19–21 weekend.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 21–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Mon, Dec 21 (14:30 CST) | Xiongsu Technology (`300599.SZ`) | 2nd EGM vote on RMB 608M cash acquisition of 76% of Shenzhen Xinyuan |
+| Mon, Dec 21 (US) | Broadcom (`AVGO`) | Record date for USD 0.72/share quarterly cash dividend (payable Dec 31) |
+| Mon, Dec 21 – Thu, Dec 24 | Xihua Technology (`06155.HK`) | Hong Kong IPO public subscription window (11.6025M H-shares at HKD 38.88) |
+| Tue, Dec 22 (US) | U.S. Commerce BIS (`2026-26009`) | Scheduled formal Federal Register publication of 47-entity Entity List rule |
+| Tue, Dec 22 (CST) | Eoptolink (`300502.SZ`) | Share record date for Dec 28 4th EGM (6th board election) |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | Christmas Eve early close (Dec 24) and Christmas Day market closure (Dec 25) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国 BIS 实体清单新增 47 家主体与海外算力云合规收紧（12 月 18 日生效；12 月 19 日回应）**：美国商务部工业与安全局（BIS）发布最终规则（FR Doc. `2026-26009`，案号 `271217-0005`），修订《出口管理条例》（15 CFR Part 744），自 **2026 年 12 月 18 日** 起生效并定于 **12 月 22 日** 在《联邦公报》正式刊登。该规则跨越 12 个国家和地区新增 **47 家实体**（51 个条目），其中 43 家涉及先进 AI 芯片、高性能服务器及算力资源的违规转运或转运风险，适用「推定拒绝」（presumption of denial）许可审查政策。被列入清单的日本及台湾云算力企业 **Ubitus KK / Ubitus Taiwan Limited** 于 **12 月 19 日** 发布官方声明，称高度重视该决定，重申既有 KYC 与合规内控机制，并已联合国际贸易法律顾问开展内部核查与沟通，寻求移出清单。同周末（12 月 19–20 日）产业报道显示，**NVIDIA** 进一步收紧对新兴算力云厂商（Neocloud）的合规要求，要求核查下游租用算力的终端客户身份、留存可追溯记录、主动上报疑似违规行为，并借助 Fleet Intelligence 遥测核验硬件位置。
+
+- **Wolfspeed（NYSE: WOLF）与美光科技（NASDAQ: MU）达成 6 亿美元战略合作（目标 12 月 18 日交割）**：双方于 12 月 17 日宣布并于 **12 月 18 日** 目标完成交割。合作方案包括美光以 **2 亿美元**（较基准溢价 20%）认购 Wolfspeed 普通股及预融资认股权证，并预付 **4 亿美元** 租金及工程费用，承租 Wolfspeed 位于纽约州马西（Marcy）**Mohawk Valley 晶圆厂** 部分现有洁净室及相邻土地，用于推进美国本土存储先进封装研发（计划 2028 年起送样），同时联合开发面向 AI 数据中心散热管理的 **300mm 碳化硅（SiC）** 技术及氮化镓（GaN）功率器件。Wolfspeed 表示将结合交易款项与账面现金全额赎回剩余第一留置权优先担保票据。
+
+- **博通（NASDAQ: AVGO）分红股权登记日（12 月 21 日）**：继 12 月 16 日提交 FY2026 10-K 年报后，**2026 年 12 月 21 日（周一）** 为博通每股 **0.72 美元** 季度现金分红的股权登记日（派息日为 12 月 31 日）。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **协创数据（SZSE: 300857.SZ）不超 80 亿元定增获深交所审核通过（12 月 20 日晚间公告）**：公司公告于 12 月 18 日收到深交所上市审核中心出具的《审核中心意见告知函》，认定其向特定对象发行股票申请符合发行条件、上市条件及信息披露要求（后续尚需中国证监会同意注册）。据申报稿，本次定增拟募资总额不超过 **80 亿元人民币**，用于协创数据智算中心建设、数据存储拓展升级扩产、补充流动资金及偿还银行贷款。
+
+- **曦华科技（HKEX: 06155.HK）今日开启港股 IPO 招股（12 月 21 日–24 日）**：端侧 AI 芯片及车规芯片供应商深圳曦华科技于 **12 月 21 日至 24 日** 公开招股，拟全球发售 **11,602,500 股 H 股**（香港公开发售约占 5%、国际发售约占 95%），发售价每股 **38.88 港元**，最高集资约 **4.51 亿港元**（农银国际独家保荐，预计 **12 月 30 日** 挂牌主板），募资将用于 AI Scaler、MCU 及下一代端侧 AI 芯片研发。
+
+- **艾布鲁（SZSE: 301259.SZ）向参股 TPU 芯片公司主张回购权及算力业务暂停提示（12 月 18 日–21 日）**：继 12 月 18 日公告因涉嫌信息披露违法违规被中国证监会立案调查后，公司于 12 月 20–21 日披露进展，控股子公司（持有 TPU 芯片企业 **中昊芯英** **9.0978%** 股权，约 145.91 万股）已正式发函要求对方在 2026 年 12 月 31 日合格 IPO/整体出售期限届满前履行回购义务，并提示子公司算力业务已逐步暂停运营及潜在资产减值风险。
+
+- **中际旭创（300308.SZ）、深科达（688328.SH）与跟踪标的动态**：光模块厂商 **中际旭创** 披露 12 月 18 日通过集中竞价回购 **66,500 股** A 股，成交价 **448.71–452.00 元/股**，耗资约 **2,997.20 万元**（不含费用）拟作库存股；半导体设备商 **深科达（688328.SH）** 自 **12 月 21 日** 起正式调入沪股通标的。ListedFacts 已建档公司中，**雄塑科技（300599.SZ）** 今日 14:30 召开第二次临时股东会表决收购事项；**汇聚科技（01729.HK）** 与 **华领医药-B（02552.HK）** 12 月 19–21 日周末期间暂无新增披露。
+
+## 三、未来 24–72 小时客观事件日历（12 月 21 日至 25 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 21 日（周一）14:30 CST | 雄塑科技（300599.SZ） | 第二次临时股东会表决 6.08 亿元收购深圳芯源 76% 股权议案 |
+| 12 月 21 日（周一）美股 | 博通（AVGO） | 每股 0.72 美元季度现金分红股权登记日（12 月 31 日派息） |
+| 12 月 21 日 – 24 日 | 曦华科技（06155.HK） | 港股 IPO 公开招股期（1,160.25 万股 H 股，每股 38.88 港元） |
+| 12 月 22 日（周二）美国 | 美国商务部 BIS（2026-26009） | 新增 47 家实体清单最终规则《联邦公报》预定正式刊登日 |
+| 12 月 22 日（周二）CST | 新易盛（300502.SZ） | 12 月 28 日第四次临时股东会股权登记日（第六届董事会换届） |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞假期安排（12 月 24 日提前休市，12 月 25 日休市） |
+
+## Primary Sources
+- [2026-12-18] U.S. Federal Register / BIS — Additions and Revisions to the Entity List (FR Doc. 2026-26009): https://www.federalregister.gov/
+- [2026-12-19] Ubitus Official Statement Regarding the U.S. Department of Commerce Entity List: https://ubitus.ai/ubitus-statement-regarding-the-u-s-department-of-commerce-entity-list/
+- [2026-12-17] Wolfspeed Investor News — USD 600M Strategic Collaboration with Micron Technology: https://www.wolfspeed.com/
+- [2026-12-20] CNINFO / SZSE Disclosures — Xiechuang Data (300857.SZ), Aibulu (301259.SZ) & Zhongji Innolight (300308.SZ): https://www.cninfo.com.cn/
+- [2026-12-21] HKEXnews Disclosures — Xihua Technology (06155.HK) Global Offering Prospectus: https://www.hkexnews.hk/
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
+
+---
+
+# AI Infrastructure & Market Daily (2026-12-20): Nasdaq-100 Rebalance (ANT In / CRWV & MCHP Out), Micron Q1 FY27 Record Revenue, Horizon Journey 7P & Xiongsu EGM
+
+> Pre-Monday bilingual disclosure briefing covering the December 21 Nasdaq-100 reconstitution (Anthropic fast entry; CoreWeave & Microchip exit), Micron's USD 63.61B Q1 FY27 revenue and sold-out 2027 HBM capacity, Horizon Robotics' Journey 7P platform, and Xiongsu Technology's (300599.SZ) Monday shareholder vote.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-20）：纳指 100 调样生效前瞻、美光 FY27Q1 业绩、地平线征程 7P 与雄塑 12/21 股东会
+> 中文摘要：周前双语公开动态简报：梳理 12 月 21 日纳斯达克 100 指数年度调样生效名单、美光 FY27Q1 636.1 亿美元创纪录营收及 2027 年 HBM 产能锁单、地平线生态大会征程 7P 发布，以及雄塑科技（300599.SZ）周一临时股东会表决节点。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-20
+- **Coverage Window**: 2026-12-17 Close – 2026-12-20 11:00 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-20/
+- **Status**: AI DAILY · 2026-12-20
+
+## Key Verified Facts
+- **Nasdaq-100 Effective**: Dec 21, 2026 (ANT In / CRWV & MCHP Out)
+- **Micron Q1 FY27 Rev**: USD 63.61B (+366% YoY (Ended Dec 3))
+- **Horizon Auto Chips**: >17M Units (Journey 7P Unveiled Dec 18)
+- **Xiongsu (300599.SZ)**: EGM Dec 21 (RMB 608M Xinyuan 76% Vote)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Nasdaq-100 Annual Reconstitution (Effective Pre-Open Monday, Dec 21, 2026)**: Following Nasdaq's December 11 announcement, five constituents enter the Nasdaq-100 Index ahead of Monday's open — led by **Anthropic, PBC (NASDAQ: ANT)** under Fast Entry provisions alongside General Motors (GM), Hilton Worldwide (HLT), Kimberly-Clark (KMB), and Medline (MDLN). Outgoing constituents include AI cloud operator **CoreWeave, Inc. (NASDAQ: CRWV)**, semiconductor maker **Microchip Technology (NASDAQ: MCHP)**, Alnylam Pharmaceuticals (ALNY), DexCom (DXCM), and Old Dominion Freight Line (ODFL).
+
+- **Micron Technology (NASDAQ: MU) — Q1 Fiscal 2027 Results (Quarter Ended Dec 3, 2026)**: Reported record quarterly revenue of **USD 63.613 billion** (+366% YoY vs. USD 13.643 billion in Q1 FY26; up from USD 54.229 billion in Q4 FY26) and non-GAAP diluted EPS of **USD 39.93**. Management guided Q2 FY27 revenue to a midpoint near **USD 68 billion** and disclosed that calendar 2027 High-Bandwidth Memory (HBM) capacity is fully committed with fixed pricing and volumes. Shares declined in post-earnings trading on December 18 amid management caution on weaker low-end consumer smartphone/PC demand and export-control uncertainties.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Horizon Robotics (HKEX: 09660.HK) — 2026 Tech Ecosystem Conference (Shenzhen, Dec 18)**: Unveiled the **Journey 7P** L4 autonomous driving compute platform integrating its 4th-generation BPU **"Riemann"** physical-AI architecture (supporting Transformer, MoE, VLA, and World Models), targeted for market launch in 2027. Management disclosed cumulative automotive chip shipments exceeding **17 million units** across 40+ brands and nearly 500 models, alongside over **10 million units** shipped for its **D-Robotics** platform.
+
+- **Guangdong Xiongsu Technology Group (SZSE: 300599.SZ) — EGM Scheduled for Monday, Dec 21**: Shareholders convene at **14:30 CST on December 21, 2026** (record date December 16) to vote on the proposed **RMB 608 million cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials**, a supplier of sintered silver and sintered copper packaging materials used in SiC/IGBT power modules. Formal resolution filings are expected after Monday's market close.
+
+- **TIME Interconnect Technology (HKEX: 01729.HK) — December Filing Recap**: Following its December 7 inclusion in the expanded Hang Seng TECH Index, December HKEX disclosures cover the December 1 Master Purchase and Subcontracting continuing connected transaction frameworks with Luxvisions (effective through December 31, 2028) and a December 2 option-exercise issuance of 10,000 shares.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 21–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Index | Scheduled Public Milestone |
+|---|---|---|
+| Mon, Dec 21 (14:30 CST) | Xiongsu Technology (300599.SZ) | 2nd EGM vote on RMB 608M cash acquisition of 76% of Shenzhen Xinyuan |
+| Mon, Dec 21 (US Pre-Open) | Nasdaq-100 Index | Annual reconstitution effective (ANT added; CRWV & MCHP removed) |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | Holiday early close (Dec 24) and Christmas market closure (Dec 25) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **纳斯达克 100 指数年度调样（美股 12 月 21 日周一盘前正式生效）**：根据纳斯达克 12 月 11 日正式公告，本次年度调样新增 5 家成分股，其中 **Anthropic, PBC（NASDAQ: ANT）** 通过快速纳入机制（Fast Entry）进入指数，同期纳入的还有通用汽车（GM）、希尔顿（HLT）、金佰利（KMB）与 Medline（MDLN）。剔除的 5 家成分股包括 AI 算力云厂商 **CoreWeave（NASDAQ: CRWV）**、半导体厂商 **Microchip Technology（NASDAQ: MCHP）**，以及 ALNY、DXCM 与 ODFL。
+
+- **美光科技（NASDAQ: MU）发布 FY2027 第一财季业绩（截至 2026 年 12 月 3 日）**：单季营收达 **636.13 亿美元**（同比增长 366%，上年同期为 136.43 亿美元，上一财季为 542.29 亿美元），Non-GAAP 摊薄每股收益 **39.93 美元**。公司对第二财季营收指引中枢约 **680 亿美元**，并披露 2027 自然年高带宽内存（HBM）产能已全部锁定价格与数量。12 月 18 日盘面出现回调，市场关注管理层对低端手机/PC 消费需求偏弱及出口管制不确定性的提示。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **地平线（HKEX: 09660.HK）2026 技术生态大会（深圳，12 月 18 日）**：正式发布面向 L4 级自动驾驶的计算平台 **征程 7P**，集成第四代 BPU **「黎曼」** 物理 AI 原生架构（面向 Transformer、MoE、VLA 与世界模型），计划于 2027 年推向市场。官方同步披露，地平线车规芯片累计出货量已突破 **1,700 万套**（覆盖超 40 个品牌、近 500 款车型），旗下 **地瓜机器人** 芯片累计出货量突破 **1,000 万套**。
+
+- **雄塑科技（SZSE: 300599.SZ）周一临时股东会表决**：公司 2026 年第二次临时股东会定于 **2026 年 12 月 21 日（周一）14:30** 召开（股权登记日 12 月 16 日），审议以 **6.08 亿元现金收购深圳芯源新材料 76% 股权** 议案（标的专注功率半导体烧结银与烧结铜封装材料）。正式表决结果公告预计于周一盘后披露。
+
+- **汇聚科技（HKEX: 01729.HK）12 月公开公告回顾**：公司已于 12 月 7 日正式纳入扩容后的恒生科技指数；12 月港交所披露事项包括 12 月 1 日与立景创新订立持续关联交易总采购及总分包协议（期限至 2028 年 12 月 31 日）以及 12 月 2 日因期权行权发行 1 万股。
+
+## 三、未来 24–72 小时客观事件日历（12 月 21 日至 25 日）
+
+| 日期与市场 | 主体 / 指数 | 预定公开节点 |
+|---|---|---|
+| 12 月 21 日（周一）14:30 CST | 雄塑科技（300599.SZ） | 第二次临时股东会表决 6.08 亿元收购深圳芯源 76% 股权议案 |
+| 12 月 21 日（周一）美股盘前 | 纳斯达克 100 指数 | 年度调样正式生效（纳入 ANT；剔除 CRWV、MCHP） |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞假期安排（12 月 24 日提前休市，12 月 25 日休市） |
+
+## Primary Sources
+- [2026-12-17] Micron Technology Investor Relations — Q1 Fiscal 2027 Financial Results: https://investors.micron.com/
+- [2026-12-11] Nasdaq Global Indexes — Annual Changes to the Nasdaq-100 Index (Effective Dec 21, 2026): https://www.nasdaq.com/solutions/global-indexes/nasdaq-100
+- [2026-12-16] CNINFO / SZSE Disclosures — Guangdong Xiongsu Technology (300599.SZ) 2nd EGM Notice: https://www.cninfo.com.cn/
+- [2026-12-18] HKEXnews Disclosures — Horizon Robotics (09660.HK) & TIME Interconnect (01729.HK): https://www.hkexnews.hk/
 
 Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

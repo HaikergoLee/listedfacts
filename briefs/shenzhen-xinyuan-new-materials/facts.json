@@ -6,7 +6,9 @@
   "kicker": "TARGET PROFILE",
   "canonical_url": "https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/",
   "as_of": "2026-12-17",
+  "coverage_window": "",
   "status": "Proposed 76% Acquisition · EGM Dec 21, 2026",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "title_en": "Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials",
   "title_zh": "深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务",
   "summary_en": "Verified bilingual profile of Shenzhen Xinyuan New Materials (founded 2022), covering its sintered silver/copper packaging products, BYD and CRRC client disclosures, pre-deal shareholders, and audited FY2025–H1 2026 financials.",
@@ -54,6 +56,7 @@
     "BYD",
     "CRRC Times Electric"
   ],
+  "related_company_slugs": [],
   "qa": [
     {
       "q_en": "Is Shenzhen Xinyuan New Materials a publicly traded company?",

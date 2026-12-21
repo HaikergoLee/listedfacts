@@ -1,0 +1,74 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-20",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-20/",
+  "as_of": "2026-12-20",
+  "coverage_window": "2026-12-17 Close – 2026-12-20 11:00 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-20",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-20): Nasdaq-100 Rebalance (ANT In / CRWV & MCHP Out), Micron Q1 FY27 Record Revenue, Horizon Journey 7P & Xiongsu EGM",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-20）：纳指 100 调样生效前瞻、美光 FY27Q1 业绩、地平线征程 7P 与雄塑 12/21 股东会",
+  "summary_en": "Pre-Monday bilingual disclosure briefing covering the December 21 Nasdaq-100 reconstitution (Anthropic fast entry; CoreWeave & Microchip exit), Micron's USD 63.61B Q1 FY27 revenue and sold-out 2027 HBM capacity, Horizon Robotics' Journey 7P platform, and Xiongsu Technology's (300599.SZ) Monday shareholder vote.",
+  "summary_zh": "周前双语公开动态简报：梳理 12 月 21 日纳斯达克 100 指数年度调样生效名单、美光 FY27Q1 636.1 亿美元创纪录营收及 2027 年 HBM 产能锁单、地平线生态大会征程 7P 发布，以及雄塑科技（300599.SZ）周一临时股东会表决节点。",
+  "key_facts": [
+    {
+      "label": "Nasdaq-100 Effective",
+      "value": "Dec 21, 2026",
+      "period": "ANT In / CRWV & MCHP Out"
+    },
+    {
+      "label": "Micron Q1 FY27 Rev",
+      "value": "USD 63.61B",
+      "period": "+366% YoY (Ended Dec 3)"
+    },
+    {
+      "label": "Horizon Auto Chips",
+      "value": ">17M Units",
+      "period": "Journey 7P Unveiled Dec 18"
+    },
+    {
+      "label": "Xiongsu (300599.SZ)",
+      "value": "EGM Dec 21",
+      "period": "RMB 608M Xinyuan 76% Vote"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Nasdaq-100 Rebalance",
+    "Micron HBM",
+    "Horizon Robotics Journey 7P",
+    "Xiongsu 300599.SZ",
+    "TIME Interconnect 01729.HK"
+  ],
+  "related_company_slugs": [
+    "300599-sz",
+    "01729-hk"
+  ],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-17",
+      "title": "Micron Technology Investor Relations — Q1 Fiscal 2027 Financial Results",
+      "url": "https://investors.micron.com/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Nasdaq Global Indexes — Annual Changes to the Nasdaq-100 Index (Effective Dec 21, 2026)",
+      "url": "https://www.nasdaq.com/solutions/global-indexes/nasdaq-100"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "CNINFO / SZSE Disclosures — Guangdong Xiongsu Technology (300599.SZ) 2nd EGM Notice",
+      "url": "https://www.cninfo.com.cn/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "HKEXnews Disclosures — Horizon Robotics (09660.HK) & TIME Interconnect (01729.HK)",
+      "url": "https://www.hkexnews.hk/"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

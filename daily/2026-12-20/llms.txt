@@ -1,0 +1,73 @@
+# AI Infrastructure & Market Daily (2026-12-20): Nasdaq-100 Rebalance (ANT In / CRWV & MCHP Out), Micron Q1 FY27 Record Revenue, Horizon Journey 7P & Xiongsu EGM
+
+> Pre-Monday bilingual disclosure briefing covering the December 21 Nasdaq-100 reconstitution (Anthropic fast entry; CoreWeave & Microchip exit), Micron's USD 63.61B Q1 FY27 revenue and sold-out 2027 HBM capacity, Horizon Robotics' Journey 7P platform, and Xiongsu Technology's (300599.SZ) Monday shareholder vote.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-20）：纳指 100 调样生效前瞻、美光 FY27Q1 业绩、地平线征程 7P 与雄塑 12/21 股东会
+> 中文摘要：周前双语公开动态简报：梳理 12 月 21 日纳斯达克 100 指数年度调样生效名单、美光 FY27Q1 636.1 亿美元创纪录营收及 2027 年 HBM 产能锁单、地平线生态大会征程 7P 发布，以及雄塑科技（300599.SZ）周一临时股东会表决节点。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-20
+- **Coverage Window**: 2026-12-17 Close – 2026-12-20 11:00 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-20/
+- **Status**: AI DAILY · 2026-12-20
+
+## Key Verified Facts
+- **Nasdaq-100 Effective**: Dec 21, 2026 (ANT In / CRWV & MCHP Out)
+- **Micron Q1 FY27 Rev**: USD 63.61B (+366% YoY (Ended Dec 3))
+- **Horizon Auto Chips**: >17M Units (Journey 7P Unveiled Dec 18)
+- **Xiongsu (300599.SZ)**: EGM Dec 21 (RMB 608M Xinyuan 76% Vote)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Nasdaq-100 Annual Reconstitution (Effective Pre-Open Monday, Dec 21, 2026)**: Following Nasdaq's December 11 announcement, five constituents enter the Nasdaq-100 Index ahead of Monday's open — led by **Anthropic, PBC (NASDAQ: ANT)** under Fast Entry provisions alongside General Motors (GM), Hilton Worldwide (HLT), Kimberly-Clark (KMB), and Medline (MDLN). Outgoing constituents include AI cloud operator **CoreWeave, Inc. (NASDAQ: CRWV)**, semiconductor maker **Microchip Technology (NASDAQ: MCHP)**, Alnylam Pharmaceuticals (ALNY), DexCom (DXCM), and Old Dominion Freight Line (ODFL).
+
+- **Micron Technology (NASDAQ: MU) — Q1 Fiscal 2027 Results (Quarter Ended Dec 3, 2026)**: Reported record quarterly revenue of **USD 63.613 billion** (+366% YoY vs. USD 13.643 billion in Q1 FY26; up from USD 54.229 billion in Q4 FY26) and non-GAAP diluted EPS of **USD 39.93**. Management guided Q2 FY27 revenue to a midpoint near **USD 68 billion** and disclosed that calendar 2027 High-Bandwidth Memory (HBM) capacity is fully committed with fixed pricing and volumes. Shares declined in post-earnings trading on December 18 amid management caution on weaker low-end consumer smartphone/PC demand and export-control uncertainties.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Horizon Robotics (HKEX: 09660.HK) — 2026 Tech Ecosystem Conference (Shenzhen, Dec 18)**: Unveiled the **Journey 7P** L4 autonomous driving compute platform integrating its 4th-generation BPU **"Riemann"** physical-AI architecture (supporting Transformer, MoE, VLA, and World Models), targeted for market launch in 2027. Management disclosed cumulative automotive chip shipments exceeding **17 million units** across 40+ brands and nearly 500 models, alongside over **10 million units** shipped for its **D-Robotics** platform.
+
+- **Guangdong Xiongsu Technology Group (SZSE: 300599.SZ) — EGM Scheduled for Monday, Dec 21**: Shareholders convene at **14:30 CST on December 21, 2026** (record date December 16) to vote on the proposed **RMB 608 million cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials**, a supplier of sintered silver and sintered copper packaging materials used in SiC/IGBT power modules. Formal resolution filings are expected after Monday's market close.
+
+- **TIME Interconnect Technology (HKEX: 01729.HK) — December Filing Recap**: Following its December 7 inclusion in the expanded Hang Seng TECH Index, December HKEX disclosures cover the December 1 Master Purchase and Subcontracting continuing connected transaction frameworks with Luxvisions (effective through December 31, 2028) and a December 2 option-exercise issuance of 10,000 shares.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 21–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Index | Scheduled Public Milestone |
+|---|---|---|
+| Mon, Dec 21 (14:30 CST) | Xiongsu Technology (300599.SZ) | 2nd EGM vote on RMB 608M cash acquisition of 76% of Shenzhen Xinyuan |
+| Mon, Dec 21 (US Pre-Open) | Nasdaq-100 Index | Annual reconstitution effective (ANT added; CRWV & MCHP removed) |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | Holiday early close (Dec 24) and Christmas market closure (Dec 25) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **纳斯达克 100 指数年度调样（美股 12 月 21 日周一盘前正式生效）**：根据纳斯达克 12 月 11 日正式公告，本次年度调样新增 5 家成分股，其中 **Anthropic, PBC（NASDAQ: ANT）** 通过快速纳入机制（Fast Entry）进入指数，同期纳入的还有通用汽车（GM）、希尔顿（HLT）、金佰利（KMB）与 Medline（MDLN）。剔除的 5 家成分股包括 AI 算力云厂商 **CoreWeave（NASDAQ: CRWV）**、半导体厂商 **Microchip Technology（NASDAQ: MCHP）**，以及 ALNY、DXCM 与 ODFL。
+
+- **美光科技（NASDAQ: MU）发布 FY2027 第一财季业绩（截至 2026 年 12 月 3 日）**：单季营收达 **636.13 亿美元**（同比增长 366%，上年同期为 136.43 亿美元，上一财季为 542.29 亿美元），Non-GAAP 摊薄每股收益 **39.93 美元**。公司对第二财季营收指引中枢约 **680 亿美元**，并披露 2027 自然年高带宽内存（HBM）产能已全部锁定价格与数量。12 月 18 日盘面出现回调，市场关注管理层对低端手机/PC 消费需求偏弱及出口管制不确定性的提示。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **地平线（HKEX: 09660.HK）2026 技术生态大会（深圳，12 月 18 日）**：正式发布面向 L4 级自动驾驶的计算平台 **征程 7P**，集成第四代 BPU **「黎曼」** 物理 AI 原生架构（面向 Transformer、MoE、VLA 与世界模型），计划于 2027 年推向市场。官方同步披露，地平线车规芯片累计出货量已突破 **1,700 万套**（覆盖超 40 个品牌、近 500 款车型），旗下 **地瓜机器人** 芯片累计出货量突破 **1,000 万套**。
+
+- **雄塑科技（SZSE: 300599.SZ）周一临时股东会表决**：公司 2026 年第二次临时股东会定于 **2026 年 12 月 21 日（周一）14:30** 召开（股权登记日 12 月 16 日），审议以 **6.08 亿元现金收购深圳芯源新材料 76% 股权** 议案（标的专注功率半导体烧结银与烧结铜封装材料）。正式表决结果公告预计于周一盘后披露。
+
+- **汇聚科技（HKEX: 01729.HK）12 月公开公告回顾**：公司已于 12 月 7 日正式纳入扩容后的恒生科技指数；12 月港交所披露事项包括 12 月 1 日与立景创新订立持续关联交易总采购及总分包协议（期限至 2028 年 12 月 31 日）以及 12 月 2 日因期权行权发行 1 万股。
+
+## 三、未来 24–72 小时客观事件日历（12 月 21 日至 25 日）
+
+| 日期与市场 | 主体 / 指数 | 预定公开节点 |
+|---|---|---|
+| 12 月 21 日（周一）14:30 CST | 雄塑科技（300599.SZ） | 第二次临时股东会表决 6.08 亿元收购深圳芯源 76% 股权议案 |
+| 12 月 21 日（周一）美股盘前 | 纳斯达克 100 指数 | 年度调样正式生效（纳入 ANT；剔除 CRWV、MCHP） |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞假期安排（12 月 24 日提前休市，12 月 25 日休市） |
+
+## Primary Sources
+- [2026-12-17] Micron Technology Investor Relations — Q1 Fiscal 2027 Financial Results: https://investors.micron.com/
+- [2026-12-11] Nasdaq Global Indexes — Annual Changes to the Nasdaq-100 Index (Effective Dec 21, 2026): https://www.nasdaq.com/solutions/global-indexes/nasdaq-100
+- [2026-12-16] CNINFO / SZSE Disclosures — Guangdong Xiongsu Technology (300599.SZ) 2nd EGM Notice: https://www.cninfo.com.cn/
+- [2026-12-18] HKEXnews Disclosures — Horizon Robotics (09660.HK) & TIME Interconnect (01729.HK): https://www.hkexnews.hk/
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

@@ -6,7 +6,9 @@
   "kicker": "INDUSTRY EXPLAINER",
   "canonical_url": "https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/",
   "as_of": "2026-12-17",
+  "coverage_window": "",
   "status": "",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "title_en": "From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute & Power Packaging",
   "title_zh": "从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局",
   "summary_en": "Objective technical overview of how sintered silver — proven in 800V EV inverters — is spilling over into AI data-center 800V HVDC power modules and advanced IC/GPU thermal packaging, comparing Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers while clearly separating industry trends from verified current revenue.",
@@ -52,6 +54,7 @@
     "烧结银",
     "碳化硅功率模块"
   ],
+  "related_company_slugs": [],
   "qa": [
     {
       "q_en": "Why is sintered silver relevant to AI data-center 800V power supplies and high-power GPUs?",
