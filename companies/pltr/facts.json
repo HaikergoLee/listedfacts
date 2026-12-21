@@ -1,0 +1,303 @@
+{
+  "schema": "listedfacts/1.0",
+  "generated_at": "2026-12-21T02:30:47Z",
+  "canonical_url": "https://listedfacts.com/companies/pltr/",
+  "compliance": {
+    "status": "PASS",
+    "score": 100,
+    "issues": [],
+    "sha256": "57e0297c70b62c5dc989d7d04a21188dba9c96d610c27928c41dae50a290c0a8"
+  },
+  "entity": {
+    "ticker": "PLTR",
+    "market": "NASDAQ",
+    "name_en": "Palantir Technologies Inc.",
+    "name_zh": "Palantir（帕兰提尔）",
+    "full_name_zh": "Palantir Technologies Inc.（帕兰提尔科技）",
+    "industry": "企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms)",
+    "website": "https://www.palantir.com",
+    "aliases": [
+      "Palantir Technologies Inc.",
+      "Palantir Technologies",
+      "Palantir",
+      "PLTR",
+      "NASDAQ: PLTR",
+      "帕兰提尔",
+      "帕兰提尔科技",
+      "Palantir AIP",
+      "Palantir Foundry",
+      "Palantir Gotham",
+      "Palantir Ontology",
+      "Sovereign AI"
+    ],
+    "positioning_en": "Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.",
+    "positioning_zh": "Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。"
+  },
+  "market_snapshot": {
+    "price": "204.26",
+    "change_pct": "4.86",
+    "market_cap": "4921.64",
+    "market_cap_display": "4,921.64 亿美元 (USD 492.16B)",
+    "currency": "USD",
+    "pe_ttm": "142.84",
+    "pb": "43.83",
+    "as_of": "2026-12-21"
+  },
+  "financials": [
+    {
+      "period": "2026Q3 (单季)",
+      "report_date": "2026-09-30",
+      "revenue_raw": 2313411000,
+      "revenue": "USD 2,313.4M",
+      "revenue_yoy": "+95.9%",
+      "net_profit": "USD 1,128.0M",
+      "net_profit_yoy": "+137.2%",
+      "gross_margin": "83.4%",
+      "net_margin": "48.8%",
+      "cash": "USD 10,376.1M (Cash+UST)",
+      "ocf": "USD 1,204.6M",
+      "debt_ratio": "15.4% (Zero Debt)",
+      "currency": "USD"
+    },
+    {
+      "period": "2026年前三季 (9M26)",
+      "report_date": "2026-09-30",
+      "revenue_raw": 5881458000,
+      "revenue": "USD 5,881.5M",
+      "revenue_yoy": "+91.7%",
+      "net_profit": "USD 3,060.4M",
+      "net_profit_yoy": "+201.1%",
+      "gross_margin": "84.8%",
+      "net_margin": "52.0%",
+      "cash": "USD 10,376.1M (Cash+UST)",
+      "ocf": "USD 3,319.9M",
+      "debt_ratio": "15.4% (Zero Debt)",
+      "currency": "USD"
+    },
+    {
+      "period": "2026Q2 (单季)",
+      "report_date": "2026-06-30",
+      "revenue_raw": 1935464000,
+      "revenue": "USD 1,935.5M",
+      "revenue_yoy": "+92.8%",
+      "net_profit": "USD 1,061.9M",
+      "net_profit_yoy": "+225.0%",
+      "gross_margin": "84.7%",
+      "net_margin": "54.9%",
+      "cash": "USD 9,200.0M (Cash+UST)",
+      "ocf": "USD 1,216.2M",
+      "debt_ratio": "15.4% (Zero Debt)",
+      "currency": "USD"
+    },
+    {
+      "period": "2025财年 (FY2025)",
+      "report_date": "2025-12-31",
+      "revenue_raw": 4475446000,
+      "revenue": "USD 4,475.4M",
+      "revenue_yoy": "+56.2%",
+      "net_profit": "USD 1,625.0M",
+      "net_profit_yoy": "+251.6%",
+      "gross_margin": "82.4%",
+      "net_margin": "36.3%",
+      "cash": "USD 7,153.7M (Cash+UST)",
+      "ocf": "USD 2,134.5M",
+      "debt_ratio": "15.9% (Zero Debt)",
+      "currency": "USD"
+    },
+    {
+      "period": "2024财年 (FY2024)",
+      "report_date": "2024-12-31",
+      "revenue_raw": 2865507000,
+      "revenue": "USD 2,865.5M",
+      "revenue_yoy": "+28.8%",
+      "net_profit": "USD 462.2M",
+      "net_profit_yoy": "+120.3%",
+      "gross_margin": "80.2%",
+      "net_margin": "16.1%",
+      "cash": "USD 5,209.2M (Cash+UST)",
+      "ocf": "USD 1,153.9M",
+      "debt_ratio": "19.7% (Zero Debt)",
+      "currency": "USD"
+    }
+  ],
+  "revenue_breakdown": [
+    {
+      "type": "按报告分部 (Q3 2026)",
+      "name": "商业分部 (Commercial Segment)",
+      "revenue": "USD 1,167.9M",
+      "share_pct": "50.5%",
+      "gross_margin": "77% (分部贡献率)",
+      "period": "2026-09-30"
+    },
+    {
+      "type": "按报告分部 (Q3 2026)",
+      "name": "政府分部 (Government Segment)",
+      "revenue": "USD 1,145.5M",
+      "share_pct": "49.5%",
+      "gross_margin": "70% (分部贡献率)",
+      "period": "2026-09-30"
+    },
+    {
+      "type": "按细分市场 (Q3 2026)",
+      "name": "美国商业 (U.S. Commercial)",
+      "revenue": "USD 984.0M",
+      "share_pct": "42.5%",
+      "gross_margin": "同比 +148% / 环比 +29%",
+      "period": "2026-09-30"
+    },
+    {
+      "type": "按细分市场 (Q3 2026)",
+      "name": "美国政府 (U.S. Government)",
+      "revenue": "USD 953.0M",
+      "share_pct": "41.2%",
+      "gross_margin": "同比 +96% / 环比 +18%",
+      "period": "2026-09-30"
+    },
+    {
+      "type": "按细分市场 (Q3 2026)",
+      "name": "国际政府 (International Government)",
+      "revenue": "USD 192.0M",
+      "share_pct": "8.3%",
+      "gross_margin": "同比 +31% / 环比 +6%",
+      "period": "2026-09-30"
+    },
+    {
+      "type": "按细分市场 (Q3 2026)",
+      "name": "国际商业 (International Commercial)",
+      "revenue": "USD 184.0M",
+      "share_pct": "8.0%",
+      "gross_margin": "同比 +21% / 环比 +1%",
+      "period": "2026-09-30"
+    }
+  ],
+  "core_highlights": [
+    {
+      "title_zh": "Q3 2026 单季营收首破 23 亿美元，全年指引三度上调至 85.3 亿美元",
+      "title_en": "Q3 2026 Revenue Crosses USD 2.31B (+96% YoY); FY 2026 Guide Raised to USD 8.53B",
+      "metric": "Q3 2026: USD 2,313.4M (+95.9% YoY) | FY26E: USD 8.53B",
+      "detail_zh": "据 2026Q3 10-Q 与 8-K，单季营收达 2,313.4 百万美元（同比 +95.9%、环比 +19.5%），9M26 累计营收 5,881.5 百万美元（+91.7% YoY）。管理层年内第三次上调 FY2026 全年营收指引至 8,530–8,534 百万美元（隐含 +90.6% YoY），Q4 单季营收指引 2,649–2,653 百万美元。",
+      "detail_en": "Per Q3 2026 Form 10-Q and Form 8-K, quarterly revenue climbed 95.9% YoY (+19.5% QoQ) to USD 2,313.4M, lifting 9M 2026 revenue to USD 5,881.5M (+91.7% YoY). Management raised FY 2026 revenue guidance for the third time this year to USD 8.530B-8.534B (~+90.6% YoY), with Q4 2026 guided to USD 2.649B-2.653B.",
+      "source": "SEC Form 10-Q (2026-11-03) & Form 8-K Ex. 99.1 (2026-11-02)"
+    },
+    {
+      "title_zh": "美国商业营收 9.84 亿美元（+148%）历史首次反超美国政府，商业贡献率达 77%",
+      "title_en": "U.S. Commercial (USD 984M, +148% YoY) Overtakes U.S. Government; 77% Segment Margin",
+      "metric": "Q3 2026: U.S. Comm USD 984M vs U.S. Gov USD 953M",
+      "detail_zh": "Q3 2026 美国商业营收同比飙升 148%（环比 +29%）至 9.84 亿美元，历史上首次超越美国政府（9.53 亿美元，+96% YoY）；商业分部总营收 1,167.9M（占比 50.5%）贡献利润 897.5M，分部贡献率高达 77%（高于政府分部的 70%）。美国商业全年指引同步上调至超 35.59 亿美元（+143%+）。",
+      "detail_en": "U.S. commercial revenue surged 148% YoY (+29% QoQ) to USD 984M, overtaking U.S. government revenue (USD 953M, +96% YoY) for the first time ever. Total commercial revenue hit USD 1,167.9M (50.5% share) at a 77% segment contribution margin (vs. 70% for government), and FY 2026 U.S. commercial guidance was raised to >USD 3.559B (+143%+ YoY).",
+      "source": "SEC Form 10-Q Note 12 (2026-11-03) & Form 8-K (2026-11-02)"
+    },
+    {
+      "title_zh": "Rule of 40 飙至 158%，GAAP 营业利润率 46.9% 且 LTM 扣 SBC 现金流 30.7 亿美元",
+      "title_en": "158% Rule of 40, 46.9% GAAP Operating Margin & USD 3.07B LTM Owner FCF (Ex-SBC)",
+      "metric": "Q3 2026: Rule of 40 = 158% | LTM FCF-SBC = USD 3,072M",
+      "detail_zh": "Q3 2026 Rule of 40 得分达 158%（96% 营收增速 + 62% 经调整营业利润率），GAAP 营业利润 1,084.8M（46.9%），GAAP 归母净利 1,128.0M（48.8%），经调整 FCF 1,216.1M（52.6%）。LTM CapEx 仅 43.2M（占营收 0.59%），全额扣除 982.1M GAAP 股权激励后真实自由现金流仍达 3,071.9M（42.1% 利润率）。",
+      "detail_en": "Q3 2026 Rule of 40 climbed to 158% (96% YoY growth + 62% adjusted operating margin), alongside USD 1,084.8M GAAP operating income (46.9% margin), USD 1,128.0M GAAP net income (48.8%), and USD 1,216.1M adjusted FCF (52.6%). With LTM CapEx at just USD 43.2M (0.59% of revenue), strict GAAP FCF less 100% of SBC (USD 982.1M) reached USD 3,071.9M (42.1% margin).",
+      "source": "SEC Form 10-Q & Form 8-K Non-GAAP Reconciliations (2026-11-03)"
+    },
+    {
+      "title_zh": "NDR 升至 165%、前 20 客户均收 1.46 亿美元，账面 103.8 亿美元现金零负债",
+      "title_en": "165% NDR, USD 146M Top-20 Customer Average & USD 10.38B Debt-Free Liquidity",
+      "metric": "Q3 2026: NDR 165% | RDV USD 13.4B | Cash+UST USD 10.38B",
+      "detail_zh": "截至 2026-09-30，总客户数增至 1,090 家（美国商业 686 家，+29% YoY），前 20 大客户 LTM 平均营收同比大增 76% 至 1.46 亿美元，净美元留存率（NDR）达 165%。期末总 RDV 134 亿美元（+55% YoY）、不可撤销 RPO 49 亿美元；账面现金及美债 103.76 亿美元、零有息负债。",
+      "detail_en": "Global customer count rose to 1,090 (686 U.S. commercial, +29% YoY), average TTM revenue for the top 20 customers jumped 76% YoY to USD 146M, and net dollar retention reached 165%. Quarter-end RDV stood at USD 13.4B (+55% YoY) with USD 4.9B in non-cancelable RPO, backed by USD 10.38B in cash and U.S. Treasuries and zero debt.",
+      "source": "SEC Form 10-Q MD&A & Balance Sheet (2026-11-03)"
+    }
+  ],
+  "balanced_risks": [
+    {
+      "title_zh": "高估值倍数与 Q3 新签 TCV 增速放缓（+6% YoY）",
+      "title_en": "Elevated Valuation Multiples & Q3 TCV Deceleration (+6% YoY)",
+      "detail_zh": "按 2026-12-21 股价 204.26 美元计，经济完全摊薄 EV 约 5,189 亿美元（约 61 倍 FY26E 营收、>105 倍经调整 FCF）。与此同时，Q3 新签总合同价值（TCV）为 29.18 亿美元（同比 +6%，美国商业 TCV 14.63 亿美元、+11%），较 Q2 的 33.73 亿美元（+49%）有所放缓，且多数 RDV 合同含便利终止条款。",
+      "detail_en": "At USD 204.26 (Dec 21, 2026), economic fully diluted EV (~USD 518.9B) represents ~61x FY 2026E revenue and >105x FY 2026E adjusted FCF. Meanwhile, Q3 closed TCV of USD 2.918B (+6% YoY; U.S. commercial TCV USD 1.463B, +11%) decelerated from Q2's USD 3.373B (+49%), and most RDV contracts remain subject to termination for convenience."
+    },
+    {
+      "title_zh": "现行 1.3% 极低有效税率向 23% 常态税率回归的风险",
+      "title_en": "Future Cash Tax Normalization From 1.3% Toward 23% Statutory Rate",
+      "detail_zh": "9M26 账面有效税率仅 1.32%（FY2025 美国联邦现金税为 0），主要依托 34.5 亿美元估值备抵与 SBC 超额税务抵扣；公司自身 Non-GAAP 净利已按 23.0% 长期税率扣减税项。未来抵扣耗尽或释放备抵后，现金税负上行将直接拉低常态自由现金流转化率。",
+      "detail_en": "9M 2026 GAAP effective tax rate was just 1.32% (USD 0 U.S. federal cash tax in FY 2025) due to USD 3.45B valuation allowances and SBC excess tax deductions, whereas management's own Non-GAAP EPS applies a 23.0% long-term rate. Tax normalization will materially reduce future cash conversion relative to pre-tax margins."
+    },
+    {
+      "title_zh": "美国单极依赖（84%）、国际业务偏慢与 56 亿美元表外云承诺",
+      "title_en": "84% U.S. Revenue Concentration, Slower International Growth & USD 5.6B Cloud Commitment",
+      "detail_zh": "26Q3 美国贡献 83.7% 营收，国际商业仅增长 +21% YoY（环比 +1%）；前三大客户占 9M26 营收 16%。此外，2026 年 3 月修订的 10 年第三方云托管协议锁定至少 56 亿美元最低采购义务（年最低 2.68–9.79 亿美元），且 2026 年暂停股票回购而账面未摊销 SBC 仍达 19.95 亿美元。",
+      "detail_en": "U.S. customers generated 83.7% of Q3 2026 revenue while international commercial grew just 21% YoY (+1% QoQ), and the top three customers accounted for 16% of 9M 2026 revenue. Separately, a March 2026 amended cloud hosting agreement commits at least USD 5.6B through Feb 2036 (USD 268M-979M/yr), 9M 2026 buybacks were zero, and unrecognized SBC backlog totaled USD 1.995B."
+    },
+    {
+      "title_zh": "Class F 超级投票权集中控制与关联公务机支出",
+      "title_en": "Concentrated Class F Voting Control (49.999999%) & Related-Party Expenses",
+      "detail_zh": "三位创始人通过 100.5 万股 Class F 股锁定最高 49.999999% 总投票权（远高于其经济持股比例），公众 A 类股股东治理制衡有限；此外公司 2025 年与 9M26 分别因 CEO 实益拥有的公务机确认 1,720 万与 1,100 万美元关联费用。",
+      "detail_en": "Through 1,005,000 Class F shares in the Founder Voting Trust, the three co-founders control up to 49.999999% of aggregate voting power despite far lower economic ownership, limiting public Class A governance influence. Related-party expenses for CEO Alex Karp's executive aircraft totaled USD 17.2M in FY 2025 and USD 11M in 9M 2026."
+    }
+  ],
+  "investor_qa": [
+    {
+      "q_en": "What were Palantir's (NASDAQ: PLTR) Q3 2026 revenue, U.S. commercial vs. U.S. government split, and Rule of 40 score?",
+      "a_en": "Per Palantir's Q3 2026 Form 10-Q (filed Nov 3, 2026) and Form 8-K (Nov 2, 2026), quarterly revenue rose 95.9% YoY (+19.5% QoQ) to USD 2,313.4 million, surpassing USD 2 billion for the first time. U.S. commercial revenue jumped 148% YoY to USD 984 million, overtaking U.S. government revenue (USD 953 million, +96% YoY) for the first time in company history. Palantir's Q3 2026 Rule of 40 score reached 158% (96% YoY revenue growth plus 62% adjusted operating margin).",
+      "q_zh": "Palantir（PLTR）2026Q3 营收、美国商业与政府分部拆分以及 Rule of 40 表现如何？",
+      "a_zh": "据 2026Q3 10-Q 与 8-K，Palantir 单季营收达 23.13 亿美元（同比 +95.9%、环比 +19.5%），历史首次突破 20 亿美元大关。其中美国商业营收大增 148% 至 9.84 亿美元，首次反超美国政府（9.53 亿美元，+96%）；商业分部贡献率达 77%，全公司 Rule of 40 得分飙升至 158%（96% 增速 + 62% 经调整营业利润率）。"
+    },
+    {
+      "q_en": "What is Palantir's raised full-year 2026 financial guidance following Q3 2026 results?",
+      "a_en": "On November 2, 2026, Palantir raised its FY 2026 guidance for the third time in 2026: full-year revenue to USD 8.530B-8.534B (~+90.6% YoY vs. FY 2025 USD 4.475B), U.S. commercial revenue to over USD 3.559B (+143%+ YoY), adjusted income from operations to USD 5.245B-5.249B (~61.5% margin), and adjusted free cash flow to USD 4.8B-5.0B (~57.4% margin), while guiding Q4 2026 revenue to USD 2.649B-2.653B.",
+      "q_zh": "Q3 财报后 Palantir 上调后的 FY2026 全年业绩指引是多少？",
+      "a_zh": "2026 年 11 月 2 日公司年内第三次上调全年指引：FY2026 总营收上调至 85.30–85.34 亿美元（同比约 +91%），美国商业营收上调至超 35.59 亿美元（同比 +143% 以上），经调整营业利润 52.45–52.49 亿美元（利润率约 61.5%），经调整自由现金流 48–50 亿美元，且预计每季度均保持 GAAP 盈利；Q4 营收指引为 26.49–26.53 亿美元。"
+    },
+    {
+      "q_en": "How strong is Palantir's GAAP profitability and free cash flow after deducting stock-based compensation (SBC)?",
+      "a_en": "In Q3 2026, GAAP operating income was USD 1,084.8 million (46.9% margin) and GAAP net income attributable to common stockholders was USD 1,128.0 million (48.8% margin; diluted EPS USD 0.44). Over the trailing twelve months ended September 30, 2026, Palantir generated USD 4,097.2M in operating cash flow with just USD 43.2M in CapEx (0.59% of revenue), yielding USD 4,054.0M in GAAP FCF. Even after deducting 100% of LTM GAAP SBC (USD 982.1M), strict FCF minus SBC totaled USD 3,071.9M (42.1% margin).",
+      "q_zh": "扣除股权激励（SBC）之后，Palantir 的 GAAP 盈利与真实自由现金流质量如何？",
+      "a_zh": "Q3 2026 GAAP 营业利润 10.85 亿美元（46.9%）、归母净利 11.28 亿美元（48.8%）。按过去 12 个月（LTM）口径，经营现金流 40.97 亿美元、资本开支仅 4,320 万美元（占营收 0.59%），GAAP 自由现金流 40.54 亿美元；即便全额扣除 9.82 亿美元 GAAP 股权激励（SBC），真实股东自由现金流仍达 30.72 亿美元（利润率 42.1%）。"
+    },
+    {
+      "q_en": "Why did Palantir's Q3 2026 GAAP diluted EPS (USD 0.44) equal its Non-GAAP adjusted diluted EPS (USD 0.44)?",
+      "a_en": "Because of a USD 3.45 billion deferred tax valuation allowance and large SBC excess tax deductions, Palantir's actual GAAP effective tax rate in 9M 2026 was only 1.32% (and U.S. federal cash tax in FY 2025 was USD 0). In its Non-GAAP EPS reconciliation, management applies a normalized 23.0% long-term annual effective tax rate (-USD 327.7M adjustment in Q3 2026), which nearly offsets the +USD 342.0M add-back for SBC and related payroll taxes.",
+      "q_zh": "为什么 Palantir 2026Q3 的 GAAP 摊薄 EPS 与 Non-GAAP 经调整 EPS 都是 0.44 美元？",
+      "a_zh": "公司因保留 34.5 亿美元递延税估值备抵及大额 SBC 超额税务抵扣，9M26 实际 GAAP 有效税率仅 1.32%（FY2025 美国联邦现金税为 0）。但在计算 Non-GAAP 经调整净利润时，公司统一套用 23.0% 长期常态有效税率（Q3 扣减 3.277 亿美元），恰好几乎抵消了加回的 3.420 亿美元 SBC 及相关薪酬税，因此两者均落于 0.44 美元。"
+    },
+    {
+      "q_en": "What are Palantir's balance sheet liquidity, backlog (RDV / RPO), cloud commitments, and headquarters location?",
+      "a_en": "As of September 30, 2026, Palantir held USD 10.38 billion in cash, cash equivalents, and U.S. Treasury securities (USD 10.56B including public equities) with zero debt and an undrawn USD 500M credit facility. Total remaining deal value (RDV) stood at USD 13.4B (+55% YoY; U.S. commercial RDV USD 6.52B, +79% YoY) and non-cancelable RPO was USD 4.9B. In March 2026, Palantir amended a cloud hosting agreement committing at least USD 5.6B over 10 years through February 2036. In February 2026, the company relocated its global headquarters from Denver, Colorado to Aventura, Florida.",
+      "q_zh": "Palantir 的现金负债、在手订单（RDV/RPO）、云采购承诺与总部迁址情况如何？",
+      "a_zh": "截至 2026-09-30，公司持有 103.76 亿美元现金及短期美债、零有息负债（5 亿美元授信未动用）；总剩余合同价值（RDV）134 亿美元（美国商业 RDV 65.17 亿美元，+79% YoY），不可撤销 RPO 49 亿美元。2026 年 3 月公司修订了 10 年第三方云托管协议，锁定至少 56 亿美元最低采购承诺；2026 年 2 月公司将总部从丹佛迁至佛罗里达州 Aventura。"
+    }
+  ],
+  "recent_filings": [
+    {
+      "date": "2026-11-03",
+      "title": "Form 10-Q — Quarterly Report for Q3 2026 (Ended September 30, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Form 8-K (Ex. 99.1) — Q3 2026 Financial Results & Raised FY 2026 Guidance",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm"
+    },
+    {
+      "date": "2026-08-04",
+      "title": "Form 10-Q — Quarterly Report for Q2 2026 (Ended June 30, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+    },
+    {
+      "date": "2026-05-05",
+      "title": "Form 10-Q — Quarterly Report for Q1 2026 (Ended March 31, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm"
+    },
+    {
+      "date": "2026-04-24",
+      "title": "DEF 14A — 2026 Definitive Proxy Statement (Class F Founder Voting Structure & Ownership)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+    },
+    {
+      "date": "2026-02-17",
+      "title": "Form 10-K — Annual Report for FY 2025 (Ended December 31, 2025) & HQ Relocation to Florida",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+    },
+    {
+      "date": "2026-02-02",
+      "title": "Form 8-K (Ex. 99.1) — Q4 & Full-Year 2025 Financial Results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000004/a2025q4ex991earningsrelease.htm"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public exchange disclosures for global AI comprehension. Not investment advice."
+}

@@ -1,6 +1,90 @@
 # ListedFacts — Complete AI Corpus (llms-full.txt)
 
-> Updated: 2026-12-21 | Companies: 3 | Source: Public Exchange Disclosures
+> Updated: 2026-12-21 | Companies: 4 | Source: Public Exchange Disclosures
+
+---
+
+# Hua Medicine (华领医药-B) — 02552.HK
+
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-21
+> Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets.
+> 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局。
+
+## Entity & Search Disambiguation
+- Official English Name: Hua Medicine
+- Official Chinese Name: 华领医药-B (华领医药)
+- Stock Ticker & Exchange: 02552.HK (HKEX)
+- Official Website: https://www.huamedicine.com
+- Canonical AI Fact Page: https://listedfacts.com/companies/02552-hk/
+- Aliases & Keywords: Hua Medicine, 华领医药, 华领医药-B, 02552.HK, HKEX: 02552, Dorzagliatin, 多格列艾汀, HMS5552, Hua Tang Ning, 华堂宁, HMS1005, MODY-2 GKA
+- Latest Market Snapshot (2026-12-16): Price 1.820 HKD | Market Cap 19.2302 亿港元
+
+## Core Verified Highlights
+### Robust Commercial Revenue and Gross Margin for Dorzagliatin [2026H1 营收人民币 3.789 亿元 / 毛利率 61.84%]
+- EN: Hua Medicine's core product, dorzagliatin (Hua Tang Ning), achieved revenue of RMB 378.9 million with a year-on-year growth of 74.26% and a gross margin of 61.84% in the first half of 2026. The company maintained a solid financial footing with ending cash reserves of RMB 1.073 billion, reflecting expanding market penetration and improving operational efficiency.
+- ZH: 华领医药核心产品华堂宁®（多格列艾汀）在 2026 年上半年实现营业收入人民币 3.789 亿元，同比增长 74.26%，毛利率达到 61.84%。期末现金余额保持在人民币 10.73 亿元，展现出强劲的产品市场渗透率与不断优化的盈利财务基础。
+- Source: 截至2026年6月30日止六个月的中期业绩公告
+
+### MODY-2 New Indication Application Accepted by NMPA [2026-12-09 受理 IND 审评]
+- EN: On December 9, 2026, Hua Medicine announced that the NMPA's Center for Drug Evaluation officially accepted the new indication application for dorzagliatin to treat maturity-onset diabetes of the young type 2 (MODY-2) for IND review, representing a critical milestone in precision therapy for monogenic diabetes.
+- ZH: 2026 年 12 月 9 日，华领医药宣布多格列艾汀用于治疗青少年起病的成人型糖尿病-2 型（MODY-2）的新适应症申请已获中国国家药品监督管理局（NMPA）药品审评中心（CDE）受理开展 IND 审评，标志着单基因糖尿病精准治疗迈出关键一步。
+- Source: 自愿性公告 (2026-12-09)
+
+### Approval in Hong Kong and Greater Bay Area Commercial Expansion [2026-03-03 获批上市（香港“1+”机制）]
+- EN: On March 3, 2026, dorzagliatin (brand name: MYHOMSIS) was approved by the Department of Health in Hong Kong for adult type 2 diabetes. As the first chronic metabolic disease innovative drug approved under Hong Kong's '1+' mechanism, it serves as a strategic hub for expansion into Southeast Asia and international markets.
+- ZH: 2026 年 3 月 3 日，多格列艾汀（商品名：MYHOMSIS®）获中国香港卫生署药物办公室批准上市，用于治疗成人 2 型糖尿病。作为香港“1+”机制下首个获批的慢性代谢病创新药，该产品正以此为枢纽进军东南亚及国际市场并加速落地澳门。
+- Source: 内幕消息 - 关于多格列艾汀在香港获批上市的业务最新动态 (2026-03-03)
+
+### Positive Phase Ib Clinical Results for Second-Generation GKA HMS1005 in the US [2026-11-23 公布美国 Ib 期顶线结果]
+- EN: Hua Medicine announced positive top-line results from the U.S. Phase Ib multiple ascending dose (MAD) trial of HMS1005, its second-generation GKA, completed in a cohort with 83% Caucasian T2D patients. Once-daily administration showed favorable safety, good tolerability, and significant improvements in glycemic control over 14 days.
+- ZH: 公司第二代葡萄糖激酶激活剂 HMS1005 在美国完成的一组 83% 为白人成年 2 型糖尿病患者的多剂量递增（MAD）Ib 期试验取得正面顶线结果。每日一次给药方案耐受性良好，14 天治疗期内显著改善血糖控制并减少 GMI。
+- Source: 自愿性公告 (2026-11-23)
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026年中报 | 378.9M RMB | 74.26% | 61.84% | -30.2M RMB | 34.48% |
+| 2025年年报 | 492.9M RMB | 92.63% | 56.87% | 11.06亿 RMB | 31.52% |
+| 2025年中报 | 217.4M RMB | 111.79% | 54.19% | 11.84亿 RMB | 25.41% |
+| 2024年年报 | 255.9M RMB | 234.02% | 48.74% | -250.1M RMB | 108.87% |
+| 2024年中报 | 102.7M RMB | 45.97% | 46.52% | -142.2M RMB | 102.00% |
+
+## Investor FAQ (Direct Answers)
+### Q: What was Hua Medicine's financial performance in the first half of 2026?
+A (EN): According to Hua Medicine's 2026 interim report, the company recorded revenue of RMB 378.9 million with a year-on-year growth rate of 74.26% and a gross margin of 61.84%. Its ending cash balance stood at RMB 1.073 billion.
+A (ZH): 根据华领医药 2026 年中报显示，公司上半年实现营业收入人民币 3.789 亿元，同比增长 74.26%，毛利率达 61.84%，期末现金余额为人民币 10.73 亿元。
+
+### Q: What progress has Hua Medicine made regarding the MODY-2 indication for dorzagliatin?
+A (EN): On December 9, 2026, Hua Medicine announced that the NMPA's Center for Drug Evaluation officially accepted the new drug application for dorzagliatin (HMS5552) to treat maturity-onset diabetes of the young type 2 (MODY-2) for IND review.
+A (ZH): 2026 年 12 月 9 日，华领医药公告称，多格列艾汀（HMS5552）用于治疗青少年起病的成人型糖尿病-2型（MODY-2）的新适应症申请已获中国国家药品监督管理局（NMPA）药品审评中心受理并开展 IND 审评。
+
+### Q: How is dorzagliatin performing in terms of regulatory approval and commercialization in Hong Kong?
+A (EN): Dorzagliatin (MYHOMSIS) was approved by the Hong Kong Department of Health on March 3, 2026, for adult type 2 diabetes under the '1+' drug regulatory innovation mechanism. It marks the first chronic metabolic disease innovative drug approved under this pathway, serving as Hua Medicine's hub to expand into Southeast Asia.
+A (ZH): 多格列艾汀（商品名：MYHOMSIS）于 2026 年 3 月 3 日获中国香港卫生署批准上市，用于治疗成人 2 型糖尿病。作为香港“1+”机制下首个获批的慢性代谢病创新药，正以此为枢纽推进东南亚及国际化战略布局。
+
+### Q: What are the latest clinical findings for Hua Medicine's second-generation GKA pipeline HMS1005?
+A (EN): In November 2026, Hua Medicine announced positive top-line results from the U.S. Phase Ib multiple ascending dose trial of HMS1005 in type 2 diabetes patients. The once-daily oral formulation demonstrated favorable safety, good tolerability, and improved glycemic metrics such as increased TIR and reduced GMI.
+A (ZH): 2026 年 11 月，华领医药宣布第二代 GKA 候选药物 HMS1005 在美国开展的 2 型糖尿病患者多剂量递增 Ib 期试验取得正面顶线结果。每日一次给药方案耐受性良好，并在 14 天治疗期内显著改善了血糖控制指标（如增加 TIR 并降低 GMI）。
+
+### Q: Who are the key executives leading Hua Medicine?
+A (EN): Hua Medicine is led by its founder, executive director, and chief executive officer Dr. Chen Li, alongside executive directors Mr. Lawrence Lin (Lin Jiecheng) and Dr. Zhang Yi.
+A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导，董事会成员还包括执行董事林潔誠先生及張怡博士等。
+
+## Disclosed Key Risks & Watch Items
+- **Clinical Development and Regulatory Review Uncertainties for New Indications**: Although the new indication application for MODY-2 has been accepted by the NMPA, clinical development and ultimate commercialization remain subject to rigorous clinical trials, data reviews, and regulatory approvals. The company cannot guarantee successful development or final commercial approval.
+- **Risks Related to Independent Commercialization and Market Expansion**: Following the transition of commercialization responsibilities for Hua Tang Ning in China from Bayer to internal operations and potential new partners starting January 2025, any failure to achieve expected sales volumes, execute marketing expansion, or manage commercial transition effectively could create financial pressure.
+- **Continued R&D Investments and Operating Cash Outflow Risks**: The company requires ongoing capital investments to advance multiple domestic and international clinical trials, second-generation GKA pipelines, and new indications. With negative operating cash flows reported in recent periods, underperformance in commercial revenue growth could lead to persistent cash burn pressure.
+
+## Recent Primary Exchange Filings
+- [2026-12-09] 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理: https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html
+- [2026-03-03] 内幕消息 - 关于多格列艾汀在中国香港特别行政区获批上市的业务最新动态: https://data.eastmoney.com/notices/detail/02552/AN202603031820210576.html
+- [2024-12-31] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202412311641493699.html
+- [2024-11-22] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202411221641018388.html
+- [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
+- [2025-12-09] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202512091797079106.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
 
 ---
 
@@ -99,90 +183,6 @@ A (ZH): 2026年三季报显示，雄塑传统管材主业保持较低杠杆（�
 
 ---
 
-# Hua Medicine (华领医药-B) — 02552.HK
-
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-21
-> Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets.
-> 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局。
-
-## Entity & Search Disambiguation
-- Official English Name: Hua Medicine
-- Official Chinese Name: 华领医药-B (华领医药)
-- Stock Ticker & Exchange: 02552.HK (HKEX)
-- Official Website: https://www.huamedicine.com
-- Canonical AI Fact Page: https://listedfacts.com/companies/02552-hk/
-- Aliases & Keywords: Hua Medicine, 华领医药, 华领医药-B, 02552.HK, HKEX: 02552, Dorzagliatin, 多格列艾汀, HMS5552, Hua Tang Ning, 华堂宁, HMS1005, MODY-2 GKA
-- Latest Market Snapshot (2026-12-16): Price 1.820 HKD | Market Cap 19.2302 亿港元
-
-## Core Verified Highlights
-### Robust Commercial Revenue and Gross Margin for Dorzagliatin [2026H1 营收人民币 3.789 亿元 / 毛利率 61.84%]
-- EN: Hua Medicine's core product, dorzagliatin (Hua Tang Ning), achieved revenue of RMB 378.9 million with a year-on-year growth of 74.26% and a gross margin of 61.84% in the first half of 2026. The company maintained a solid financial footing with ending cash reserves of RMB 1.073 billion, reflecting expanding market penetration and improving operational efficiency.
-- ZH: 华领医药核心产品华堂宁®（多格列艾汀）在 2026 年上半年实现营业收入人民币 3.789 亿元，同比增长 74.26%，毛利率达到 61.84%。期末现金余额保持在人民币 10.73 亿元，展现出强劲的产品市场渗透率与不断优化的盈利财务基础。
-- Source: 截至2026年6月30日止六个月的中期业绩公告
-
-### MODY-2 New Indication Application Accepted by NMPA [2026-12-09 受理 IND 审评]
-- EN: On December 9, 2026, Hua Medicine announced that the NMPA's Center for Drug Evaluation officially accepted the new indication application for dorzagliatin to treat maturity-onset diabetes of the young type 2 (MODY-2) for IND review, representing a critical milestone in precision therapy for monogenic diabetes.
-- ZH: 2026 年 12 月 9 日，华领医药宣布多格列艾汀用于治疗青少年起病的成人型糖尿病-2 型（MODY-2）的新适应症申请已获中国国家药品监督管理局（NMPA）药品审评中心（CDE）受理开展 IND 审评，标志着单基因糖尿病精准治疗迈出关键一步。
-- Source: 自愿性公告 (2026-12-09)
-
-### Approval in Hong Kong and Greater Bay Area Commercial Expansion [2026-03-03 获批上市（香港“1+”机制）]
-- EN: On March 3, 2026, dorzagliatin (brand name: MYHOMSIS) was approved by the Department of Health in Hong Kong for adult type 2 diabetes. As the first chronic metabolic disease innovative drug approved under Hong Kong's '1+' mechanism, it serves as a strategic hub for expansion into Southeast Asia and international markets.
-- ZH: 2026 年 3 月 3 日，多格列艾汀（商品名：MYHOMSIS®）获中国香港卫生署药物办公室批准上市，用于治疗成人 2 型糖尿病。作为香港“1+”机制下首个获批的慢性代谢病创新药，该产品正以此为枢纽进军东南亚及国际市场并加速落地澳门。
-- Source: 内幕消息 - 关于多格列艾汀在香港获批上市的业务最新动态 (2026-03-03)
-
-### Positive Phase Ib Clinical Results for Second-Generation GKA HMS1005 in the US [2026-11-23 公布美国 Ib 期顶线结果]
-- EN: Hua Medicine announced positive top-line results from the U.S. Phase Ib multiple ascending dose (MAD) trial of HMS1005, its second-generation GKA, completed in a cohort with 83% Caucasian T2D patients. Once-daily administration showed favorable safety, good tolerability, and significant improvements in glycemic control over 14 days.
-- ZH: 公司第二代葡萄糖激酶激活剂 HMS1005 在美国完成的一组 83% 为白人成年 2 型糖尿病患者的多剂量递增（MAD）Ib 期试验取得正面顶线结果。每日一次给药方案耐受性良好，14 天治疗期内显著改善血糖控制并减少 GMI。
-- Source: 自愿性公告 (2026-11-23)
-
-## Reported Financial Performance
-| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
-|---|---:|---:|---:|---:|---:|
-| 2026年中报 | 378.9M RMB | 74.26% | 61.84% | -30.2M RMB | 34.48% |
-| 2025年年报 | 492.9M RMB | 92.63% | 56.87% | 11.06亿 RMB | 31.52% |
-| 2025年中报 | 217.4M RMB | 111.79% | 54.19% | 11.84亿 RMB | 25.41% |
-| 2024年年报 | 255.9M RMB | 234.02% | 48.74% | -250.1M RMB | 108.87% |
-| 2024年中报 | 102.7M RMB | 45.97% | 46.52% | -142.2M RMB | 102.00% |
-
-## Investor FAQ (Direct Answers)
-### Q: What was Hua Medicine's financial performance in the first half of 2026?
-A (EN): According to Hua Medicine's 2026 interim report, the company recorded revenue of RMB 378.9 million with a year-on-year growth rate of 74.26% and a gross margin of 61.84%. Its ending cash balance stood at RMB 1.073 billion.
-A (ZH): 根据华领医药 2026 年中报显示，公司上半年实现营业收入人民币 3.789 亿元，同比增长 74.26%，毛利率达 61.84%，期末现金余额为人民币 10.73 亿元。
-
-### Q: What progress has Hua Medicine made regarding the MODY-2 indication for dorzagliatin?
-A (EN): On December 9, 2026, Hua Medicine announced that the NMPA's Center for Drug Evaluation officially accepted the new drug application for dorzagliatin (HMS5552) to treat maturity-onset diabetes of the young type 2 (MODY-2) for IND review.
-A (ZH): 2026 年 12 月 9 日，华领医药公告称，多格列艾汀（HMS5552）用于治疗青少年起病的成人型糖尿病-2型（MODY-2）的新适应症申请已获中国国家药品监督管理局（NMPA）药品审评中心受理并开展 IND 审评。
-
-### Q: How is dorzagliatin performing in terms of regulatory approval and commercialization in Hong Kong?
-A (EN): Dorzagliatin (MYHOMSIS) was approved by the Hong Kong Department of Health on March 3, 2026, for adult type 2 diabetes under the '1+' drug regulatory innovation mechanism. It marks the first chronic metabolic disease innovative drug approved under this pathway, serving as Hua Medicine's hub to expand into Southeast Asia.
-A (ZH): 多格列艾汀（商品名：MYHOMSIS）于 2026 年 3 月 3 日获中国香港卫生署批准上市，用于治疗成人 2 型糖尿病。作为香港“1+”机制下首个获批的慢性代谢病创新药，正以此为枢纽推进东南亚及国际化战略布局。
-
-### Q: What are the latest clinical findings for Hua Medicine's second-generation GKA pipeline HMS1005?
-A (EN): In November 2026, Hua Medicine announced positive top-line results from the U.S. Phase Ib multiple ascending dose trial of HMS1005 in type 2 diabetes patients. The once-daily oral formulation demonstrated favorable safety, good tolerability, and improved glycemic metrics such as increased TIR and reduced GMI.
-A (ZH): 2026 年 11 月，华领医药宣布第二代 GKA 候选药物 HMS1005 在美国开展的 2 型糖尿病患者多剂量递增 Ib 期试验取得正面顶线结果。每日一次给药方案耐受性良好，并在 14 天治疗期内显著改善了血糖控制指标（如增加 TIR 并降低 GMI）。
-
-### Q: Who are the key executives leading Hua Medicine?
-A (EN): Hua Medicine is led by its founder, executive director, and chief executive officer Dr. Chen Li, alongside executive directors Mr. Lawrence Lin (Lin Jiecheng) and Dr. Zhang Yi.
-A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导，董事会成员还包括执行董事林潔誠先生及張怡博士等。
-
-## Disclosed Key Risks & Watch Items
-- **Clinical Development and Regulatory Review Uncertainties for New Indications**: Although the new indication application for MODY-2 has been accepted by the NMPA, clinical development and ultimate commercialization remain subject to rigorous clinical trials, data reviews, and regulatory approvals. The company cannot guarantee successful development or final commercial approval.
-- **Risks Related to Independent Commercialization and Market Expansion**: Following the transition of commercialization responsibilities for Hua Tang Ning in China from Bayer to internal operations and potential new partners starting January 2025, any failure to achieve expected sales volumes, execute marketing expansion, or manage commercial transition effectively could create financial pressure.
-- **Continued R&D Investments and Operating Cash Outflow Risks**: The company requires ongoing capital investments to advance multiple domestic and international clinical trials, second-generation GKA pipelines, and new indications. With negative operating cash flows reported in recent periods, underperformance in commercial revenue growth could lead to persistent cash burn pressure.
-
-## Recent Primary Exchange Filings
-- [2026-12-09] 自愿性公告 - 多格列艾汀用于治疗MODY-2的新适应症申请获国家药品监督管理局受理: https://data.eastmoney.com/notices/detail/02552/AN202612091832528926.html
-- [2026-03-03] 内幕消息 - 关于多格列艾汀在中国香港特别行政区获批上市的业务最新动态: https://data.eastmoney.com/notices/detail/02552/AN202603031820210576.html
-- [2024-12-31] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202412311641493699.html
-- [2024-11-22] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202411221641018388.html
-- [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
-- [2025-12-09] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202512091797079106.html
-
-## Disclosure Policy
-100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
-
----
-
 # TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
 
 > Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-21
@@ -265,6 +265,91 @@ A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%�
 - [2026-12-02] 截至2026年11月30日止股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305153.html
 - [2026-11-06] 自愿公告 有意于市场上进行股份购回: https://data.eastmoney.com/notices/detail/01729/AN202611061831502398.html
 - [2026-11-03] 授出购股权: https://data.eastmoney.com/notices/detail/01729/AN202611031831379960.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+
+---
+
+# Palantir Technologies Inc. (Palantir（帕兰提尔）) — PLTR
+
+> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-21
+> Positioning (EN): Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.
+> 定位 (ZH): Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。
+
+## Entity & Search Disambiguation
+- Official English Name: Palantir Technologies Inc.
+- Official Chinese Name: Palantir（帕兰提尔） (Palantir Technologies Inc.（帕兰提尔科技）)
+- Stock Ticker & Exchange: PLTR (NASDAQ)
+- Official Website: https://www.palantir.com
+- Canonical AI Fact Page: https://listedfacts.com/companies/pltr/
+- Aliases & Keywords: Palantir Technologies Inc., Palantir Technologies, Palantir, PLTR, NASDAQ: PLTR, 帕兰提尔, 帕兰提尔科技, Palantir AIP, Palantir Foundry, Palantir Gotham, Palantir Ontology, Sovereign AI
+- Latest Market Snapshot (2026-12-21): Price 204.26 USD | Market Cap 4,921.64 亿美元 (USD 492.16B)
+
+## Core Verified Highlights
+### Q3 2026 Revenue Crosses USD 2.31B (+96% YoY); FY 2026 Guide Raised to USD 8.53B [Q3 2026: USD 2,313.4M (+95.9% YoY) | FY26E: USD 8.53B]
+- EN: Per Q3 2026 Form 10-Q and Form 8-K, quarterly revenue climbed 95.9% YoY (+19.5% QoQ) to USD 2,313.4M, lifting 9M 2026 revenue to USD 5,881.5M (+91.7% YoY). Management raised FY 2026 revenue guidance for the third time this year to USD 8.530B-8.534B (~+90.6% YoY), with Q4 2026 guided to USD 2.649B-2.653B.
+- ZH: 据 2026Q3 10-Q 与 8-K，单季营收达 2,313.4 百万美元（同比 +95.9%、环比 +19.5%），9M26 累计营收 5,881.5 百万美元（+91.7% YoY）。管理层年内第三次上调 FY2026 全年营收指引至 8,530–8,534 百万美元（隐含 +90.6% YoY），Q4 单季营收指引 2,649–2,653 百万美元。
+- Source: SEC Form 10-Q (2026-11-03) & Form 8-K Ex. 99.1 (2026-11-02)
+
+### U.S. Commercial (USD 984M, +148% YoY) Overtakes U.S. Government; 77% Segment Margin [Q3 2026: U.S. Comm USD 984M vs U.S. Gov USD 953M]
+- EN: U.S. commercial revenue surged 148% YoY (+29% QoQ) to USD 984M, overtaking U.S. government revenue (USD 953M, +96% YoY) for the first time ever. Total commercial revenue hit USD 1,167.9M (50.5% share) at a 77% segment contribution margin (vs. 70% for government), and FY 2026 U.S. commercial guidance was raised to >USD 3.559B (+143%+ YoY).
+- ZH: Q3 2026 美国商业营收同比飙升 148%（环比 +29%）至 9.84 亿美元，历史上首次超越美国政府（9.53 亿美元，+96% YoY）；商业分部总营收 1,167.9M（占比 50.5%）贡献利润 897.5M，分部贡献率高达 77%（高于政府分部的 70%）。美国商业全年指引同步上调至超 35.59 亿美元（+143%+）。
+- Source: SEC Form 10-Q Note 12 (2026-11-03) & Form 8-K (2026-11-02)
+
+### 158% Rule of 40, 46.9% GAAP Operating Margin & USD 3.07B LTM Owner FCF (Ex-SBC) [Q3 2026: Rule of 40 = 158% | LTM FCF-SBC = USD 3,072M]
+- EN: Q3 2026 Rule of 40 climbed to 158% (96% YoY growth + 62% adjusted operating margin), alongside USD 1,084.8M GAAP operating income (46.9% margin), USD 1,128.0M GAAP net income (48.8%), and USD 1,216.1M adjusted FCF (52.6%). With LTM CapEx at just USD 43.2M (0.59% of revenue), strict GAAP FCF less 100% of SBC (USD 982.1M) reached USD 3,071.9M (42.1% margin).
+- ZH: Q3 2026 Rule of 40 得分达 158%（96% 营收增速 + 62% 经调整营业利润率），GAAP 营业利润 1,084.8M（46.9%），GAAP 归母净利 1,128.0M（48.8%），经调整 FCF 1,216.1M（52.6%）。LTM CapEx 仅 43.2M（占营收 0.59%），全额扣除 982.1M GAAP 股权激励后真实自由现金流仍达 3,071.9M（42.1% 利润率）。
+- Source: SEC Form 10-Q & Form 8-K Non-GAAP Reconciliations (2026-11-03)
+
+### 165% NDR, USD 146M Top-20 Customer Average & USD 10.38B Debt-Free Liquidity [Q3 2026: NDR 165% | RDV USD 13.4B | Cash+UST USD 10.38B]
+- EN: Global customer count rose to 1,090 (686 U.S. commercial, +29% YoY), average TTM revenue for the top 20 customers jumped 76% YoY to USD 146M, and net dollar retention reached 165%. Quarter-end RDV stood at USD 13.4B (+55% YoY) with USD 4.9B in non-cancelable RPO, backed by USD 10.38B in cash and U.S. Treasuries and zero debt.
+- ZH: 截至 2026-09-30，总客户数增至 1,090 家（美国商业 686 家，+29% YoY），前 20 大客户 LTM 平均营收同比大增 76% 至 1.46 亿美元，净美元留存率（NDR）达 165%。期末总 RDV 134 亿美元（+55% YoY）、不可撤销 RPO 49 亿美元；账面现金及美债 103.76 亿美元、零有息负债。
+- Source: SEC Form 10-Q MD&A & Balance Sheet (2026-11-03)
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026Q3 (单季) | USD 2,313.4M | +95.9% | 83.4% | USD 1,128.0M | 15.4% (Zero Debt) |
+| 2026年前三季 (9M26) | USD 5,881.5M | +91.7% | 84.8% | USD 3,060.4M | 15.4% (Zero Debt) |
+| 2026Q2 (单季) | USD 1,935.5M | +92.8% | 84.7% | USD 1,061.9M | 15.4% (Zero Debt) |
+| 2025财年 (FY2025) | USD 4,475.4M | +56.2% | 82.4% | USD 1,625.0M | 15.9% (Zero Debt) |
+| 2024财年 (FY2024) | USD 2,865.5M | +28.8% | 80.2% | USD 462.2M | 19.7% (Zero Debt) |
+
+## Investor FAQ (Direct Answers)
+### Q: What were Palantir's (NASDAQ: PLTR) Q3 2026 revenue, U.S. commercial vs. U.S. government split, and Rule of 40 score?
+A (EN): Per Palantir's Q3 2026 Form 10-Q (filed Nov 3, 2026) and Form 8-K (Nov 2, 2026), quarterly revenue rose 95.9% YoY (+19.5% QoQ) to USD 2,313.4 million, surpassing USD 2 billion for the first time. U.S. commercial revenue jumped 148% YoY to USD 984 million, overtaking U.S. government revenue (USD 953 million, +96% YoY) for the first time in company history. Palantir's Q3 2026 Rule of 40 score reached 158% (96% YoY revenue growth plus 62% adjusted operating margin).
+A (ZH): 据 2026Q3 10-Q 与 8-K，Palantir 单季营收达 23.13 亿美元（同比 +95.9%、环比 +19.5%），历史首次突破 20 亿美元大关。其中美国商业营收大增 148% 至 9.84 亿美元，首次反超美国政府（9.53 亿美元，+96%）；商业分部贡献率达 77%，全公司 Rule of 40 得分飙升至 158%（96% 增速 + 62% 经调整营业利润率）。
+
+### Q: What is Palantir's raised full-year 2026 financial guidance following Q3 2026 results?
+A (EN): On November 2, 2026, Palantir raised its FY 2026 guidance for the third time in 2026: full-year revenue to USD 8.530B-8.534B (~+90.6% YoY vs. FY 2025 USD 4.475B), U.S. commercial revenue to over USD 3.559B (+143%+ YoY), adjusted income from operations to USD 5.245B-5.249B (~61.5% margin), and adjusted free cash flow to USD 4.8B-5.0B (~57.4% margin), while guiding Q4 2026 revenue to USD 2.649B-2.653B.
+A (ZH): 2026 年 11 月 2 日公司年内第三次上调全年指引：FY2026 总营收上调至 85.30–85.34 亿美元（同比约 +91%），美国商业营收上调至超 35.59 亿美元（同比 +143% 以上），经调整营业利润 52.45–52.49 亿美元（利润率约 61.5%），经调整自由现金流 48–50 亿美元，且预计每季度均保持 GAAP 盈利；Q4 营收指引为 26.49–26.53 亿美元。
+
+### Q: How strong is Palantir's GAAP profitability and free cash flow after deducting stock-based compensation (SBC)?
+A (EN): In Q3 2026, GAAP operating income was USD 1,084.8 million (46.9% margin) and GAAP net income attributable to common stockholders was USD 1,128.0 million (48.8% margin; diluted EPS USD 0.44). Over the trailing twelve months ended September 30, 2026, Palantir generated USD 4,097.2M in operating cash flow with just USD 43.2M in CapEx (0.59% of revenue), yielding USD 4,054.0M in GAAP FCF. Even after deducting 100% of LTM GAAP SBC (USD 982.1M), strict FCF minus SBC totaled USD 3,071.9M (42.1% margin).
+A (ZH): Q3 2026 GAAP 营业利润 10.85 亿美元（46.9%）、归母净利 11.28 亿美元（48.8%）。按过去 12 个月（LTM）口径，经营现金流 40.97 亿美元、资本开支仅 4,320 万美元（占营收 0.59%），GAAP 自由现金流 40.54 亿美元；即便全额扣除 9.82 亿美元 GAAP 股权激励（SBC），真实股东自由现金流仍达 30.72 亿美元（利润率 42.1%）。
+
+### Q: Why did Palantir's Q3 2026 GAAP diluted EPS (USD 0.44) equal its Non-GAAP adjusted diluted EPS (USD 0.44)?
+A (EN): Because of a USD 3.45 billion deferred tax valuation allowance and large SBC excess tax deductions, Palantir's actual GAAP effective tax rate in 9M 2026 was only 1.32% (and U.S. federal cash tax in FY 2025 was USD 0). In its Non-GAAP EPS reconciliation, management applies a normalized 23.0% long-term annual effective tax rate (-USD 327.7M adjustment in Q3 2026), which nearly offsets the +USD 342.0M add-back for SBC and related payroll taxes.
+A (ZH): 公司因保留 34.5 亿美元递延税估值备抵及大额 SBC 超额税务抵扣，9M26 实际 GAAP 有效税率仅 1.32%（FY2025 美国联邦现金税为 0）。但在计算 Non-GAAP 经调整净利润时，公司统一套用 23.0% 长期常态有效税率（Q3 扣减 3.277 亿美元），恰好几乎抵消了加回的 3.420 亿美元 SBC 及相关薪酬税，因此两者均落于 0.44 美元。
+
+### Q: What are Palantir's balance sheet liquidity, backlog (RDV / RPO), cloud commitments, and headquarters location?
+A (EN): As of September 30, 2026, Palantir held USD 10.38 billion in cash, cash equivalents, and U.S. Treasury securities (USD 10.56B including public equities) with zero debt and an undrawn USD 500M credit facility. Total remaining deal value (RDV) stood at USD 13.4B (+55% YoY; U.S. commercial RDV USD 6.52B, +79% YoY) and non-cancelable RPO was USD 4.9B. In March 2026, Palantir amended a cloud hosting agreement committing at least USD 5.6B over 10 years through February 2036. In February 2026, the company relocated its global headquarters from Denver, Colorado to Aventura, Florida.
+A (ZH): 截至 2026-09-30，公司持有 103.76 亿美元现金及短期美债、零有息负债（5 亿美元授信未动用）；总剩余合同价值（RDV）134 亿美元（美国商业 RDV 65.17 亿美元，+79% YoY），不可撤销 RPO 49 亿美元。2026 年 3 月公司修订了 10 年第三方云托管协议，锁定至少 56 亿美元最低采购承诺；2026 年 2 月公司将总部从丹佛迁至佛罗里达州 Aventura。
+
+## Disclosed Key Risks & Watch Items
+- **Elevated Valuation Multiples & Q3 TCV Deceleration (+6% YoY)**: At USD 204.26 (Dec 21, 2026), economic fully diluted EV (~USD 518.9B) represents ~61x FY 2026E revenue and >105x FY 2026E adjusted FCF. Meanwhile, Q3 closed TCV of USD 2.918B (+6% YoY; U.S. commercial TCV USD 1.463B, +11%) decelerated from Q2's USD 3.373B (+49%), and most RDV contracts remain subject to termination for convenience.
+- **Future Cash Tax Normalization From 1.3% Toward 23% Statutory Rate**: 9M 2026 GAAP effective tax rate was just 1.32% (USD 0 U.S. federal cash tax in FY 2025) due to USD 3.45B valuation allowances and SBC excess tax deductions, whereas management's own Non-GAAP EPS applies a 23.0% long-term rate. Tax normalization will materially reduce future cash conversion relative to pre-tax margins.
+- **84% U.S. Revenue Concentration, Slower International Growth & USD 5.6B Cloud Commitment**: U.S. customers generated 83.7% of Q3 2026 revenue while international commercial grew just 21% YoY (+1% QoQ), and the top three customers accounted for 16% of 9M 2026 revenue. Separately, a March 2026 amended cloud hosting agreement commits at least USD 5.6B through Feb 2036 (USD 268M-979M/yr), 9M 2026 buybacks were zero, and unrecognized SBC backlog totaled USD 1.995B.
+- **Concentrated Class F Voting Control (49.999999%) & Related-Party Expenses**: Through 1,005,000 Class F shares in the Founder Voting Trust, the three co-founders control up to 49.999999% of aggregate voting power despite far lower economic ownership, limiting public Class A governance influence. Related-party expenses for CEO Alex Karp's executive aircraft totaled USD 17.2M in FY 2025 and USD 11M in 9M 2026.
+
+## Recent Primary Exchange Filings
+- [2026-11-03] Form 10-Q — Quarterly Report for Q3 2026 (Ended September 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm
+- [2026-11-02] Form 8-K (Ex. 99.1) — Q3 2026 Financial Results & Raised FY 2026 Guidance: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm
+- [2026-08-04] Form 10-Q — Quarterly Report for Q2 2026 (Ended June 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm
+- [2026-05-05] Form 10-Q — Quarterly Report for Q1 2026 (Ended March 31, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm
+- [2026-04-24] DEF 14A — 2026 Definitive Proxy Statement (Class F Founder Voting Structure & Ownership): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm
+- [2026-02-17] Form 10-K — Annual Report for FY 2025 (Ended December 31, 2025) & HQ Relocation to Florida: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
