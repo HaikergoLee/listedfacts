@@ -1,6 +1,6 @@
 # TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-21
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-22
 > Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
 > 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
 

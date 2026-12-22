@@ -1,0 +1,105 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-22",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-22/",
+  "as_of": "2026-12-22",
+  "coverage_window": "2026-12-21 Close – 2026-12-22 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-22",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-22): US House Export Controls Package (331–0), BXDC USD 5B AWS JV 8-K, Bitdeer 620 MW Texas & Dahua RMB 3.694B AI Order",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-22）：美众院全票通过出口管制法案、BXDC 50 亿美元 AWS 算力合资 8-K、大华 36.94 亿元 AI 超节点中标与景旺可转债",
+  "summary_en": "Tuesday bilingual disclosure briefing covering the U.S. House 331–0 passage of the Export Controls Modernization Act of 2026, BXDC's USD 5.0B/647 MW AWS data center JV Form 8-K, Bitdeer's 620 MW Texas ERCOT site acquisition, Dahua's (002236.SZ) RMB 3.694B China Mobile AI order, Jingwang's (603228.SH) RMB 4.519B AI PCB bond plan, Xiongsu's (300599.SZ) EGM approval, and Dec 22–25 catalysts.",
+  "summary_zh": "周二双语公开动态简报：梳理美国众议院 331–0 通过《2026 年出口管制现代化法案》、BXDC 披露 50 亿美元/647 MW AWS 数据中心合资 8-K、比特小鹿收购德州 620 MW 算力用地、大华股份（002236.SZ）中标中国移动 36.94 亿元 AI 超节点项目、景旺电子（603228.SH）45.19 亿元可转债预案、雄塑科技（300599.SZ）股东会决议，以及 12 月 22–25 日客观事件日历。",
+  "key_facts": [
+    {
+      "label": "US House Export Bill",
+      "value": "331–0 Vote",
+      "period": "Export Controls Modernization Act (Dec 21)"
+    },
+    {
+      "label": "BXDC × AWS JV (8-K)",
+      "value": "USD 5.0B / 647 MW",
+      "period": "75.1% Stake Closed Dec 18, Filed Dec 21"
+    },
+    {
+      "label": "Bitdeer Texas Site",
+      "value": "620 MW ERCOT",
+      "period": "US Portfolio Expanded to ~2.5 GW (Dec 21)"
+    },
+    {
+      "label": "Dahua (002236.SZ)",
+      "value": "RMB 3.694B",
+      "period": "China Mobile AI Supernode Batch 2 (12.28%)"
+    },
+    {
+      "label": "Jingwang (603228.SH)",
+      "value": "<= RMB 4.519B CB",
+      "period": "RMB 3.389B for >20-Layer AI PCBs"
+    },
+    {
+      "label": "Xiongsu (300599.SZ)",
+      "value": "99.6096% Approved",
+      "period": "2nd EGM Passed 76% Xinyuan Acquisition"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Export Controls Modernization Act",
+    "BXDC AWS 647 MW",
+    "Bitdeer 620 MW ERCOT",
+    "Nasdaq-100 Rebalance",
+    "Dahua Technology 002236.SZ",
+    "Jingwang Electronics 603228.SH",
+    "Xiongsu Technology 300599.SZ"
+  ],
+  "related_company_slugs": [
+    "300599-sz"
+  ],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-21",
+      "title": "U.S. House Foreign Affairs Committee — House Passage of the Export Controls Modernization Act of 2026 (331–0)",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "SEC Form 8-K — Blackstone Digital Infrastructure Trust Inc. (USD 5.0B AWS Data Center JV)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "GlobeNewswire / Bitdeer — 620 MW Brazoria County, Texas Site Acquisition for AI Infrastructure",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425645/0/en/bitdeer-deepens-commitment-to-u-s-ai-infrastructure-expands-u-s-power-portfolio-by-approximately-0-6-gw-to-approximately-2-5-gw-with-texas-expansion.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Nasdaq Investor Relations — Annual Reconstitution of the Nasdaq-100 Index (Effective Dec 21, 2026)",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Securities Times (STCN) — Dahua Technology (002236.SZ) RMB 3.694B China Mobile AI Supernode Award",
+      "url": "https://www.stcn.com/article/detail/4390025.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "NBD — Jingwang Electronics (603228.SH) RMB 4.519B Convertible Bond Proposal for High-Density AI PCBs",
+      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683824.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Securities Times (STCN) — Tianyang Technology (300872.SZ), Xinxunda (300518.SZ) & Jingce Electronic (300567.SZ) Filings",
+      "url": "https://www.stcn.com/article/detail/4390161.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "SZSE / Sina Finance — Xiongsu Technology (300599.SZ) 2026 2nd EGM Resolution Announcement",
+      "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300599&id=12773516"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

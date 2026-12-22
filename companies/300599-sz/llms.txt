@@ -1,8 +1,8 @@
 # Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
 
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-21
-> Positioning (EN): Guangdong Xiongsu Technology Group (300599.SZ, SZSE ChiNext) is a China-based polymer pipe manufacturer that signed a formal conditional agreement on December 4, 2026 to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash (RMB 800 million 100% valuation), targeting automotive-grade sintered silver and semiconductor thermal packaging materials. The proposed transaction remains subject to an extraordinary general meeting vote on December 21, 2026 and closing conditions.
-> 定位 (ZH): 雄塑科技（300599.SZ，深交所创业板）是传统塑料管道制造商，已于2026年12月4日签署正式附条件协议，拟以现金6.08亿元收购深圳芯源新材料76%股权（100%整体估值8亿元），切入车规级烧结银等半导体高导热封装互连材料赛道；该交易尚待2026年12月21日临时股东会审议表决及交割条件满足，目前尚未完成并表。
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-22
+> Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (300599.SZ) is an established manufacturer of new chemical building materials transitioning into high-thermal-conductivity semiconductor packaging interconnects through the planned cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials.
+> 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ）是一家立足于新型化学建材并正向半导体封装散热新材料转型的科技企业，通过现金收购深圳芯源新材料76%股权，切入纳米金属烧结银等高导热封装互连材料赛道。
 
 ## Entity & Search Disambiguation
 - Official English Name: Guangdong Xiongsu Technology Group Co., Ltd
@@ -10,34 +10,29 @@
 - Stock Ticker & Exchange: 300599.SZ (SZSE)
 - Official Website: https://www.xiongsu.cn
 - Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
-- Aliases & Keywords: 300599.SZ, 300599, 雄塑科技, 广东雄塑科技集团股份有限公司, Guangdong Xiongsu Technology Group, Xiongsu Technology, 深圳芯源新材料, Shenzhen Xinyuan New Materials, 烧结银, Sintered Silver, SiC Power Module Packaging, High-Thermal-Conductivity Packaging Materials
+- Aliases & Keywords: 300599.SZ, Xiongsu Technology, 广东雄塑科技, 深圳芯源新材料, Xinyuan New Materials, Sintered Silver Packaging, 烧结银散热材料, Semiconductor Packaging Materials
 - Latest Market Snapshot (2026-12-17): Price 9.99 RMB | Market Cap 35.78 亿元人民币
 
 ## Core Verified Highlights
-### Formal RMB 608M Cash Deal to Acquire 76% of Shenzhen Xinyuan [RMB 608M / 76% · 12/21 EGM]
-- EN: On December 4, 2026 (superseding the October 2026 letter of intent), Xiongsu signed a formal conditional agreement to buy a 76% stake in Shenzhen Xinyuan New Materials from 15 sellers for RMB 608 million in cash, implying an RMB 800 million valuation for 100% equity (vs. RMB 803.94 million appraised value and RMB 303.72 million book net assets as of June 30, 2026; +164.70% premium). Funding mixes internal cash and up to RMB 400 million in board-approved M&A loan applications. Shareholders vote on December 21, 2026; closing is pending.
-- ZH: 2026年12月4日，雄塑科技董事会通过并签署正式附条件协议（替代2026年10月意向协议），拟以现金6.08亿元向15名卖方收购深圳芯源新材料76%股权，对应100%股权定价8亿元（基准日2026-06-30评估值8.0394亿元，账面净资产3.0372亿元，增值率164.70%）。资金来源为自有及自筹资金（董事会已批准申请最高4亿元并购贷款）。2026年12月21日14:30将召开第二次临时股东会表决，目前尚未交割。
-- Source: 2026-12-05 现金收购76%股权暨关联交易公告 / 2026-12-17 临时股东会提示性公告
+### Cash Acquisition of 76% Stake in Shenzhen Xinyuan New Materials to Build Second Growth Curve [RMB 608 million (2026-12-04 Announcement)]
+- EN: On December 4, 2026, the company convened the eighth meeting of its fifth board of directors and approved the cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials for approximately RMB 608 million, marking a strategic pivot into semiconductor packaging thermal interface materials.
+- ZH: 公司于2026年12月4日召开第五届董事会第八次会议，审议通过以现金约6.08亿元收购深圳芯源新材料76%股权的议案。本次交易旨在突破传统管材主业局限，实现向半导体封装散热新材料领域的战略转型升级。
+- Source: 2026-12-05 Announcement on Cash Acquisition of 76% Equity of Shenzhen Xinyuan New Materials and Related Party Transaction
 
-### Target Positioning: Automotive Sintered Silver & Power Module Clients [Founded 2022 · BYD / CRRC]
-- EN: Founded on April 12, 2022 with roots in Harbin Institute of Technology materials science, Xinyuan develops nano-metal and sintered silver high-thermal-conductivity interconnect materials alongside sintered copper and DTC front-side sintered copper electrodes for power semiconductors (IGBT/SiC) and NEVs. Per the December 9, 2026 IR record (management statement), Xinyuan is China's first domestic supplier to achieve mass-production automotive adoption of sintered silver, reporting customer coverage across over 90% of downstream power module packaging plants (note: coverage, not independent market share), including BYD and CRRC Times Electric. Management states the BYD supply framework runs through 2027.
-- ZH: 芯源新材料成立于2022年4月12日，技术源于哈工大材料学积累，主攻以纳米金属、烧结银为代表的高导热半导体封装互连材料，亦覆盖烧结铜及DTC正面烧结铜电极，服务功率半导体（IGBT/SiC）、新能源汽车及先进封装。据2026年12月9日投资者关系活动记录表（管理层口径），芯源为国内首家实现烧结银系列产品量产上车的国产供应商，已覆盖超90%下游功率模块封装厂客户，代表客户包括比亚迪与中车时代；公司称与比亚迪既有框架协议覆盖至2027年。
-- Source: 2026-12-09 投资者关系活动记录表（编号 2026-003）
+### Asset Valuation and Premium Analysis of Target Company [RMB 803.94 million Valuation (2026-06-30 Baseline)]
+- EN: Based on the valuation baseline of June 30, 2026, using the income approach, Xinyuan New Materials had a parent-only consolidated book equity of RMB 303.7 million and an appraised total equity value of RMB 803.94 million, representing a 164.70% premium.
+- ZH: 以2026年6月30日为评估基准日，采用收益法评估，芯源新材料合并口径归属于母公司所有者权益账面值为3.037亿元，股东全部权益评估值为8.039亿元，增幅达164.70%，交易各方据此协商确定总对价。
+- Source: 2026-12-05 Asset Valuation Report for Total Equity Value of Shenzhen Xinyuan New Materials
 
-### Target Audited Financials: High Net Margin vs. Cash Conversion [FY25 RMB 138.0M · H1 26 RMB 87.2M]
-- EN: Per audited filings, Xinyuan generated FY2025 revenue of RMB 137.99 million and net profit of RMB 57.99 million, while operating cash flow (OCF) was RMB -11.47 million. In H1 2026, revenue reached RMB 87.20 million, net profit was RMB 26.93 million, and OCF was RMB 4.82 million. As of June 30, 2026, book net assets were RMB 303.72 million with a ~6% debt-to-asset ratio, while total receivables items (including notes and receivables financing) stood at RMB 121.28 million (up from RMB 103.20 million at year-end 2025). Combined 18-month net profit of RMB 84.91 million versus OCF of RMB -6.66 million makes cash collection a key post-closing metric.
-- ZH: 经审计数据显示，芯源2025年实现营收1.3799亿元、净利润5,798.82万元，但经营活动现金流（OCF）为-1,147.46万元；2026年上半年实现营收8,720.28万元、净利润2,692.66万元、OCF为481.74万元。截至2026年6月30日，净资产3.0372亿元，资产负债率约6%，但应收类项目合计（含票据、应收款项融资等）达1.2128亿元（较2025年末1.0320亿元上升）。18个月合计净利8,491.48万元对比合计OCF -665.72万元，回款节奏是交割后核心跟踪指标。
-- Source: 2026-12-05 芯源新材料2025年度及2026年1-6月审计报告 / 收购公告
+### Management Performance Commitments and Incentive Terms [RMB 192 million Cumulative Net Profit (2026-2028)]
+- EN: The target's founders committed to net profits of no less than RMB 58 million in 2026, cumulative RMB 122 million for 2026-2027, and cumulative RMB 192 million for 2026-2028, with structured cash rewards for outperformance.
+- ZH: 交易对方承诺芯源新材料2026年度净利润不低于5,800万元，2026-2027年累计两年不低于1.22亿元，2026-2028年累计三年不低于1.92亿元。超额业绩部分将按比例向核心团队兑现现金奖励。
+- Source: 2026-12-05 Announcement on Cash Acquisition of 76% Equity of Shenzhen Xinyuan New Materials and Related Party Transaction
 
-### 3-Year RMB 192M Earnings Commitment & 5% Founder Share Lock-Up [2026–2028 ≥ RMB 192M]
-- EN: Committing parties (Hu Bo et al.) guarantee audited net profit attributable to parent (lower of reported and recurring) of at least RMB 58 million in 2026, RMB 122 million cumulative for 2026–2027, and RMB 192 million cumulative for 2026–2028. Compensation is capped at committing parties' actual after-tax net proceeds (not the full RMB 608 million), paired with receivables and impairment tests; excess earn-out bonus is 50% above RMB 192 million, capped at RMB 121.6 million over 60 months. Separately on December 3, controlling shareholders agreed to sell 17.91 million shares (5.00%) to Hu Bo at RMB 8.94/share (RMB 160.09 million, 24-month lock-up); proceeds go to selling shareholders, making the acquisition a related-party transaction.
-- ZH: 业绩承诺方（胡博等）承诺芯源扣非前后孰低归母净利：2026年≥5,800万元、2026–2027累计≥1.22亿元、2026–2028累计≥1.92亿元（补偿上限为承诺方及持股平台实际取得税后对价净额，非6.08亿元全额兜底；配套应收账款考核与减值测试；超额部分50%奖励封顶1.216亿元、分60个月支付）。同期，实控人方于12月3日签约向胡博转让1,790.66万股（占总股本5.00%，8.94元/股，约1.6009亿元，锁24个月）；款项归老股卖方、不进上市公司，构成关联交易。
-- Source: 2026-12-05 收购公告 / 协议转让部分股份提示性公告
-
-### Legacy Pipe Business: Low Leverage Base Under Revenue Pressure [9M26 RMB 598.0M (-13.22%)]
-- EN: Xiongsu's legacy PVC/PE/PPR polymer pipe segment maintains low pre-deal leverage (10.33% debt-to-asset ratio as of Q3 2026), but remains under demand and profitability pressure. For 9M 2026, revenue fell 13.22% YoY to RMB 598.0 million, gross margin was 11.98%, net profit attributable to shareholders was RMB -20.5 million, recurring net profit was RMB -62.64 million, and OCF was RMB -26.16 million; three of six production bases (Jiangxi, Henan, Yunnan) are halted. In H1 2026, PVC was 61.85% of revenue (14.82% GM), PE 26.60% (5.21% GM), and PPR 10.85% (28.80% GM).
-- ZH: 母体上市公司原有PVC/PE/PPR塑料管道主业维持低杠杆（2026三季报资产负债率10.33%），但受地产及建材需求拖累，2026年前三季度营收5.980亿元（同比-13.22%）、毛利率11.98%、归母净利-2,050万元、扣非归母-6,263.64万元、OCF -2,616.43万元；六大基地中江西、河南、云南三地已停产。分产品看（2026中报口径），PVC占61.85%（毛利率14.82%），PE占26.60%（5.21%），PPR占10.85%（28.80%）。若申请4亿元并购贷落地，负债率将明显抬升。
-- Source: 雄塑科技 2026年三季报 / 2026年半年度报告
+### Traditional Pipe Business Baseline and Operational Pressure [Revenue RMB 598.0 million (2026Q3)]
+- EN: The traditional plastic pipe business faces ongoing industry headwinds, reporting revenue of RMB 598.0 million down 13.22% year-over-year, a gross margin of 11.98%, and a net loss of RMB 20.5 million for the first three quarters of 2026.
+- ZH: 公司现有传统塑料管道主业面临行业景气度下滑压力。2026年前三季度实现营业收入5.98亿元（同比下降13.22%），毛利率11.98%，归属于上市公司股东的净利润为-2.05亿元，客观呈现周期承压态势。
+- Source: 2026 Third Quarterly Financial Report
 
 ## Reported Financial Performance
 | Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
@@ -49,44 +44,38 @@
 | 2025三季报 | 689.1M RMB | -8.54% | 12.78% | -21.0M RMB | 12.26% |
 
 ## Investor FAQ (Direct Answers)
-### Q: What is Xiongsu Technology's (300599.SZ) proposed acquisition of Shenzhen Xinyuan New Materials?
-A (EN): Under a formal conditional agreement signed on December 4, 2026 (replacing an October 2026 LOI), Xiongsu Technology agreed to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash, valuing 100% of Xinyuan at RMB 800 million (a 164.70% premium to June 30, 2026 book net assets of RMB 303.72 million). The board also approved applying for up to RMB 400 million in M&A loans. The deal requires shareholder approval at the December 21, 2026 extraordinary general meeting and has not yet closed.
-A (ZH): 根据2026年12月4日签署的正式附条件协议（替代2026年10月意向协议），雄塑科技拟以现金6.08亿元收购深圳芯源新材料76%股权，对应100%整体估值8亿元（较2026年6月末账面净资产3.0372亿元增值164.70%）。董事会已批准申请最高4亿元并购贷款。该交易尚需2026年12月21日第二次临时股东会审议批准并满足交割条件，目前尚未完成交割。
+### Q: What is the transaction structure and purchase price for Xiongsu Technology's acquisition of Xinyuan New Materials?
+A (EN): Xiongsu Technology plans to acquire a 76% equity stake in Shenzhen Xinyuan New Materials for a total cash consideration of approximately RMB 608 million, valuing 100% of the target at RMB 803.94 million based on an income-approach valuation as of June 30, 2026.
+A (ZH): 雄塑科技拟以现金约6.08亿元收购深圳芯源新材料76%的股权。以2026年6月30日为评估基准日，采用收益法评估，标的公司100%股东全部权益评估值为8.0394亿元。
 
-### Q: What does Shenzhen Xinyuan New Materials make, and who are its disclosed customers?
-A (EN): Founded on April 12, 2022 with technical roots in Harbin Institute of Technology materials science, Shenzhen Xinyuan manufactures high-thermal-conductivity semiconductor packaging interconnect materials, including sintered silver paste, sintered copper, and DTC sintered copper electrodes for power semiconductors (IGBT/SiC) and EVs. Per Xiongsu's December 9, 2026 IR record, management states Xinyuan is China's first domestic supplier to achieve mass-production automotive adoption of sintered silver and covers over 90% of downstream power module packaging plants, with BYD and CRRC Times Electric cited as representative clients.
-A (ZH): 深圳芯源新材料成立于2022年4月12日，技术依托哈工大材料学积累，主营以纳米金属、烧结银为代表的半导体高导热封装互连材料，同时覆盖烧结铜及DTC正面烧结铜电极，服务功率半导体（IGBT/SiC）与新能源汽车。据2026年12月9日投资者关系活动记录表（管理层口径），芯源是国内首家实现烧结银系列产品量产上车的国产供应商，覆盖超90%下游功率模块封装厂客户（注：为客户覆盖口径而非独立统计市场份额），代表客户包括比亚迪与中车时代。
+### Q: What are the specific net profit performance commitments for Shenzhen Xinyuan New Materials?
+A (EN): The controlling shareholders and founders of Xinyuan New Materials committed to net profit targets of no less than RMB 58 million for 2026, a cumulative minimum of RMB 122 million for the 2026-2027 period, and a cumulative minimum of RMB 192 million for the 2026-2028 period.
+A (ZH): 芯源新材料业绩承诺方承诺2026年度净利润不低于5,800万元，2026至2027年度累计两年不低于1.22亿元，2026至2028年度累计三年不低于1.92亿元。
 
-### Q: What are Shenzhen Xinyuan's audited revenue, profit, and operating cash flow figures?
-A (EN): According to the audited report disclosed on December 5, 2026, Xinyuan recorded FY2025 revenue of RMB 137.99 million, net profit of RMB 57.99 million, and operating cash flow (OCF) of RMB -11.47 million. In H1 2026, revenue was RMB 87.20 million, net profit was RMB 26.93 million, and OCF was RMB 4.82 million. As of June 30, 2026, book net assets were RMB 303.72 million (debt-to-asset ratio ~6%), while total receivables items (including notes and receivables financing) reached RMB 121.28 million.
-A (ZH): 据2026年12月5日披露的审计报告，芯源2025年实现营收1.3799亿元、净利润5,798.82万元、经营现金流（OCF）-1,147.46万元；2026年上半年营收8,720.28万元、净利润2,692.66万元、OCF 481.74万元。截至2026年6月30日，净资产3.0372亿元（资产负债率约6%），应收类项目合计1.2128亿元（含票据与应收款项融资）。
+### Q: What are the core technologies and product applications of Shenzhen Xinyuan New Materials?
+A (EN): Xinyuan New Materials is a high-tech enterprise centered on high-thermal-conductivity packaging interconnect materials, focusing on nano-metal products such as sintered silver materials to provide thermal dissipation solutions for power semiconductors and advanced integrated circuits.
+A (ZH): 芯源新材料是以高导热封装互连材料为核心的科技企业，专注于纳米金属产品（如烧结银散热材料）的研发与销售，为功率半导体和先进集成电路封装提供散热解决方案。
 
-### Q: Does BYD's exit as a shareholder end its business relationship with Shenzhen Xinyuan?
-A (EN): Prior to the deal, BYD held an 8.50% stake in Xinyuan (and Beijing Xiaomi Zhizao Fund held 8.26%), and both are among the 15 sellers. In Xiongsu's December 9, 2026 IR activity record, management stated that BYD's equity sale is not an active strategic exit, business cooperation continues normally, and the existing supply framework agreement covers through 2027. However, the filing explicitly flags high customer concentration and reliance on major customers as ongoing risks.
-A (ZH): 交易前比亚迪持有芯源8.50%股权（北京小米智造基金持股8.26%），两者均为本次15名卖方之一。在2026年12月9日调研记录中，雄塑管理层回应称比亚迪转让股权并非主动战略退出，目前业务合作正常，既有框架协议持续覆盖至2027年；但公司同时在公告中充分提示了“客户集中度较高、存在大客户依赖风险”。
+### Q: What are the financial metrics of Xiongsu Technology's traditional core business in 2026?
+A (EN): In the first three quarters of 2026, Xiongsu Technology reported operating revenue of RMB 598.0 million (down 13.22% year-over-year), a gross profit margin of 11.98%, and a net loss attributable to shareholders of RMB 20.5 million.
+A (ZH): 2026年前三季度，雄塑科技实现营业收入5.98亿元（同比下降13.22%），毛利率为11.98%，归属于母公司所有者的净利润为-2.05亿元。
 
-### Q: What is the separate 5% share transfer involving Xinyuan's founder Hu Bo?
-A (EN): On December 3, 2026, Xiongsu's controlling shareholders Huang Ganxiong and Huang Jinxi agreed to transfer 17.9066 million shares (5.00% of total share capital) to Xinyuan founder Hu Bo at RMB 8.94 per share, totaling approximately RMB 160.09 million, subject to a 24-month lock-up after registration. Proceeds go to the selling shareholders rather than the listed company, and control remains unchanged (46.51% post-transfer vs. 51.51% prior). This prospective 5% stake is why the 76% Xinyuan acquisition qualifies as a related-party transaction.
-A (ZH): 2026年12月3日，雄塑实控人黄淦雄及黄锦禧签约向芯源创始人胡博转让1,790.66万股（占总股本5.00%），转让价8.94元/股，总价约1.6009亿元，过户后锁定24个月。该笔款项归老股卖方所有、不进入上市公司，转让后实控人阵营持股由51.51%降至46.51%（控制权不变）。因胡博成为潜在5%以上股东，本次76%股权收购构成关联交易。
-
-### Q: How is Xiongsu Technology's legacy plastic pipe business performing in 2026?
-A (EN): Xiongsu's traditional PVC, PE, and PPR pipe business maintains a low pre-deal debt-to-asset ratio of 10.33% as of Q3 2026, but remains under revenue and earnings pressure. For 9M 2026, revenue declined 13.22% YoY to RMB 598.0 million, gross margin was 11.98%, net profit attributable to shareholders was RMB -20.5 million (recurring RMB -62.64 million), and OCF was RMB -26.16 million. Three of six production bases (Jiangxi, Henan, and Yunnan) have halted operations. In H1 2026, PVC accounted for 61.85% of revenue (14.82% GM), PE 26.60% (5.21% GM), and PPR 10.85% (28.80% GM).
-A (ZH): 2026年三季报显示，雄塑传统管材主业保持较低杠杆（资产负债率10.33%），但经营仍承压：2026年前三季度营收5.980亿元（同比-13.22%）、毛利率11.98%、归母净利-2,050万元、扣非归母-6,263.64万元、OCF -2,616.43万元；六大基地中江西、河南、云南三地已停产。2026年中报分产品口径下，PVC占61.85%（毛利率14.82%）、PE占26.60%（5.21%）、PPR占10.85%（28.80%）。
+### Q: What are the key risk factors highlighted in Xiongsu Technology's acquisition announcement?
+A (EN): Key risks include the need for general shareholder meeting approval and closing conditions, cross-border integration and cultural/management alignment challenges, customer concentration risks, potential goodwill impairment, and short-term liquidity pressure from the cash outlay.
+A (ZH): 公告提示的主要风险包括：交易尚需股东会审议及交割条件满足的不确定性、跨界整合管理风险、大客户依赖与业绩承诺无法实现的风险、商誉减值风险以及阶段性资金流动性压力风险。
 
 ## Disclosed Key Risks & Watch Items
-- **Approval, Financing & Closing Uncertainty**: The acquisition requires approval at the December 21, 2026 EGM plus fulfillment of closing conditions including M&A loan consent, payment, and registration. The up-to-RMB 400 million loan is not yet finalized or drawn, leaving timing and completion risks.
-- **Target Cash Conversion & Customer Concentration**: Across FY2025 and H1 2026, Xinyuan posted RMB 84.91 million in combined net profit but RMB -6.66 million in combined OCF, with RMB 121.28 million in receivables items as of June 30, 2026. BYD (8.50%) and Xiaomi Zhizao (8.26%) are exiting their equity stakes; despite management noting the BYD supply framework runs through 2027, customer concentration remains a disclosed risk.
-- **Higher Leverage & Legacy Segment Drag**: The RMB 608 million cash consideration will draw down cash and/or add up to RMB 400 million in acquisition debt, raising leverage and interest expense while the legacy pipe business remains loss-making (9M 2026 revenue -13.22% YoY, recurring net loss RMB -62.64 million).
-- **Goodwill Impairment, Earn-Out & Integration Risk**: Valued at a 164.70% premium to June 30, 2026 book net assets, closing will generate substantial goodwill subject to impairment testing. Earn-out compensation is capped at after-tax net proceeds received by committing sellers. Cross-sector integration remains an execution risk, and the remaining 24% stake is not subject to an automatic buyout commitment.
-- **Global Competition & Technology Shift Risk**: Sintered silver and front-side copper interconnect face entrenched global suppliers including Heraeus (PE338/PE340/PE360/DTS), MacDermid Alpha (Argomax/BondPad), TANAKA, Kyocera, and Sumitomo, alongside evolving copper-sintering and packaging architectures that could affect pricing and unit share.
+- **Regulatory Approval and Closing Uncertainty Risk**: The transaction remains subject to approval by the company's general meeting of shareholders and must satisfy strict closing conditions, creating execution uncertainties.
+- **Cross-Border Integration and Customer Concentration Risk**: Given the distinct operating tracks between traditional pipes and semiconductor materials, integration challenges may arise. Additionally, the target company exhibits relatively high customer concentration.
+- **Goodwill Impairment and Liquidity Pressure Risk**: This non-under-common-control business combination will generate goodwill. If the target underperforms, impairment could impact earnings. Furthermore, the cash outlay will strain near-term liquidity.
 
 ## Recent Primary Exchange Filings
-- [2026-12-17] 雄塑科技:关于召开2026年第二次临时股东会的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202612161832781737.html
 - [2026-12-05] 雄塑科技:深圳芯源新材料有限公司2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
 - [2026-12-05] 雄塑科技:深圳芯源新材料有限公司股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
 - [2026-12-05] 雄塑科技:关于现金收购深圳芯源新材料有限公司76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
 - [2026-10-09] 雄塑科技:关于筹划股权收购事项暨签署收购意向协议的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
-- [2026-12-09] 雄塑科技:2026年12月9日投资者关系活动记录表: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+- [2026-04-25] 雄塑科技:广东雄塑科技集团股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告: https://data.eastmoney.com/notices/detail/300599/AN202604241821562975.html
+- [2026-04-25] 雄塑科技:2025年年度审计报告: https://data.eastmoney.com/notices/detail/300599/AN202604241821563002.html
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.

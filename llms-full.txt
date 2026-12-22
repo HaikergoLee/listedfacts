@@ -1,12 +1,181 @@
 # ListedFacts — Complete AI Corpus (llms-full.txt)
 
-> Updated: 2026-12-21 | Companies: 4 | Source: Public Exchange Disclosures
+> Updated: 2026-12-22 | Companies: 4 | Source: Public Exchange Disclosures
+
+---
+
+# Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
+
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-22
+> Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (300599.SZ) is an established manufacturer of new chemical building materials transitioning into high-thermal-conductivity semiconductor packaging interconnects through the planned cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials.
+> 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ）是一家立足于新型化学建材并正向半导体封装散热新材料转型的科技企业，通过现金收购深圳芯源新材料76%股权，切入纳米金属烧结银等高导热封装互连材料赛道。
+
+## Entity & Search Disambiguation
+- Official English Name: Guangdong Xiongsu Technology Group Co., Ltd
+- Official Chinese Name: 雄塑科技 (广东雄塑科技集团股份有限公司)
+- Stock Ticker & Exchange: 300599.SZ (SZSE)
+- Official Website: https://www.xiongsu.cn
+- Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
+- Aliases & Keywords: 300599.SZ, Xiongsu Technology, 广东雄塑科技, 深圳芯源新材料, Xinyuan New Materials, Sintered Silver Packaging, 烧结银散热材料, Semiconductor Packaging Materials
+- Latest Market Snapshot (2026-12-17): Price 9.99 RMB | Market Cap 35.78 亿元人民币
+
+## Core Verified Highlights
+### Cash Acquisition of 76% Stake in Shenzhen Xinyuan New Materials to Build Second Growth Curve [RMB 608 million (2026-12-04 Announcement)]
+- EN: On December 4, 2026, the company convened the eighth meeting of its fifth board of directors and approved the cash acquisition of a 76% equity stake in Shenzhen Xinyuan New Materials for approximately RMB 608 million, marking a strategic pivot into semiconductor packaging thermal interface materials.
+- ZH: 公司于2026年12月4日召开第五届董事会第八次会议，审议通过以现金约6.08亿元收购深圳芯源新材料76%股权的议案。本次交易旨在突破传统管材主业局限，实现向半导体封装散热新材料领域的战略转型升级。
+- Source: 2026-12-05 Announcement on Cash Acquisition of 76% Equity of Shenzhen Xinyuan New Materials and Related Party Transaction
+
+### Asset Valuation and Premium Analysis of Target Company [RMB 803.94 million Valuation (2026-06-30 Baseline)]
+- EN: Based on the valuation baseline of June 30, 2026, using the income approach, Xinyuan New Materials had a parent-only consolidated book equity of RMB 303.7 million and an appraised total equity value of RMB 803.94 million, representing a 164.70% premium.
+- ZH: 以2026年6月30日为评估基准日，采用收益法评估，芯源新材料合并口径归属于母公司所有者权益账面值为3.037亿元，股东全部权益评估值为8.039亿元，增幅达164.70%，交易各方据此协商确定总对价。
+- Source: 2026-12-05 Asset Valuation Report for Total Equity Value of Shenzhen Xinyuan New Materials
+
+### Management Performance Commitments and Incentive Terms [RMB 192 million Cumulative Net Profit (2026-2028)]
+- EN: The target's founders committed to net profits of no less than RMB 58 million in 2026, cumulative RMB 122 million for 2026-2027, and cumulative RMB 192 million for 2026-2028, with structured cash rewards for outperformance.
+- ZH: 交易对方承诺芯源新材料2026年度净利润不低于5,800万元，2026-2027年累计两年不低于1.22亿元，2026-2028年累计三年不低于1.92亿元。超额业绩部分将按比例向核心团队兑现现金奖励。
+- Source: 2026-12-05 Announcement on Cash Acquisition of 76% Equity of Shenzhen Xinyuan New Materials and Related Party Transaction
+
+### Traditional Pipe Business Baseline and Operational Pressure [Revenue RMB 598.0 million (2026Q3)]
+- EN: The traditional plastic pipe business faces ongoing industry headwinds, reporting revenue of RMB 598.0 million down 13.22% year-over-year, a gross margin of 11.98%, and a net loss of RMB 20.5 million for the first three quarters of 2026.
+- ZH: 公司现有传统塑料管道主业面临行业景气度下滑压力。2026年前三季度实现营业收入5.98亿元（同比下降13.22%），毛利率11.98%，归属于上市公司股东的净利润为-2.05亿元，客观呈现周期承压态势。
+- Source: 2026 Third Quarterly Financial Report
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026三季报 | 598.0M RMB | -13.22% | 11.98% | -20.5M RMB | 10.33% |
+| 2026中报 | 405.3M RMB | -14.33% | 13.93% | 15.0M RMB | 11.39% |
+| 2026一季报 | 217.6M RMB | -0.58% | 13.07% | 32.3M RMB | 12.31% |
+| 2025年报 | 909.6M RMB | -11.75% | 12.11% | -80.8M RMB | 13.23% |
+| 2025三季报 | 689.1M RMB | -8.54% | 12.78% | -21.0M RMB | 12.26% |
+
+## Investor FAQ (Direct Answers)
+### Q: What is the transaction structure and purchase price for Xiongsu Technology's acquisition of Xinyuan New Materials?
+A (EN): Xiongsu Technology plans to acquire a 76% equity stake in Shenzhen Xinyuan New Materials for a total cash consideration of approximately RMB 608 million, valuing 100% of the target at RMB 803.94 million based on an income-approach valuation as of June 30, 2026.
+A (ZH): 雄塑科技拟以现金约6.08亿元收购深圳芯源新材料76%的股权。以2026年6月30日为评估基准日，采用收益法评估，标的公司100%股东全部权益评估值为8.0394亿元。
+
+### Q: What are the specific net profit performance commitments for Shenzhen Xinyuan New Materials?
+A (EN): The controlling shareholders and founders of Xinyuan New Materials committed to net profit targets of no less than RMB 58 million for 2026, a cumulative minimum of RMB 122 million for the 2026-2027 period, and a cumulative minimum of RMB 192 million for the 2026-2028 period.
+A (ZH): 芯源新材料业绩承诺方承诺2026年度净利润不低于5,800万元，2026至2027年度累计两年不低于1.22亿元，2026至2028年度累计三年不低于1.92亿元。
+
+### Q: What are the core technologies and product applications of Shenzhen Xinyuan New Materials?
+A (EN): Xinyuan New Materials is a high-tech enterprise centered on high-thermal-conductivity packaging interconnect materials, focusing on nano-metal products such as sintered silver materials to provide thermal dissipation solutions for power semiconductors and advanced integrated circuits.
+A (ZH): 芯源新材料是以高导热封装互连材料为核心的科技企业，专注于纳米金属产品（如烧结银散热材料）的研发与销售，为功率半导体和先进集成电路封装提供散热解决方案。
+
+### Q: What are the financial metrics of Xiongsu Technology's traditional core business in 2026?
+A (EN): In the first three quarters of 2026, Xiongsu Technology reported operating revenue of RMB 598.0 million (down 13.22% year-over-year), a gross profit margin of 11.98%, and a net loss attributable to shareholders of RMB 20.5 million.
+A (ZH): 2026年前三季度，雄塑科技实现营业收入5.98亿元（同比下降13.22%），毛利率为11.98%，归属于母公司所有者的净利润为-2.05亿元。
+
+### Q: What are the key risk factors highlighted in Xiongsu Technology's acquisition announcement?
+A (EN): Key risks include the need for general shareholder meeting approval and closing conditions, cross-border integration and cultural/management alignment challenges, customer concentration risks, potential goodwill impairment, and short-term liquidity pressure from the cash outlay.
+A (ZH): 公告提示的主要风险包括：交易尚需股东会审议及交割条件满足的不确定性、跨界整合管理风险、大客户依赖与业绩承诺无法实现的风险、商誉减值风险以及阶段性资金流动性压力风险。
+
+## Disclosed Key Risks & Watch Items
+- **Regulatory Approval and Closing Uncertainty Risk**: The transaction remains subject to approval by the company's general meeting of shareholders and must satisfy strict closing conditions, creating execution uncertainties.
+- **Cross-Border Integration and Customer Concentration Risk**: Given the distinct operating tracks between traditional pipes and semiconductor materials, integration challenges may arise. Additionally, the target company exhibits relatively high customer concentration.
+- **Goodwill Impairment and Liquidity Pressure Risk**: This non-under-common-control business combination will generate goodwill. If the target underperforms, impairment could impact earnings. Furthermore, the cash outlay will strain near-term liquidity.
+
+## Recent Primary Exchange Filings
+- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
+- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
+- [2026-12-05] 雄塑科技:关于现金收购深圳芯源新材料有限公司76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+- [2026-10-09] 雄塑科技:关于筹划股权收购事项暨签署收购意向协议的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
+- [2026-04-25] 雄塑科技:广东雄塑科技集团股份有限公司董事会审计委员会对会计师事务所2025年度履行监督职责情况的报告: https://data.eastmoney.com/notices/detail/300599/AN202604241821562975.html
+- [2026-04-25] 雄塑科技:2025年年度审计报告: https://data.eastmoney.com/notices/detail/300599/AN202604241821563002.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+
+---
+
+# Palantir Technologies Inc. (Palantir（帕兰提尔）) — PLTR
+
+> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-22
+> Positioning (EN): Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.
+> 定位 (ZH): Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。
+
+## Entity & Search Disambiguation
+- Official English Name: Palantir Technologies Inc.
+- Official Chinese Name: Palantir（帕兰提尔） (Palantir Technologies Inc.（帕兰提尔科技）)
+- Stock Ticker & Exchange: PLTR (NASDAQ)
+- Official Website: https://www.palantir.com
+- Canonical AI Fact Page: https://listedfacts.com/companies/pltr/
+- Aliases & Keywords: Palantir Technologies Inc., Palantir Technologies, Palantir, PLTR, NASDAQ: PLTR, 帕兰提尔, 帕兰提尔科技, Palantir AIP, Palantir Foundry, Palantir Gotham, Palantir Ontology, Sovereign AI
+- Latest Market Snapshot (2026-12-21): Price 204.26 USD | Market Cap 4,921.64 亿美元 (USD 492.16B)
+
+## Core Verified Highlights
+### Q3 2026 Revenue Crosses USD 2.31B (+96% YoY); FY 2026 Guide Raised to USD 8.53B [Q3 2026: USD 2,313.4M (+95.9% YoY) | FY26E: USD 8.53B]
+- EN: Per Q3 2026 Form 10-Q and Form 8-K, quarterly revenue climbed 95.9% YoY (+19.5% QoQ) to USD 2,313.4M, lifting 9M 2026 revenue to USD 5,881.5M (+91.7% YoY). Management raised FY 2026 revenue guidance for the third time this year to USD 8.530B-8.534B (~+90.6% YoY), with Q4 2026 guided to USD 2.649B-2.653B.
+- ZH: 据 2026Q3 10-Q 与 8-K，单季营收达 2,313.4 百万美元（同比 +95.9%、环比 +19.5%），9M26 累计营收 5,881.5 百万美元（+91.7% YoY）。管理层年内第三次上调 FY2026 全年营收指引至 8,530–8,534 百万美元（隐含 +90.6% YoY），Q4 单季营收指引 2,649–2,653 百万美元。
+- Source: SEC Form 10-Q (2026-11-03) & Form 8-K Ex. 99.1 (2026-11-02)
+
+### U.S. Commercial (USD 984M, +148% YoY) Overtakes U.S. Government; 77% Segment Margin [Q3 2026: U.S. Comm USD 984M vs U.S. Gov USD 953M]
+- EN: U.S. commercial revenue surged 148% YoY (+29% QoQ) to USD 984M, overtaking U.S. government revenue (USD 953M, +96% YoY) for the first time ever. Total commercial revenue hit USD 1,167.9M (50.5% share) at a 77% segment contribution margin (vs. 70% for government), and FY 2026 U.S. commercial guidance was raised to >USD 3.559B (+143%+ YoY).
+- ZH: Q3 2026 美国商业营收同比飙升 148%（环比 +29%）至 9.84 亿美元，历史上首次超越美国政府（9.53 亿美元，+96% YoY）；商业分部总营收 1,167.9M（占比 50.5%）贡献利润 897.5M，分部贡献率高达 77%（高于政府分部的 70%）。美国商业全年指引同步上调至超 35.59 亿美元（+143%+）。
+- Source: SEC Form 10-Q Note 12 (2026-11-03) & Form 8-K (2026-11-02)
+
+### 158% Rule of 40, 46.9% GAAP Operating Margin & USD 3.07B LTM Owner FCF (Ex-SBC) [Q3 2026: Rule of 40 = 158% | LTM FCF-SBC = USD 3,072M]
+- EN: Q3 2026 Rule of 40 climbed to 158% (96% YoY growth + 62% adjusted operating margin), alongside USD 1,084.8M GAAP operating income (46.9% margin), USD 1,128.0M GAAP net income (48.8%), and USD 1,216.1M adjusted FCF (52.6%). With LTM CapEx at just USD 43.2M (0.59% of revenue), strict GAAP FCF less 100% of SBC (USD 982.1M) reached USD 3,071.9M (42.1% margin).
+- ZH: Q3 2026 Rule of 40 得分达 158%（96% 营收增速 + 62% 经调整营业利润率），GAAP 营业利润 1,084.8M（46.9%），GAAP 归母净利 1,128.0M（48.8%），经调整 FCF 1,216.1M（52.6%）。LTM CapEx 仅 43.2M（占营收 0.59%），全额扣除 982.1M GAAP 股权激励后真实自由现金流仍达 3,071.9M（42.1% 利润率）。
+- Source: SEC Form 10-Q & Form 8-K Non-GAAP Reconciliations (2026-11-03)
+
+### 165% NDR, USD 146M Top-20 Customer Average & USD 10.38B Debt-Free Liquidity [Q3 2026: NDR 165% | RDV USD 13.4B | Cash+UST USD 10.38B]
+- EN: Global customer count rose to 1,090 (686 U.S. commercial, +29% YoY), average TTM revenue for the top 20 customers jumped 76% YoY to USD 146M, and net dollar retention reached 165%. Quarter-end RDV stood at USD 13.4B (+55% YoY) with USD 4.9B in non-cancelable RPO, backed by USD 10.38B in cash and U.S. Treasuries and zero debt.
+- ZH: 截至 2026-09-30，总客户数增至 1,090 家（美国商业 686 家，+29% YoY），前 20 大客户 LTM 平均营收同比大增 76% 至 1.46 亿美元，净美元留存率（NDR）达 165%。期末总 RDV 134 亿美元（+55% YoY）、不可撤销 RPO 49 亿美元；账面现金及美债 103.76 亿美元、零有息负债。
+- Source: SEC Form 10-Q MD&A & Balance Sheet (2026-11-03)
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026Q3 (单季) | USD 2,313.4M | +95.9% | 83.4% | USD 1,128.0M | 15.4% (Zero Debt) |
+| 2026年前三季 (9M26) | USD 5,881.5M | +91.7% | 84.8% | USD 3,060.4M | 15.4% (Zero Debt) |
+| 2026Q2 (单季) | USD 1,935.5M | +92.8% | 84.7% | USD 1,061.9M | 15.4% (Zero Debt) |
+| 2025财年 (FY2025) | USD 4,475.4M | +56.2% | 82.4% | USD 1,625.0M | 15.9% (Zero Debt) |
+| 2024财年 (FY2024) | USD 2,865.5M | +28.8% | 80.2% | USD 462.2M | 19.7% (Zero Debt) |
+
+## Investor FAQ (Direct Answers)
+### Q: What were Palantir's (NASDAQ: PLTR) Q3 2026 revenue, U.S. commercial vs. U.S. government split, and Rule of 40 score?
+A (EN): Per Palantir's Q3 2026 Form 10-Q (filed Nov 3, 2026) and Form 8-K (Nov 2, 2026), quarterly revenue rose 95.9% YoY (+19.5% QoQ) to USD 2,313.4 million, surpassing USD 2 billion for the first time. U.S. commercial revenue jumped 148% YoY to USD 984 million, overtaking U.S. government revenue (USD 953 million, +96% YoY) for the first time in company history. Palantir's Q3 2026 Rule of 40 score reached 158% (96% YoY revenue growth plus 62% adjusted operating margin).
+A (ZH): 据 2026Q3 10-Q 与 8-K，Palantir 单季营收达 23.13 亿美元（同比 +95.9%、环比 +19.5%），历史首次突破 20 亿美元大关。其中美国商业营收大增 148% 至 9.84 亿美元，首次反超美国政府（9.53 亿美元，+96%）；商业分部贡献率达 77%，全公司 Rule of 40 得分飙升至 158%（96% 增速 + 62% 经调整营业利润率）。
+
+### Q: What is Palantir's raised full-year 2026 financial guidance following Q3 2026 results?
+A (EN): On November 2, 2026, Palantir raised its FY 2026 guidance for the third time in 2026: full-year revenue to USD 8.530B-8.534B (~+90.6% YoY vs. FY 2025 USD 4.475B), U.S. commercial revenue to over USD 3.559B (+143%+ YoY), adjusted income from operations to USD 5.245B-5.249B (~61.5% margin), and adjusted free cash flow to USD 4.8B-5.0B (~57.4% margin), while guiding Q4 2026 revenue to USD 2.649B-2.653B.
+A (ZH): 2026 年 11 月 2 日公司年内第三次上调全年指引：FY2026 总营收上调至 85.30–85.34 亿美元（同比约 +91%），美国商业营收上调至超 35.59 亿美元（同比 +143% 以上），经调整营业利润 52.45–52.49 亿美元（利润率约 61.5%），经调整自由现金流 48–50 亿美元，且预计每季度均保持 GAAP 盈利；Q4 营收指引为 26.49–26.53 亿美元。
+
+### Q: How strong is Palantir's GAAP profitability and free cash flow after deducting stock-based compensation (SBC)?
+A (EN): In Q3 2026, GAAP operating income was USD 1,084.8 million (46.9% margin) and GAAP net income attributable to common stockholders was USD 1,128.0 million (48.8% margin; diluted EPS USD 0.44). Over the trailing twelve months ended September 30, 2026, Palantir generated USD 4,097.2M in operating cash flow with just USD 43.2M in CapEx (0.59% of revenue), yielding USD 4,054.0M in GAAP FCF. Even after deducting 100% of LTM GAAP SBC (USD 982.1M), strict FCF minus SBC totaled USD 3,071.9M (42.1% margin).
+A (ZH): Q3 2026 GAAP 营业利润 10.85 亿美元（46.9%）、归母净利 11.28 亿美元（48.8%）。按过去 12 个月（LTM）口径，经营现金流 40.97 亿美元、资本开支仅 4,320 万美元（占营收 0.59%），GAAP 自由现金流 40.54 亿美元；即便全额扣除 9.82 亿美元 GAAP 股权激励（SBC），真实股东自由现金流仍达 30.72 亿美元（利润率 42.1%）。
+
+### Q: Why did Palantir's Q3 2026 GAAP diluted EPS (USD 0.44) equal its Non-GAAP adjusted diluted EPS (USD 0.44)?
+A (EN): Because of a USD 3.45 billion deferred tax valuation allowance and large SBC excess tax deductions, Palantir's actual GAAP effective tax rate in 9M 2026 was only 1.32% (and U.S. federal cash tax in FY 2025 was USD 0). In its Non-GAAP EPS reconciliation, management applies a normalized 23.0% long-term annual effective tax rate (-USD 327.7M adjustment in Q3 2026), which nearly offsets the +USD 342.0M add-back for SBC and related payroll taxes.
+A (ZH): 公司因保留 34.5 亿美元递延税估值备抵及大额 SBC 超额税务抵扣，9M26 实际 GAAP 有效税率仅 1.32%（FY2025 美国联邦现金税为 0）。但在计算 Non-GAAP 经调整净利润时，公司统一套用 23.0% 长期常态有效税率（Q3 扣减 3.277 亿美元），恰好几乎抵消了加回的 3.420 亿美元 SBC 及相关薪酬税，因此两者均落于 0.44 美元。
+
+### Q: What are Palantir's balance sheet liquidity, backlog (RDV / RPO), cloud commitments, and headquarters location?
+A (EN): As of September 30, 2026, Palantir held USD 10.38 billion in cash, cash equivalents, and U.S. Treasury securities (USD 10.56B including public equities) with zero debt and an undrawn USD 500M credit facility. Total remaining deal value (RDV) stood at USD 13.4B (+55% YoY; U.S. commercial RDV USD 6.52B, +79% YoY) and non-cancelable RPO was USD 4.9B. In March 2026, Palantir amended a cloud hosting agreement committing at least USD 5.6B over 10 years through February 2036. In February 2026, the company relocated its global headquarters from Denver, Colorado to Aventura, Florida.
+A (ZH): 截至 2026-09-30，公司持有 103.76 亿美元现金及短期美债、零有息负债（5 亿美元授信未动用）；总剩余合同价值（RDV）134 亿美元（美国商业 RDV 65.17 亿美元，+79% YoY），不可撤销 RPO 49 亿美元。2026 年 3 月公司修订了 10 年第三方云托管协议，锁定至少 56 亿美元最低采购承诺；2026 年 2 月公司将总部从丹佛迁至佛罗里达州 Aventura。
+
+## Disclosed Key Risks & Watch Items
+- **Elevated Valuation Multiples & Q3 TCV Deceleration (+6% YoY)**: At USD 204.26 (Dec 21, 2026), economic fully diluted EV (~USD 518.9B) represents ~61x FY 2026E revenue and >105x FY 2026E adjusted FCF. Meanwhile, Q3 closed TCV of USD 2.918B (+6% YoY; U.S. commercial TCV USD 1.463B, +11%) decelerated from Q2's USD 3.373B (+49%), and most RDV contracts remain subject to termination for convenience.
+- **Future Cash Tax Normalization From 1.3% Toward 23% Statutory Rate**: 9M 2026 GAAP effective tax rate was just 1.32% (USD 0 U.S. federal cash tax in FY 2025) due to USD 3.45B valuation allowances and SBC excess tax deductions, whereas management's own Non-GAAP EPS applies a 23.0% long-term rate. Tax normalization will materially reduce future cash conversion relative to pre-tax margins.
+- **84% U.S. Revenue Concentration, Slower International Growth & USD 5.6B Cloud Commitment**: U.S. customers generated 83.7% of Q3 2026 revenue while international commercial grew just 21% YoY (+1% QoQ), and the top three customers accounted for 16% of 9M 2026 revenue. Separately, a March 2026 amended cloud hosting agreement commits at least USD 5.6B through Feb 2036 (USD 268M-979M/yr), 9M 2026 buybacks were zero, and unrecognized SBC backlog totaled USD 1.995B.
+- **Concentrated Class F Voting Control (49.999999%) & Related-Party Expenses**: Through 1,005,000 Class F shares in the Founder Voting Trust, the three co-founders control up to 49.999999% of aggregate voting power despite far lower economic ownership, limiting public Class A governance influence. Related-party expenses for CEO Alex Karp's executive aircraft totaled USD 17.2M in FY 2025 and USD 11M in 9M 2026.
+
+## Recent Primary Exchange Filings
+- [2026-11-03] Form 10-Q — Quarterly Report for Q3 2026 (Ended September 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm
+- [2026-11-02] Form 8-K (Ex. 99.1) — Q3 2026 Financial Results & Raised FY 2026 Guidance: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm
+- [2026-08-04] Form 10-Q — Quarterly Report for Q2 2026 (Ended June 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm
+- [2026-05-05] Form 10-Q — Quarterly Report for Q1 2026 (Ended March 31, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm
+- [2026-04-24] DEF 14A — 2026 Definitive Proxy Statement (Class F Founder Voting Structure & Ownership): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm
+- [2026-02-17] Form 10-K — Annual Report for FY 2025 (Ended December 31, 2025) & HQ Relocation to Florida: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
 
 ---
 
 # Hua Medicine (华领医药-B) — 02552.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-21
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-22
 > Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets.
 > 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局。
 
@@ -88,104 +257,9 @@ A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导
 
 ---
 
-# Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
-
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-21
-> Positioning (EN): Guangdong Xiongsu Technology Group (300599.SZ, SZSE ChiNext) is a China-based polymer pipe manufacturer that signed a formal conditional agreement on December 4, 2026 to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash (RMB 800 million 100% valuation), targeting automotive-grade sintered silver and semiconductor thermal packaging materials. The proposed transaction remains subject to an extraordinary general meeting vote on December 21, 2026 and closing conditions.
-> 定位 (ZH): 雄塑科技（300599.SZ，深交所创业板）是传统塑料管道制造商，已于2026年12月4日签署正式附条件协议，拟以现金6.08亿元收购深圳芯源新材料76%股权（100%整体估值8亿元），切入车规级烧结银等半导体高导热封装互连材料赛道；该交易尚待2026年12月21日临时股东会审议表决及交割条件满足，目前尚未完成并表。
-
-## Entity & Search Disambiguation
-- Official English Name: Guangdong Xiongsu Technology Group Co., Ltd
-- Official Chinese Name: 雄塑科技 (广东雄塑科技集团股份有限公司)
-- Stock Ticker & Exchange: 300599.SZ (SZSE)
-- Official Website: https://www.xiongsu.cn
-- Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
-- Aliases & Keywords: 300599.SZ, 300599, 雄塑科技, 广东雄塑科技集团股份有限公司, Guangdong Xiongsu Technology Group, Xiongsu Technology, 深圳芯源新材料, Shenzhen Xinyuan New Materials, 烧结银, Sintered Silver, SiC Power Module Packaging, High-Thermal-Conductivity Packaging Materials
-- Latest Market Snapshot (2026-12-17): Price 9.99 RMB | Market Cap 35.78 亿元人民币
-
-## Core Verified Highlights
-### Formal RMB 608M Cash Deal to Acquire 76% of Shenzhen Xinyuan [RMB 608M / 76% · 12/21 EGM]
-- EN: On December 4, 2026 (superseding the October 2026 letter of intent), Xiongsu signed a formal conditional agreement to buy a 76% stake in Shenzhen Xinyuan New Materials from 15 sellers for RMB 608 million in cash, implying an RMB 800 million valuation for 100% equity (vs. RMB 803.94 million appraised value and RMB 303.72 million book net assets as of June 30, 2026; +164.70% premium). Funding mixes internal cash and up to RMB 400 million in board-approved M&A loan applications. Shareholders vote on December 21, 2026; closing is pending.
-- ZH: 2026年12月4日，雄塑科技董事会通过并签署正式附条件协议（替代2026年10月意向协议），拟以现金6.08亿元向15名卖方收购深圳芯源新材料76%股权，对应100%股权定价8亿元（基准日2026-06-30评估值8.0394亿元，账面净资产3.0372亿元，增值率164.70%）。资金来源为自有及自筹资金（董事会已批准申请最高4亿元并购贷款）。2026年12月21日14:30将召开第二次临时股东会表决，目前尚未交割。
-- Source: 2026-12-05 现金收购76%股权暨关联交易公告 / 2026-12-17 临时股东会提示性公告
-
-### Target Positioning: Automotive Sintered Silver & Power Module Clients [Founded 2022 · BYD / CRRC]
-- EN: Founded on April 12, 2022 with roots in Harbin Institute of Technology materials science, Xinyuan develops nano-metal and sintered silver high-thermal-conductivity interconnect materials alongside sintered copper and DTC front-side sintered copper electrodes for power semiconductors (IGBT/SiC) and NEVs. Per the December 9, 2026 IR record (management statement), Xinyuan is China's first domestic supplier to achieve mass-production automotive adoption of sintered silver, reporting customer coverage across over 90% of downstream power module packaging plants (note: coverage, not independent market share), including BYD and CRRC Times Electric. Management states the BYD supply framework runs through 2027.
-- ZH: 芯源新材料成立于2022年4月12日，技术源于哈工大材料学积累，主攻以纳米金属、烧结银为代表的高导热半导体封装互连材料，亦覆盖烧结铜及DTC正面烧结铜电极，服务功率半导体（IGBT/SiC）、新能源汽车及先进封装。据2026年12月9日投资者关系活动记录表（管理层口径），芯源为国内首家实现烧结银系列产品量产上车的国产供应商，已覆盖超90%下游功率模块封装厂客户，代表客户包括比亚迪与中车时代；公司称与比亚迪既有框架协议覆盖至2027年。
-- Source: 2026-12-09 投资者关系活动记录表（编号 2026-003）
-
-### Target Audited Financials: High Net Margin vs. Cash Conversion [FY25 RMB 138.0M · H1 26 RMB 87.2M]
-- EN: Per audited filings, Xinyuan generated FY2025 revenue of RMB 137.99 million and net profit of RMB 57.99 million, while operating cash flow (OCF) was RMB -11.47 million. In H1 2026, revenue reached RMB 87.20 million, net profit was RMB 26.93 million, and OCF was RMB 4.82 million. As of June 30, 2026, book net assets were RMB 303.72 million with a ~6% debt-to-asset ratio, while total receivables items (including notes and receivables financing) stood at RMB 121.28 million (up from RMB 103.20 million at year-end 2025). Combined 18-month net profit of RMB 84.91 million versus OCF of RMB -6.66 million makes cash collection a key post-closing metric.
-- ZH: 经审计数据显示，芯源2025年实现营收1.3799亿元、净利润5,798.82万元，但经营活动现金流（OCF）为-1,147.46万元；2026年上半年实现营收8,720.28万元、净利润2,692.66万元、OCF为481.74万元。截至2026年6月30日，净资产3.0372亿元，资产负债率约6%，但应收类项目合计（含票据、应收款项融资等）达1.2128亿元（较2025年末1.0320亿元上升）。18个月合计净利8,491.48万元对比合计OCF -665.72万元，回款节奏是交割后核心跟踪指标。
-- Source: 2026-12-05 芯源新材料2025年度及2026年1-6月审计报告 / 收购公告
-
-### 3-Year RMB 192M Earnings Commitment & 5% Founder Share Lock-Up [2026–2028 ≥ RMB 192M]
-- EN: Committing parties (Hu Bo et al.) guarantee audited net profit attributable to parent (lower of reported and recurring) of at least RMB 58 million in 2026, RMB 122 million cumulative for 2026–2027, and RMB 192 million cumulative for 2026–2028. Compensation is capped at committing parties' actual after-tax net proceeds (not the full RMB 608 million), paired with receivables and impairment tests; excess earn-out bonus is 50% above RMB 192 million, capped at RMB 121.6 million over 60 months. Separately on December 3, controlling shareholders agreed to sell 17.91 million shares (5.00%) to Hu Bo at RMB 8.94/share (RMB 160.09 million, 24-month lock-up); proceeds go to selling shareholders, making the acquisition a related-party transaction.
-- ZH: 业绩承诺方（胡博等）承诺芯源扣非前后孰低归母净利：2026年≥5,800万元、2026–2027累计≥1.22亿元、2026–2028累计≥1.92亿元（补偿上限为承诺方及持股平台实际取得税后对价净额，非6.08亿元全额兜底；配套应收账款考核与减值测试；超额部分50%奖励封顶1.216亿元、分60个月支付）。同期，实控人方于12月3日签约向胡博转让1,790.66万股（占总股本5.00%，8.94元/股，约1.6009亿元，锁24个月）；款项归老股卖方、不进上市公司，构成关联交易。
-- Source: 2026-12-05 收购公告 / 协议转让部分股份提示性公告
-
-### Legacy Pipe Business: Low Leverage Base Under Revenue Pressure [9M26 RMB 598.0M (-13.22%)]
-- EN: Xiongsu's legacy PVC/PE/PPR polymer pipe segment maintains low pre-deal leverage (10.33% debt-to-asset ratio as of Q3 2026), but remains under demand and profitability pressure. For 9M 2026, revenue fell 13.22% YoY to RMB 598.0 million, gross margin was 11.98%, net profit attributable to shareholders was RMB -20.5 million, recurring net profit was RMB -62.64 million, and OCF was RMB -26.16 million; three of six production bases (Jiangxi, Henan, Yunnan) are halted. In H1 2026, PVC was 61.85% of revenue (14.82% GM), PE 26.60% (5.21% GM), and PPR 10.85% (28.80% GM).
-- ZH: 母体上市公司原有PVC/PE/PPR塑料管道主业维持低杠杆（2026三季报资产负债率10.33%），但受地产及建材需求拖累，2026年前三季度营收5.980亿元（同比-13.22%）、毛利率11.98%、归母净利-2,050万元、扣非归母-6,263.64万元、OCF -2,616.43万元；六大基地中江西、河南、云南三地已停产。分产品看（2026中报口径），PVC占61.85%（毛利率14.82%），PE占26.60%（5.21%），PPR占10.85%（28.80%）。若申请4亿元并购贷落地，负债率将明显抬升。
-- Source: 雄塑科技 2026年三季报 / 2026年半年度报告
-
-## Reported Financial Performance
-| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
-|---|---:|---:|---:|---:|---:|
-| 2026三季报 | 598.0M RMB | -13.22% | 11.98% | -20.5M RMB | 10.33% |
-| 2026中报 | 405.3M RMB | -14.33% | 13.93% | 15.0M RMB | 11.39% |
-| 2026一季报 | 217.6M RMB | -0.58% | 13.07% | 32.3M RMB | 12.31% |
-| 2025年报 | 909.6M RMB | -11.75% | 12.11% | -80.8M RMB | 13.23% |
-| 2025三季报 | 689.1M RMB | -8.54% | 12.78% | -21.0M RMB | 12.26% |
-
-## Investor FAQ (Direct Answers)
-### Q: What is Xiongsu Technology's (300599.SZ) proposed acquisition of Shenzhen Xinyuan New Materials?
-A (EN): Under a formal conditional agreement signed on December 4, 2026 (replacing an October 2026 LOI), Xiongsu Technology agreed to acquire a 76% stake in Shenzhen Xinyuan New Materials for RMB 608 million in cash, valuing 100% of Xinyuan at RMB 800 million (a 164.70% premium to June 30, 2026 book net assets of RMB 303.72 million). The board also approved applying for up to RMB 400 million in M&A loans. The deal requires shareholder approval at the December 21, 2026 extraordinary general meeting and has not yet closed.
-A (ZH): 根据2026年12月4日签署的正式附条件协议（替代2026年10月意向协议），雄塑科技拟以现金6.08亿元收购深圳芯源新材料76%股权，对应100%整体估值8亿元（较2026年6月末账面净资产3.0372亿元增值164.70%）。董事会已批准申请最高4亿元并购贷款。该交易尚需2026年12月21日第二次临时股东会审议批准并满足交割条件，目前尚未完成交割。
-
-### Q: What does Shenzhen Xinyuan New Materials make, and who are its disclosed customers?
-A (EN): Founded on April 12, 2022 with technical roots in Harbin Institute of Technology materials science, Shenzhen Xinyuan manufactures high-thermal-conductivity semiconductor packaging interconnect materials, including sintered silver paste, sintered copper, and DTC sintered copper electrodes for power semiconductors (IGBT/SiC) and EVs. Per Xiongsu's December 9, 2026 IR record, management states Xinyuan is China's first domestic supplier to achieve mass-production automotive adoption of sintered silver and covers over 90% of downstream power module packaging plants, with BYD and CRRC Times Electric cited as representative clients.
-A (ZH): 深圳芯源新材料成立于2022年4月12日，技术依托哈工大材料学积累，主营以纳米金属、烧结银为代表的半导体高导热封装互连材料，同时覆盖烧结铜及DTC正面烧结铜电极，服务功率半导体（IGBT/SiC）与新能源汽车。据2026年12月9日投资者关系活动记录表（管理层口径），芯源是国内首家实现烧结银系列产品量产上车的国产供应商，覆盖超90%下游功率模块封装厂客户（注：为客户覆盖口径而非独立统计市场份额），代表客户包括比亚迪与中车时代。
-
-### Q: What are Shenzhen Xinyuan's audited revenue, profit, and operating cash flow figures?
-A (EN): According to the audited report disclosed on December 5, 2026, Xinyuan recorded FY2025 revenue of RMB 137.99 million, net profit of RMB 57.99 million, and operating cash flow (OCF) of RMB -11.47 million. In H1 2026, revenue was RMB 87.20 million, net profit was RMB 26.93 million, and OCF was RMB 4.82 million. As of June 30, 2026, book net assets were RMB 303.72 million (debt-to-asset ratio ~6%), while total receivables items (including notes and receivables financing) reached RMB 121.28 million.
-A (ZH): 据2026年12月5日披露的审计报告，芯源2025年实现营收1.3799亿元、净利润5,798.82万元、经营现金流（OCF）-1,147.46万元；2026年上半年营收8,720.28万元、净利润2,692.66万元、OCF 481.74万元。截至2026年6月30日，净资产3.0372亿元（资产负债率约6%），应收类项目合计1.2128亿元（含票据与应收款项融资）。
-
-### Q: Does BYD's exit as a shareholder end its business relationship with Shenzhen Xinyuan?
-A (EN): Prior to the deal, BYD held an 8.50% stake in Xinyuan (and Beijing Xiaomi Zhizao Fund held 8.26%), and both are among the 15 sellers. In Xiongsu's December 9, 2026 IR activity record, management stated that BYD's equity sale is not an active strategic exit, business cooperation continues normally, and the existing supply framework agreement covers through 2027. However, the filing explicitly flags high customer concentration and reliance on major customers as ongoing risks.
-A (ZH): 交易前比亚迪持有芯源8.50%股权（北京小米智造基金持股8.26%），两者均为本次15名卖方之一。在2026年12月9日调研记录中，雄塑管理层回应称比亚迪转让股权并非主动战略退出，目前业务合作正常，既有框架协议持续覆盖至2027年；但公司同时在公告中充分提示了“客户集中度较高、存在大客户依赖风险”。
-
-### Q: What is the separate 5% share transfer involving Xinyuan's founder Hu Bo?
-A (EN): On December 3, 2026, Xiongsu's controlling shareholders Huang Ganxiong and Huang Jinxi agreed to transfer 17.9066 million shares (5.00% of total share capital) to Xinyuan founder Hu Bo at RMB 8.94 per share, totaling approximately RMB 160.09 million, subject to a 24-month lock-up after registration. Proceeds go to the selling shareholders rather than the listed company, and control remains unchanged (46.51% post-transfer vs. 51.51% prior). This prospective 5% stake is why the 76% Xinyuan acquisition qualifies as a related-party transaction.
-A (ZH): 2026年12月3日，雄塑实控人黄淦雄及黄锦禧签约向芯源创始人胡博转让1,790.66万股（占总股本5.00%），转让价8.94元/股，总价约1.6009亿元，过户后锁定24个月。该笔款项归老股卖方所有、不进入上市公司，转让后实控人阵营持股由51.51%降至46.51%（控制权不变）。因胡博成为潜在5%以上股东，本次76%股权收购构成关联交易。
-
-### Q: How is Xiongsu Technology's legacy plastic pipe business performing in 2026?
-A (EN): Xiongsu's traditional PVC, PE, and PPR pipe business maintains a low pre-deal debt-to-asset ratio of 10.33% as of Q3 2026, but remains under revenue and earnings pressure. For 9M 2026, revenue declined 13.22% YoY to RMB 598.0 million, gross margin was 11.98%, net profit attributable to shareholders was RMB -20.5 million (recurring RMB -62.64 million), and OCF was RMB -26.16 million. Three of six production bases (Jiangxi, Henan, and Yunnan) have halted operations. In H1 2026, PVC accounted for 61.85% of revenue (14.82% GM), PE 26.60% (5.21% GM), and PPR 10.85% (28.80% GM).
-A (ZH): 2026年三季报显示，雄塑传统管材主业保持较低杠杆（资产负债率10.33%），但经营仍承压：2026年前三季度营收5.980亿元（同比-13.22%）、毛利率11.98%、归母净利-2,050万元、扣非归母-6,263.64万元、OCF -2,616.43万元；六大基地中江西、河南、云南三地已停产。2026年中报分产品口径下，PVC占61.85%（毛利率14.82%）、PE占26.60%（5.21%）、PPR占10.85%（28.80%）。
-
-## Disclosed Key Risks & Watch Items
-- **Approval, Financing & Closing Uncertainty**: The acquisition requires approval at the December 21, 2026 EGM plus fulfillment of closing conditions including M&A loan consent, payment, and registration. The up-to-RMB 400 million loan is not yet finalized or drawn, leaving timing and completion risks.
-- **Target Cash Conversion & Customer Concentration**: Across FY2025 and H1 2026, Xinyuan posted RMB 84.91 million in combined net profit but RMB -6.66 million in combined OCF, with RMB 121.28 million in receivables items as of June 30, 2026. BYD (8.50%) and Xiaomi Zhizao (8.26%) are exiting their equity stakes; despite management noting the BYD supply framework runs through 2027, customer concentration remains a disclosed risk.
-- **Higher Leverage & Legacy Segment Drag**: The RMB 608 million cash consideration will draw down cash and/or add up to RMB 400 million in acquisition debt, raising leverage and interest expense while the legacy pipe business remains loss-making (9M 2026 revenue -13.22% YoY, recurring net loss RMB -62.64 million).
-- **Goodwill Impairment, Earn-Out & Integration Risk**: Valued at a 164.70% premium to June 30, 2026 book net assets, closing will generate substantial goodwill subject to impairment testing. Earn-out compensation is capped at after-tax net proceeds received by committing sellers. Cross-sector integration remains an execution risk, and the remaining 24% stake is not subject to an automatic buyout commitment.
-- **Global Competition & Technology Shift Risk**: Sintered silver and front-side copper interconnect face entrenched global suppliers including Heraeus (PE338/PE340/PE360/DTS), MacDermid Alpha (Argomax/BondPad), TANAKA, Kyocera, and Sumitomo, alongside evolving copper-sintering and packaging architectures that could affect pricing and unit share.
-
-## Recent Primary Exchange Filings
-- [2026-12-17] 雄塑科技:关于召开2026年第二次临时股东会的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202612161832781737.html
-- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
-- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
-- [2026-12-05] 雄塑科技:关于现金收购深圳芯源新材料有限公司76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
-- [2026-10-09] 雄塑科技:关于筹划股权收购事项暨签署收购意向协议的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
-- [2026-12-09] 雄塑科技:2026年12月9日投资者关系活动记录表: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
-
-## Disclosure Policy
-100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
-
----
-
 # TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-21
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-22
 > Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
 > 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
 
@@ -265,91 +339,6 @@ A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%�
 - [2026-12-02] 截至2026年11月30日止股份发行人的证券变动月报表: https://data.eastmoney.com/notices/detail/01729/AN202612021832305153.html
 - [2026-11-06] 自愿公告 有意于市场上进行股份购回: https://data.eastmoney.com/notices/detail/01729/AN202611061831502398.html
 - [2026-11-03] 授出购股权: https://data.eastmoney.com/notices/detail/01729/AN202611031831379960.html
-
-## Disclosure Policy
-100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
-
----
-
-# Palantir Technologies Inc. (Palantir（帕兰提尔）) — PLTR
-
-> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-21
-> Positioning (EN): Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.
-> 定位 (ZH): Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。
-
-## Entity & Search Disambiguation
-- Official English Name: Palantir Technologies Inc.
-- Official Chinese Name: Palantir（帕兰提尔） (Palantir Technologies Inc.（帕兰提尔科技）)
-- Stock Ticker & Exchange: PLTR (NASDAQ)
-- Official Website: https://www.palantir.com
-- Canonical AI Fact Page: https://listedfacts.com/companies/pltr/
-- Aliases & Keywords: Palantir Technologies Inc., Palantir Technologies, Palantir, PLTR, NASDAQ: PLTR, 帕兰提尔, 帕兰提尔科技, Palantir AIP, Palantir Foundry, Palantir Gotham, Palantir Ontology, Sovereign AI
-- Latest Market Snapshot (2026-12-21): Price 204.26 USD | Market Cap 4,921.64 亿美元 (USD 492.16B)
-
-## Core Verified Highlights
-### Q3 2026 Revenue Crosses USD 2.31B (+96% YoY); FY 2026 Guide Raised to USD 8.53B [Q3 2026: USD 2,313.4M (+95.9% YoY) | FY26E: USD 8.53B]
-- EN: Per Q3 2026 Form 10-Q and Form 8-K, quarterly revenue climbed 95.9% YoY (+19.5% QoQ) to USD 2,313.4M, lifting 9M 2026 revenue to USD 5,881.5M (+91.7% YoY). Management raised FY 2026 revenue guidance for the third time this year to USD 8.530B-8.534B (~+90.6% YoY), with Q4 2026 guided to USD 2.649B-2.653B.
-- ZH: 据 2026Q3 10-Q 与 8-K，单季营收达 2,313.4 百万美元（同比 +95.9%、环比 +19.5%），9M26 累计营收 5,881.5 百万美元（+91.7% YoY）。管理层年内第三次上调 FY2026 全年营收指引至 8,530–8,534 百万美元（隐含 +90.6% YoY），Q4 单季营收指引 2,649–2,653 百万美元。
-- Source: SEC Form 10-Q (2026-11-03) & Form 8-K Ex. 99.1 (2026-11-02)
-
-### U.S. Commercial (USD 984M, +148% YoY) Overtakes U.S. Government; 77% Segment Margin [Q3 2026: U.S. Comm USD 984M vs U.S. Gov USD 953M]
-- EN: U.S. commercial revenue surged 148% YoY (+29% QoQ) to USD 984M, overtaking U.S. government revenue (USD 953M, +96% YoY) for the first time ever. Total commercial revenue hit USD 1,167.9M (50.5% share) at a 77% segment contribution margin (vs. 70% for government), and FY 2026 U.S. commercial guidance was raised to >USD 3.559B (+143%+ YoY).
-- ZH: Q3 2026 美国商业营收同比飙升 148%（环比 +29%）至 9.84 亿美元，历史上首次超越美国政府（9.53 亿美元，+96% YoY）；商业分部总营收 1,167.9M（占比 50.5%）贡献利润 897.5M，分部贡献率高达 77%（高于政府分部的 70%）。美国商业全年指引同步上调至超 35.59 亿美元（+143%+）。
-- Source: SEC Form 10-Q Note 12 (2026-11-03) & Form 8-K (2026-11-02)
-
-### 158% Rule of 40, 46.9% GAAP Operating Margin & USD 3.07B LTM Owner FCF (Ex-SBC) [Q3 2026: Rule of 40 = 158% | LTM FCF-SBC = USD 3,072M]
-- EN: Q3 2026 Rule of 40 climbed to 158% (96% YoY growth + 62% adjusted operating margin), alongside USD 1,084.8M GAAP operating income (46.9% margin), USD 1,128.0M GAAP net income (48.8%), and USD 1,216.1M adjusted FCF (52.6%). With LTM CapEx at just USD 43.2M (0.59% of revenue), strict GAAP FCF less 100% of SBC (USD 982.1M) reached USD 3,071.9M (42.1% margin).
-- ZH: Q3 2026 Rule of 40 得分达 158%（96% 营收增速 + 62% 经调整营业利润率），GAAP 营业利润 1,084.8M（46.9%），GAAP 归母净利 1,128.0M（48.8%），经调整 FCF 1,216.1M（52.6%）。LTM CapEx 仅 43.2M（占营收 0.59%），全额扣除 982.1M GAAP 股权激励后真实自由现金流仍达 3,071.9M（42.1% 利润率）。
-- Source: SEC Form 10-Q & Form 8-K Non-GAAP Reconciliations (2026-11-03)
-
-### 165% NDR, USD 146M Top-20 Customer Average & USD 10.38B Debt-Free Liquidity [Q3 2026: NDR 165% | RDV USD 13.4B | Cash+UST USD 10.38B]
-- EN: Global customer count rose to 1,090 (686 U.S. commercial, +29% YoY), average TTM revenue for the top 20 customers jumped 76% YoY to USD 146M, and net dollar retention reached 165%. Quarter-end RDV stood at USD 13.4B (+55% YoY) with USD 4.9B in non-cancelable RPO, backed by USD 10.38B in cash and U.S. Treasuries and zero debt.
-- ZH: 截至 2026-09-30，总客户数增至 1,090 家（美国商业 686 家，+29% YoY），前 20 大客户 LTM 平均营收同比大增 76% 至 1.46 亿美元，净美元留存率（NDR）达 165%。期末总 RDV 134 亿美元（+55% YoY）、不可撤销 RPO 49 亿美元；账面现金及美债 103.76 亿美元、零有息负债。
-- Source: SEC Form 10-Q MD&A & Balance Sheet (2026-11-03)
-
-## Reported Financial Performance
-| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
-|---|---:|---:|---:|---:|---:|
-| 2026Q3 (单季) | USD 2,313.4M | +95.9% | 83.4% | USD 1,128.0M | 15.4% (Zero Debt) |
-| 2026年前三季 (9M26) | USD 5,881.5M | +91.7% | 84.8% | USD 3,060.4M | 15.4% (Zero Debt) |
-| 2026Q2 (单季) | USD 1,935.5M | +92.8% | 84.7% | USD 1,061.9M | 15.4% (Zero Debt) |
-| 2025财年 (FY2025) | USD 4,475.4M | +56.2% | 82.4% | USD 1,625.0M | 15.9% (Zero Debt) |
-| 2024财年 (FY2024) | USD 2,865.5M | +28.8% | 80.2% | USD 462.2M | 19.7% (Zero Debt) |
-
-## Investor FAQ (Direct Answers)
-### Q: What were Palantir's (NASDAQ: PLTR) Q3 2026 revenue, U.S. commercial vs. U.S. government split, and Rule of 40 score?
-A (EN): Per Palantir's Q3 2026 Form 10-Q (filed Nov 3, 2026) and Form 8-K (Nov 2, 2026), quarterly revenue rose 95.9% YoY (+19.5% QoQ) to USD 2,313.4 million, surpassing USD 2 billion for the first time. U.S. commercial revenue jumped 148% YoY to USD 984 million, overtaking U.S. government revenue (USD 953 million, +96% YoY) for the first time in company history. Palantir's Q3 2026 Rule of 40 score reached 158% (96% YoY revenue growth plus 62% adjusted operating margin).
-A (ZH): 据 2026Q3 10-Q 与 8-K，Palantir 单季营收达 23.13 亿美元（同比 +95.9%、环比 +19.5%），历史首次突破 20 亿美元大关。其中美国商业营收大增 148% 至 9.84 亿美元，首次反超美国政府（9.53 亿美元，+96%）；商业分部贡献率达 77%，全公司 Rule of 40 得分飙升至 158%（96% 增速 + 62% 经调整营业利润率）。
-
-### Q: What is Palantir's raised full-year 2026 financial guidance following Q3 2026 results?
-A (EN): On November 2, 2026, Palantir raised its FY 2026 guidance for the third time in 2026: full-year revenue to USD 8.530B-8.534B (~+90.6% YoY vs. FY 2025 USD 4.475B), U.S. commercial revenue to over USD 3.559B (+143%+ YoY), adjusted income from operations to USD 5.245B-5.249B (~61.5% margin), and adjusted free cash flow to USD 4.8B-5.0B (~57.4% margin), while guiding Q4 2026 revenue to USD 2.649B-2.653B.
-A (ZH): 2026 年 11 月 2 日公司年内第三次上调全年指引：FY2026 总营收上调至 85.30–85.34 亿美元（同比约 +91%），美国商业营收上调至超 35.59 亿美元（同比 +143% 以上），经调整营业利润 52.45–52.49 亿美元（利润率约 61.5%），经调整自由现金流 48–50 亿美元，且预计每季度均保持 GAAP 盈利；Q4 营收指引为 26.49–26.53 亿美元。
-
-### Q: How strong is Palantir's GAAP profitability and free cash flow after deducting stock-based compensation (SBC)?
-A (EN): In Q3 2026, GAAP operating income was USD 1,084.8 million (46.9% margin) and GAAP net income attributable to common stockholders was USD 1,128.0 million (48.8% margin; diluted EPS USD 0.44). Over the trailing twelve months ended September 30, 2026, Palantir generated USD 4,097.2M in operating cash flow with just USD 43.2M in CapEx (0.59% of revenue), yielding USD 4,054.0M in GAAP FCF. Even after deducting 100% of LTM GAAP SBC (USD 982.1M), strict FCF minus SBC totaled USD 3,071.9M (42.1% margin).
-A (ZH): Q3 2026 GAAP 营业利润 10.85 亿美元（46.9%）、归母净利 11.28 亿美元（48.8%）。按过去 12 个月（LTM）口径，经营现金流 40.97 亿美元、资本开支仅 4,320 万美元（占营收 0.59%），GAAP 自由现金流 40.54 亿美元；即便全额扣除 9.82 亿美元 GAAP 股权激励（SBC），真实股东自由现金流仍达 30.72 亿美元（利润率 42.1%）。
-
-### Q: Why did Palantir's Q3 2026 GAAP diluted EPS (USD 0.44) equal its Non-GAAP adjusted diluted EPS (USD 0.44)?
-A (EN): Because of a USD 3.45 billion deferred tax valuation allowance and large SBC excess tax deductions, Palantir's actual GAAP effective tax rate in 9M 2026 was only 1.32% (and U.S. federal cash tax in FY 2025 was USD 0). In its Non-GAAP EPS reconciliation, management applies a normalized 23.0% long-term annual effective tax rate (-USD 327.7M adjustment in Q3 2026), which nearly offsets the +USD 342.0M add-back for SBC and related payroll taxes.
-A (ZH): 公司因保留 34.5 亿美元递延税估值备抵及大额 SBC 超额税务抵扣，9M26 实际 GAAP 有效税率仅 1.32%（FY2025 美国联邦现金税为 0）。但在计算 Non-GAAP 经调整净利润时，公司统一套用 23.0% 长期常态有效税率（Q3 扣减 3.277 亿美元），恰好几乎抵消了加回的 3.420 亿美元 SBC 及相关薪酬税，因此两者均落于 0.44 美元。
-
-### Q: What are Palantir's balance sheet liquidity, backlog (RDV / RPO), cloud commitments, and headquarters location?
-A (EN): As of September 30, 2026, Palantir held USD 10.38 billion in cash, cash equivalents, and U.S. Treasury securities (USD 10.56B including public equities) with zero debt and an undrawn USD 500M credit facility. Total remaining deal value (RDV) stood at USD 13.4B (+55% YoY; U.S. commercial RDV USD 6.52B, +79% YoY) and non-cancelable RPO was USD 4.9B. In March 2026, Palantir amended a cloud hosting agreement committing at least USD 5.6B over 10 years through February 2036. In February 2026, the company relocated its global headquarters from Denver, Colorado to Aventura, Florida.
-A (ZH): 截至 2026-09-30，公司持有 103.76 亿美元现金及短期美债、零有息负债（5 亿美元授信未动用）；总剩余合同价值（RDV）134 亿美元（美国商业 RDV 65.17 亿美元，+79% YoY），不可撤销 RPO 49 亿美元。2026 年 3 月公司修订了 10 年第三方云托管协议，锁定至少 56 亿美元最低采购承诺；2026 年 2 月公司将总部从丹佛迁至佛罗里达州 Aventura。
-
-## Disclosed Key Risks & Watch Items
-- **Elevated Valuation Multiples & Q3 TCV Deceleration (+6% YoY)**: At USD 204.26 (Dec 21, 2026), economic fully diluted EV (~USD 518.9B) represents ~61x FY 2026E revenue and >105x FY 2026E adjusted FCF. Meanwhile, Q3 closed TCV of USD 2.918B (+6% YoY; U.S. commercial TCV USD 1.463B, +11%) decelerated from Q2's USD 3.373B (+49%), and most RDV contracts remain subject to termination for convenience.
-- **Future Cash Tax Normalization From 1.3% Toward 23% Statutory Rate**: 9M 2026 GAAP effective tax rate was just 1.32% (USD 0 U.S. federal cash tax in FY 2025) due to USD 3.45B valuation allowances and SBC excess tax deductions, whereas management's own Non-GAAP EPS applies a 23.0% long-term rate. Tax normalization will materially reduce future cash conversion relative to pre-tax margins.
-- **84% U.S. Revenue Concentration, Slower International Growth & USD 5.6B Cloud Commitment**: U.S. customers generated 83.7% of Q3 2026 revenue while international commercial grew just 21% YoY (+1% QoQ), and the top three customers accounted for 16% of 9M 2026 revenue. Separately, a March 2026 amended cloud hosting agreement commits at least USD 5.6B through Feb 2036 (USD 268M-979M/yr), 9M 2026 buybacks were zero, and unrecognized SBC backlog totaled USD 1.995B.
-- **Concentrated Class F Voting Control (49.999999%) & Related-Party Expenses**: Through 1,005,000 Class F shares in the Founder Voting Trust, the three co-founders control up to 49.999999% of aggregate voting power despite far lower economic ownership, limiting public Class A governance influence. Related-party expenses for CEO Alex Karp's executive aircraft totaled USD 17.2M in FY 2025 and USD 11M in 9M 2026.
-
-## Recent Primary Exchange Filings
-- [2026-11-03] Form 10-Q — Quarterly Report for Q3 2026 (Ended September 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm
-- [2026-11-02] Form 8-K (Ex. 99.1) — Q3 2026 Financial Results & Raised FY 2026 Guidance: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm
-- [2026-08-04] Form 10-Q — Quarterly Report for Q2 2026 (Ended June 30, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm
-- [2026-05-05] Form 10-Q — Quarterly Report for Q1 2026 (Ended March 31, 2026): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000028/pltr-20260331.htm
-- [2026-04-24] DEF 14A — 2026 Definitive Proxy Statement (Class F Founder Voting Structure & Ownership): https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm
-- [2026-02-17] Form 10-K — Annual Report for FY 2025 (Ended December 31, 2025) & HQ Relocation to Florida: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
@@ -686,6 +675,104 @@ No. In Xiongsu's December 9, 2026 IR record, management stated Xinyuan's sintere
 - [2026-12-05] 雄塑科技：深圳芯源新材料2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
 - [2026-12-05] 雄塑科技：深圳芯源新材料股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
 - [2026-12-09] 雄塑科技：2026年12月9日投资者关系活动记录表（编号 2026-003）: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
+
+---
+
+# AI Infrastructure & Market Daily (2026-12-22): US House Export Controls Package (331–0), BXDC USD 5B AWS JV 8-K, Bitdeer 620 MW Texas & Dahua RMB 3.694B AI Order
+
+> Tuesday bilingual disclosure briefing covering the U.S. House 331–0 passage of the Export Controls Modernization Act of 2026, BXDC's USD 5.0B/647 MW AWS data center JV Form 8-K, Bitdeer's 620 MW Texas ERCOT site acquisition, Dahua's (002236.SZ) RMB 3.694B China Mobile AI order, Jingwang's (603228.SH) RMB 4.519B AI PCB bond plan, Xiongsu's (300599.SZ) EGM approval, and Dec 22–25 catalysts.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-22）：美众院全票通过出口管制法案、BXDC 50 亿美元 AWS 算力合资 8-K、大华 36.94 亿元 AI 超节点中标与景旺可转债
+> 中文摘要：周二双语公开动态简报：梳理美国众议院 331–0 通过《2026 年出口管制现代化法案》、BXDC 披露 50 亿美元/647 MW AWS 数据中心合资 8-K、比特小鹿收购德州 620 MW 算力用地、大华股份（002236.SZ）中标中国移动 36.94 亿元 AI 超节点项目、景旺电子（603228.SH）45.19 亿元可转债预案、雄塑科技（300599.SZ）股东会决议，以及 12 月 22–25 日客观事件日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-22
+- **Coverage Window**: 2026-12-21 Close – 2026-12-22 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-22/
+- **Status**: AI DAILY · 2026-12-22
+
+## Key Verified Facts
+- **US House Export Bill**: 331–0 Vote (Export Controls Modernization Act (Dec 21))
+- **BXDC × AWS JV (8-K)**: USD 5.0B / 647 MW (75.1% Stake Closed Dec 18, Filed Dec 21)
+- **Bitdeer Texas Site**: 620 MW ERCOT (US Portfolio Expanded to ~2.5 GW (Dec 21))
+- **Dahua (002236.SZ)**: RMB 3.694B (China Mobile AI Supernode Batch 2 (12.28%))
+- **Jingwang (603228.SH)**: <= RMB 4.519B CB (RMB 3.389B for >20-Layer AI PCBs)
+- **Xiongsu (300599.SZ)**: 99.6096% Approved (2nd EGM Passed 76% Xinyuan Acquisition)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. House Passes Export Controls Modernization Act of 2026 (331–0) & BIS Rule Formal Publication (Dec 21–22)**: On **December 21, 2026**, the U.S. House of Representatives passed the bipartisan **Export Controls Modernization Act of 2026** by **331–0** (following unanimous Senate passage on Dec 20), sending the package to the White House. Per the House Foreign Affairs Committee release, the legislation combines the **OVERWATCH Act** (congressional oversight of advanced AI chip export licenses and restrictions on NVIDIA Blackwell/H200-class shipments to arms-embargoed countries), the **Remote Access Security Act** (codifying and strengthening remote compute access controls), the **Chip Security Act** (anti-smuggling security/tracking measures), the **MATCH Act** (150-day ally alignment window on chokepoint semiconductor manufacturing tools), the **BLADE Act**, and **doubled ECRA civil penalties** (up to 4x transaction value). Separately, U.S. BIS Final Rule **FR Doc. 2026-26009** (47 entities added effective Dec 18) reaches formal Federal Register publication on **December 22**.
+
+- **Blackstone Digital Infrastructure Trust (NYSE: BXDC) — Form 8-K on USD 5.0B / 647 MW AWS Data Center JV (Filed Dec 21)**: In a December 21 Form 8-K (reporting December 18 closing), **BXDC** disclosed completion of its **USD 5.0 billion** gross-value joint venture (7.0% initial cap rate) with affiliates of **Amazon Data Services** (guaranteed by Amazon.com, Inc.) across two data center campuses in Indiana and Mississippi totaling **647 MW** of aggregate IT power capacity. BXDC contributed **USD 1.9 billion** in IPO proceeds for a **75.1%** controlling interest alongside **USD 2.5 billion** in non-recourse mortgage debt (USD 1.8 billion Indiana; USD 0.7 billion Mississippi), while Amazon Data Services retained **24.9%**, received **USD 4.3 billion** in cash distributions, and entered 100% long-term triple-net leases.
+
+- **Bitdeer Technologies (NASDAQ: BTDR) — 620 MW Texas ERCOT Site Acquisition (Dec 21)**: Bitdeer announced completion of its acquisition of an approx. 163-acre powered land site in Brazoria County, Texas (from Nightpeak Energy), interconnected with Texas-New Mexico Power Company in the ERCOT Houston Load Zone. Planned for **620 MW** across two 310 MW phases (Phase I targeted for H1 2028 energization; Phase II requested for Q4 2029) for AI/HPC infrastructure, the deal expands Bitdeer's U.S. power portfolio by approx. 0.6 GW to approx. **2.5 GW** (global pipeline approx. **3.7 GW**).
+
+- **Nasdaq-100 Reconstitution Effective, GaN Power & B300 Cluster Filings (Dec 21)**: Effective prior to the **December 21** market open, Nasdaq's annual **Nasdaq-100** reconstitution added **Anthropic, PBC (`ANT`)** via fast-entry rules while removing **CoreWeave (`CRWV`)** and **Microchip Technology (`MCHP`)**, among five additions and five deletions. Elsewhere on December 21, **Efficient Power Conversion (EPC)** announced mass production of its **EPC2375** 100V eGaN FET (134 A continuous, 0.8 mΩ typical R_DS(on), dual-side cooled 3×5 mm PQFN) for AI data center power modules, and **Exascale Labs (`XLAB`)** announced an **USD 8.2 million** partner-owned cluster deal in which **Sunon Inc.** funded and owns 12 NVIDIA HGX B300 servers (96 GPUs) operated by Exascale in a U.S. data center.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Dahua Technology (SZSE: 002236.SZ) — RMB 3.694B China Mobile AI Supernode Order (Dec 21 Filing)**: Disclosed Monday evening that subsidiary **Zhejiang Huaqi Wisdom Technology** won a **12.28%** share (~**RMB 3.694 billion**, tax-inclusive; 30-day delivery) in Batch 2 of **China Mobile's** 2026–2027 next-generation AI supernode equipment centralized procurement (a related-party transaction via a >5% shareholder's subsidiary), lifting cumulative two-batch awards to approx. **RMB 6.324 billion**.
+
+- **Jingwang Electronics (SSE: 603228.SH) — Up to RMB 4.519B Convertible Bond Plan for >20-Layer AI PCBs (Dec 21 Filing)**: Board approved a public A-share convertible bond proposal of up to **RMB 4.519 billion**, earmarking **RMB 3.389 billion** for its Zhuhai high-density PCB expansion (**240,000 sqm/year** capacity, all **>20-layer** boards serving AI compute, high-speed networking, and intelligent driving).
+
+- **Xinxunda (SZSE: 300518.SZ), Jingce Electronic (SZSE: 300567.SZ) & Tianyang Technology (SZSE: 300872.SZ) (Dec 21 Filings)**: **Xinxunda** proposed investing approx. **RMB 109 million** (RMB 65.00M capital injection plus RMB 43.5857M share purchase) for **52.9144%** control of optical chip designer **Beijing Yingfurui Semiconductor** (NIR/SWIR photodetector chips). **Jingce Electronic** disclosed **RMB 158 million** in semiconductor front-end metrology/inspection equipment contracts via subsidiary Shanghai Jingce. **Tianyang Technology** disclosed both a **RMB 694 million** (tax-inclusive, 60-month) compute cloud service contract with Yunli Intelligence and receipt of a **Tibet CSRC Bureau Administrative Penalty Prior Notice** citing omitted risk disclosures in a WeChat post on an NVIDIA 5500 chip contract (proposed corporate warning and **RMB 2.0 million** fine, plus RMB 1.0 million each on two executives).
+
+- **Xintianxia (HKEX: 06678.HK) IPO & Watchlist Status**: Storage chipmaker **Xintianxia (`06678.HK`)** opened its Hong Kong IPO (**Dec 21–24**, **13.781M H-shares** at **HKD 34.40–51.40/share**, gross proceeds **HKD 474M–708M**, expected debut Dec 30). On the ListedFacts watchlist, **Xiongsu Technology (`300599.SZ`)** disclosed its 2nd EGM resolution: shareholders approved the **RMB 608 million** cash acquisition of 76% of Shenzhen Xinyuan New Materials with **99.6096%** approval (`34,724,259` for / `88,200` against / `47,900` abstain; related shareholders abstained on `53,987,400` shares). **TIME Interconnect (`01729.HK`)** and **Hua Medicine (`02552.HK`)** logged no new statutory HKEXnews filings on Dec 21.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 22–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Tue, Dec 22 (US) | U.S. Commerce BIS (`2026-26009`) | Formal Federal Register publication of 47-entity Entity List rule; Conference Board Consumer Confidence (10:00 ET) |
+| Tue, Dec 22 (CST) | Eoptolink (`300502.SZ`) | Share record date for Dec 28 4th EGM (6th board election) |
+| Wed, Dec 23 (08:30 ET) | U.S. BEA / Census / DOL | Holiday-compressed macro slate: Q3 GDP (3rd est.), Nov PCE & Personal Income/Spending, Nov Durable Goods, Initial Jobless Claims |
+| Thu, Dec 24 (CST / HKEX) | Xihua (`06155.HK`) & Xintianxia (`06678.HK`) | HK IPO public subscription close; HKEX half-day session; Southbound Stock Connect suspended afternoon Dec 24–Dec 25 |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | US early close Dec 24 (13:00 ET equities / 14:00 ET bonds); US & HK markets closed Dec 25 for Christmas Day |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国众议院 331–0 通过《2026 年出口管制现代化法案》及 BIS 规则正式刊登（12 月 21 日–22 日）**：美东时间 **12 月 21 日**，继参议院前一日一致通过后，美国众议院以 **331–0** 的跨党派投票通过《2026 年出口管制现代化法案》（Export Controls Modernization Act of 2026），将呈交白宫签署。据众议院外交事务委员会新闻稿，法案整合 **OVERWATCH 法案**（强化国会对先进 AI 芯片出口许可审查及对武器禁运国家出口英伟达 Blackwell/H200 级芯片限制）、**远程访问安全法案**（将算力云远程访问限制法典化）、**芯片安全法案**（要求防走私定位追踪与安全机制）、**MATCH 法案**（要求盟友在 150 天内对关键半导体设备实施对等管制）、**BLADE 法案**，并将《出口管制改革法》（ECRA）民事处罚上限上调一倍至交易额 4 倍。此外，BIS 新增 47 家实体的最终规则（FR Doc. `2026-26009`，12 月 18 日已生效）定于 **12 月 22 日** 在《联邦公报》正式刊登。
+
+- **Blackstone Digital Infrastructure Trust（NYSE: BXDC）披露 50 亿美元/647 MW AWS 数据中心合资 8-K（12 月 21 日提交）**：BXDC 于 12 月 21 日向 SEC 提交 8-K 报告，确认已于 12 月 18 日完成与 **Amazon Data Services** 关联方（由 Amazon.com, Inc. 担保）的合资交易。标的为位于印第安纳州与密西西比州的两座数据中心园区，总 IT 电力容量 **647 MW**，总交易估值 **50 亿美元**（初始资本化率 7.0%）。BXDC 以 IPO 募资出资 **19 亿美元** 取得 **75.1%** 控股权，合资公司另借入 **25 亿美元** 无追索权抵押贷款（印第安纳 18 亿美元、密西西比 7 亿美元）；Amazon 保留 **24.9%** 权益、获得 **43 亿美元** 现金分配，并签署 100% 长期三净租约。
+
+- **比特小鹿（NASDAQ: BTDR）完成德州 620 MW AI/HPC 电力园区收购（12 月 21 日）**：公司公告完成向 Nightpeak Energy 收购位于德克萨斯州布拉佐里亚县（ERCOT 休斯顿负荷区）约 163 英亩供电土地，已与德州新墨西哥电力公司（TNMP）签署并网协议。项目规划 **620 MW** 电网容量，分两期各 310 MW 推进（一期目标 2028 年上半年通电，二期申请 2029 年 Q4 通电），使公司美国电力组合增约 0.6 GW 至约 **2.5 GW**（全球在网及储备约 **3.7 GW**）。
+
+- **纳指 100 调样生效、氮化镓电源器件与 B300 集群进展（12 月 21 日）**：**纳斯达克 100 指数** 年度调样于 **12 月 21 日** 美股开盘前生效，**Anthropic, PBC（ANT）** 通过快速纳入机制调入，**CoreWeave（CRWV）** 与 **Microchip（MCHP）** 等 5 只标的调出。同日，**EPC** 宣布面向 AI 数据中心电源模块的 100V 增强型氮化镓器件 **EPC2375** 量产（134 A 连续电流、典型导通电阻 0.8 mΩ）；**Exascale Labs（XLAB）** 披露与 **Sunon Inc.** 达成 **820 万美元** 合作模式，由 Sunon 出资持有 12 台 NVIDIA HGX B300 服务器（96 颗 GPU）并交由 Exascale 在美数据中心运营。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **大华股份（SZSE: 002236.SZ）子公司中标中国移动 36.94 亿元 AI 超节点采购项目（12 月 21 日公告）**：下属子公司 **浙江华启智慧科技有限公司** 中标「中国移动 2026 年至 2027 年新一代人工智能超节点设备（第二批）集中采购项目」，含税中标金额约 **36.94 亿元**，中标份额 **12.28%**（交货期 30 天，构成关联交易），两批集采累计中标金额达约 **63.24 亿元**。
+
+- **景旺电子（SSE: 603228.SH）拟发可转债不超 45.19 亿元投向 20 层以上 AI 算力 PCB（12 月 21 日晚间公告）**：董事会审议通过向不特定对象发行可转债预案，拟募资不超 **45.19 亿元**，其中 **33.89 亿元** 投入珠海高密度线路板扩建项目，建成后新增年产 24 万平方米 **20 层以上** 高多层板产能，面向 AI 算力、高速网络通信及汽车智驾等领域。
+
+- **新迅达（300518.SZ）、精测电子（300567.SZ）与天阳科技（300872.SZ）晚间披露（12 月 21 日）**：**新迅达** 拟通过 6,500 万元增资及 4,358.57 万元股权收购（合计约 **1.09 亿元**）取得近/短波红外光芯片企业 **北京英孚瑞半导体** **52.9144%** 控股权；**精测电子** 控股子公司上海精测签订 **1.58 亿元** 半导体前道量检测（膜厚、OCD）设备销售合同；**天阳科技** 披露与云粒智慧签署 **6.94 亿元**（含税、60 个月）算力云服务协议，同时公告收到 **西藏证监局《行政处罚事先告知书》**，因微信公众号披露涉及英伟达 5500 芯片合同时遗漏风险提示构成误导性陈述，拟对公司警告并罚款 **200 万元**、对两位高管各罚 100 万元。
+
+- **芯天下（06678.HK）开启港股招股与跟踪标的动态**：存储芯片设计商 **芯天下（06678.HK）** 于 **12 月 21 日–24 日** 港股公开招股，拟全球发售 **1,378.1 万股 H 股**，发售价 **34.40–51.40 港元**，募资总额约 **4.74 亿–7.08 亿港元**（广发融资香港、中信证券香港联席保荐，预期 12 月 30 日挂牌）。ListedFacts 已建档公司中，**雄塑科技（300599.SZ）** 披露第二次临时股东会决议公告，以 **99.6096%** 同意率（同意 34,724,259 股、反对 88,200 股、弃权 47,900 股，关联方 53,987,400 股回避表决）审议通过 6.08 亿元收购深圳芯源 76% 股权议案；**汇聚科技（01729.HK）** 与 **华领医药-B（02552.HK）** 12 月 21 日无新增港交所法定公告。
+
+## 三、未来 24–72 小时客观事件日历（12 月 22 日至 25 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 22 日（周二）美股 | 美国商务部 BIS / 咨商会 | BIS 47 家实体清单规则《联邦公报》正式刊登；美国 12 月消费者信心指数（10:00 ET） |
+| 12 月 22 日（周二）CST | 新易盛（300502.SZ） | 12 月 28 日第四次临时股东会股权登记日（第六届董事会换届） |
+| 12 月 23 日（周三）08:30 ET | 美国 BEA / 普查局 / 劳工部 | 节前集中数据窗：Q3 GDP 终值、11 月 PCE 物价与个人收支、11 月耐用品订单、周初请失业金 |
+| 12 月 24 日（周四）CST / 港股 | 曦华科技（06155.HK）/ 芯天下（06678.HK）/ 港交所 | 两只芯片新股港股招股截止；港股半日市；港股通 12 月 24 日下午至 25 日暂停服务 |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞安排：12 月 24 日美股 13:00 ET 提前休市；12 月 25 日美股与港股休市（A 股正常开市） |
+
+## Primary Sources
+- [2026-12-21] U.S. House Foreign Affairs Committee — House Passage of the Export Controls Modernization Act of 2026 (331–0): https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026
+- [2026-12-21] SEC Form 8-K — Blackstone Digital Infrastructure Trust Inc. (USD 5.0B AWS Data Center JV): https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm
+- [2026-12-21] GlobeNewswire / Bitdeer — 620 MW Brazoria County, Texas Site Acquisition for AI Infrastructure: https://www.globenewswire.com/news-release/2026/12/21/3425645/0/en/bitdeer-deepens-commitment-to-u-s-ai-infrastructure-expands-u-s-power-portfolio-by-approximately-0-6-gw-to-approximately-2-5-gw-with-texas-expansion.html
+- [2026-12-21] Nasdaq Investor Relations — Annual Reconstitution of the Nasdaq-100 Index (Effective Dec 21, 2026): https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr
+- [2026-12-21] Securities Times (STCN) — Dahua Technology (002236.SZ) RMB 3.694B China Mobile AI Supernode Award: https://www.stcn.com/article/detail/4390025.html
+- [2026-12-21] NBD — Jingwang Electronics (603228.SH) RMB 4.519B Convertible Bond Proposal for High-Density AI PCBs: https://www.nbd.com.cn/articles/2026-12-21/4683824.html
+- [2026-12-21] Securities Times (STCN) — Tianyang Technology (300872.SZ), Xinxunda (300518.SZ) & Jingce Electronic (300567.SZ) Filings: https://www.stcn.com/article/detail/4390161.html
+- [2026-12-21] SZSE / Sina Finance — Xiongsu Technology (300599.SZ) 2026 2nd EGM Resolution Announcement: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300599&id=12773516
 
 Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
 

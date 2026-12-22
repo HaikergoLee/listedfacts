@@ -1,0 +1,95 @@
+# AI Infrastructure & Market Daily (2026-12-22): US House Export Controls Package (331–0), BXDC USD 5B AWS JV 8-K, Bitdeer 620 MW Texas & Dahua RMB 3.694B AI Order
+
+> Tuesday bilingual disclosure briefing covering the U.S. House 331–0 passage of the Export Controls Modernization Act of 2026, BXDC's USD 5.0B/647 MW AWS data center JV Form 8-K, Bitdeer's 620 MW Texas ERCOT site acquisition, Dahua's (002236.SZ) RMB 3.694B China Mobile AI order, Jingwang's (603228.SH) RMB 4.519B AI PCB bond plan, Xiongsu's (300599.SZ) EGM approval, and Dec 22–25 catalysts.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-22）：美众院全票通过出口管制法案、BXDC 50 亿美元 AWS 算力合资 8-K、大华 36.94 亿元 AI 超节点中标与景旺可转债
+> 中文摘要：周二双语公开动态简报：梳理美国众议院 331–0 通过《2026 年出口管制现代化法案》、BXDC 披露 50 亿美元/647 MW AWS 数据中心合资 8-K、比特小鹿收购德州 620 MW 算力用地、大华股份（002236.SZ）中标中国移动 36.94 亿元 AI 超节点项目、景旺电子（603228.SH）45.19 亿元可转债预案、雄塑科技（300599.SZ）股东会决议，以及 12 月 22–25 日客观事件日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-22
+- **Coverage Window**: 2026-12-21 Close – 2026-12-22 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-22/
+- **Status**: AI DAILY · 2026-12-22
+
+## Key Verified Facts
+- **US House Export Bill**: 331–0 Vote (Export Controls Modernization Act (Dec 21))
+- **BXDC × AWS JV (8-K)**: USD 5.0B / 647 MW (75.1% Stake Closed Dec 18, Filed Dec 21)
+- **Bitdeer Texas Site**: 620 MW ERCOT (US Portfolio Expanded to ~2.5 GW (Dec 21))
+- **Dahua (002236.SZ)**: RMB 3.694B (China Mobile AI Supernode Batch 2 (12.28%))
+- **Jingwang (603228.SH)**: <= RMB 4.519B CB (RMB 3.389B for >20-Layer AI PCBs)
+- **Xiongsu (300599.SZ)**: 99.6096% Approved (2nd EGM Passed 76% Xinyuan Acquisition)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. House Passes Export Controls Modernization Act of 2026 (331–0) & BIS Rule Formal Publication (Dec 21–22)**: On **December 21, 2026**, the U.S. House of Representatives passed the bipartisan **Export Controls Modernization Act of 2026** by **331–0** (following unanimous Senate passage on Dec 20), sending the package to the White House. Per the House Foreign Affairs Committee release, the legislation combines the **OVERWATCH Act** (congressional oversight of advanced AI chip export licenses and restrictions on NVIDIA Blackwell/H200-class shipments to arms-embargoed countries), the **Remote Access Security Act** (codifying and strengthening remote compute access controls), the **Chip Security Act** (anti-smuggling security/tracking measures), the **MATCH Act** (150-day ally alignment window on chokepoint semiconductor manufacturing tools), the **BLADE Act**, and **doubled ECRA civil penalties** (up to 4x transaction value). Separately, U.S. BIS Final Rule **FR Doc. 2026-26009** (47 entities added effective Dec 18) reaches formal Federal Register publication on **December 22**.
+
+- **Blackstone Digital Infrastructure Trust (NYSE: BXDC) — Form 8-K on USD 5.0B / 647 MW AWS Data Center JV (Filed Dec 21)**: In a December 21 Form 8-K (reporting December 18 closing), **BXDC** disclosed completion of its **USD 5.0 billion** gross-value joint venture (7.0% initial cap rate) with affiliates of **Amazon Data Services** (guaranteed by Amazon.com, Inc.) across two data center campuses in Indiana and Mississippi totaling **647 MW** of aggregate IT power capacity. BXDC contributed **USD 1.9 billion** in IPO proceeds for a **75.1%** controlling interest alongside **USD 2.5 billion** in non-recourse mortgage debt (USD 1.8 billion Indiana; USD 0.7 billion Mississippi), while Amazon Data Services retained **24.9%**, received **USD 4.3 billion** in cash distributions, and entered 100% long-term triple-net leases.
+
+- **Bitdeer Technologies (NASDAQ: BTDR) — 620 MW Texas ERCOT Site Acquisition (Dec 21)**: Bitdeer announced completion of its acquisition of an approx. 163-acre powered land site in Brazoria County, Texas (from Nightpeak Energy), interconnected with Texas-New Mexico Power Company in the ERCOT Houston Load Zone. Planned for **620 MW** across two 310 MW phases (Phase I targeted for H1 2028 energization; Phase II requested for Q4 2029) for AI/HPC infrastructure, the deal expands Bitdeer's U.S. power portfolio by approx. 0.6 GW to approx. **2.5 GW** (global pipeline approx. **3.7 GW**).
+
+- **Nasdaq-100 Reconstitution Effective, GaN Power & B300 Cluster Filings (Dec 21)**: Effective prior to the **December 21** market open, Nasdaq's annual **Nasdaq-100** reconstitution added **Anthropic, PBC (`ANT`)** via fast-entry rules while removing **CoreWeave (`CRWV`)** and **Microchip Technology (`MCHP`)**, among five additions and five deletions. Elsewhere on December 21, **Efficient Power Conversion (EPC)** announced mass production of its **EPC2375** 100V eGaN FET (134 A continuous, 0.8 mΩ typical R_DS(on), dual-side cooled 3×5 mm PQFN) for AI data center power modules, and **Exascale Labs (`XLAB`)** announced an **USD 8.2 million** partner-owned cluster deal in which **Sunon Inc.** funded and owns 12 NVIDIA HGX B300 servers (96 GPUs) operated by Exascale in a U.S. data center.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Dahua Technology (SZSE: 002236.SZ) — RMB 3.694B China Mobile AI Supernode Order (Dec 21 Filing)**: Disclosed Monday evening that subsidiary **Zhejiang Huaqi Wisdom Technology** won a **12.28%** share (~**RMB 3.694 billion**, tax-inclusive; 30-day delivery) in Batch 2 of **China Mobile's** 2026–2027 next-generation AI supernode equipment centralized procurement (a related-party transaction via a >5% shareholder's subsidiary), lifting cumulative two-batch awards to approx. **RMB 6.324 billion**.
+
+- **Jingwang Electronics (SSE: 603228.SH) — Up to RMB 4.519B Convertible Bond Plan for >20-Layer AI PCBs (Dec 21 Filing)**: Board approved a public A-share convertible bond proposal of up to **RMB 4.519 billion**, earmarking **RMB 3.389 billion** for its Zhuhai high-density PCB expansion (**240,000 sqm/year** capacity, all **>20-layer** boards serving AI compute, high-speed networking, and intelligent driving).
+
+- **Xinxunda (SZSE: 300518.SZ), Jingce Electronic (SZSE: 300567.SZ) & Tianyang Technology (SZSE: 300872.SZ) (Dec 21 Filings)**: **Xinxunda** proposed investing approx. **RMB 109 million** (RMB 65.00M capital injection plus RMB 43.5857M share purchase) for **52.9144%** control of optical chip designer **Beijing Yingfurui Semiconductor** (NIR/SWIR photodetector chips). **Jingce Electronic** disclosed **RMB 158 million** in semiconductor front-end metrology/inspection equipment contracts via subsidiary Shanghai Jingce. **Tianyang Technology** disclosed both a **RMB 694 million** (tax-inclusive, 60-month) compute cloud service contract with Yunli Intelligence and receipt of a **Tibet CSRC Bureau Administrative Penalty Prior Notice** citing omitted risk disclosures in a WeChat post on an NVIDIA 5500 chip contract (proposed corporate warning and **RMB 2.0 million** fine, plus RMB 1.0 million each on two executives).
+
+- **Xintianxia (HKEX: 06678.HK) IPO & Watchlist Status**: Storage chipmaker **Xintianxia (`06678.HK`)** opened its Hong Kong IPO (**Dec 21–24**, **13.781M H-shares** at **HKD 34.40–51.40/share**, gross proceeds **HKD 474M–708M**, expected debut Dec 30). On the ListedFacts watchlist, **Xiongsu Technology (`300599.SZ`)** disclosed its 2nd EGM resolution: shareholders approved the **RMB 608 million** cash acquisition of 76% of Shenzhen Xinyuan New Materials with **99.6096%** approval (`34,724,259` for / `88,200` against / `47,900` abstain; related shareholders abstained on `53,987,400` shares). **TIME Interconnect (`01729.HK`)** and **Hua Medicine (`02552.HK`)** logged no new statutory HKEXnews filings on Dec 21.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 22–25, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Tue, Dec 22 (US) | U.S. Commerce BIS (`2026-26009`) | Formal Federal Register publication of 47-entity Entity List rule; Conference Board Consumer Confidence (10:00 ET) |
+| Tue, Dec 22 (CST) | Eoptolink (`300502.SZ`) | Share record date for Dec 28 4th EGM (6th board election) |
+| Wed, Dec 23 (08:30 ET) | U.S. BEA / Census / DOL | Holiday-compressed macro slate: Q3 GDP (3rd est.), Nov PCE & Personal Income/Spending, Nov Durable Goods, Initial Jobless Claims |
+| Thu, Dec 24 (CST / HKEX) | Xihua (`06155.HK`) & Xintianxia (`06678.HK`) | HK IPO public subscription close; HKEX half-day session; Southbound Stock Connect suspended afternoon Dec 24–Dec 25 |
+| Thu, Dec 24 – Fri, Dec 25 | US & HK Markets | US early close Dec 24 (13:00 ET equities / 14:00 ET bonds); US & HK markets closed Dec 25 for Christmas Day |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国众议院 331–0 通过《2026 年出口管制现代化法案》及 BIS 规则正式刊登（12 月 21 日–22 日）**：美东时间 **12 月 21 日**，继参议院前一日一致通过后，美国众议院以 **331–0** 的跨党派投票通过《2026 年出口管制现代化法案》（Export Controls Modernization Act of 2026），将呈交白宫签署。据众议院外交事务委员会新闻稿，法案整合 **OVERWATCH 法案**（强化国会对先进 AI 芯片出口许可审查及对武器禁运国家出口英伟达 Blackwell/H200 级芯片限制）、**远程访问安全法案**（将算力云远程访问限制法典化）、**芯片安全法案**（要求防走私定位追踪与安全机制）、**MATCH 法案**（要求盟友在 150 天内对关键半导体设备实施对等管制）、**BLADE 法案**，并将《出口管制改革法》（ECRA）民事处罚上限上调一倍至交易额 4 倍。此外，BIS 新增 47 家实体的最终规则（FR Doc. `2026-26009`，12 月 18 日已生效）定于 **12 月 22 日** 在《联邦公报》正式刊登。
+
+- **Blackstone Digital Infrastructure Trust（NYSE: BXDC）披露 50 亿美元/647 MW AWS 数据中心合资 8-K（12 月 21 日提交）**：BXDC 于 12 月 21 日向 SEC 提交 8-K 报告，确认已于 12 月 18 日完成与 **Amazon Data Services** 关联方（由 Amazon.com, Inc. 担保）的合资交易。标的为位于印第安纳州与密西西比州的两座数据中心园区，总 IT 电力容量 **647 MW**，总交易估值 **50 亿美元**（初始资本化率 7.0%）。BXDC 以 IPO 募资出资 **19 亿美元** 取得 **75.1%** 控股权，合资公司另借入 **25 亿美元** 无追索权抵押贷款（印第安纳 18 亿美元、密西西比 7 亿美元）；Amazon 保留 **24.9%** 权益、获得 **43 亿美元** 现金分配，并签署 100% 长期三净租约。
+
+- **比特小鹿（NASDAQ: BTDR）完成德州 620 MW AI/HPC 电力园区收购（12 月 21 日）**：公司公告完成向 Nightpeak Energy 收购位于德克萨斯州布拉佐里亚县（ERCOT 休斯顿负荷区）约 163 英亩供电土地，已与德州新墨西哥电力公司（TNMP）签署并网协议。项目规划 **620 MW** 电网容量，分两期各 310 MW 推进（一期目标 2028 年上半年通电，二期申请 2029 年 Q4 通电），使公司美国电力组合增约 0.6 GW 至约 **2.5 GW**（全球在网及储备约 **3.7 GW**）。
+
+- **纳指 100 调样生效、氮化镓电源器件与 B300 集群进展（12 月 21 日）**：**纳斯达克 100 指数** 年度调样于 **12 月 21 日** 美股开盘前生效，**Anthropic, PBC（ANT）** 通过快速纳入机制调入，**CoreWeave（CRWV）** 与 **Microchip（MCHP）** 等 5 只标的调出。同日，**EPC** 宣布面向 AI 数据中心电源模块的 100V 增强型氮化镓器件 **EPC2375** 量产（134 A 连续电流、典型导通电阻 0.8 mΩ）；**Exascale Labs（XLAB）** 披露与 **Sunon Inc.** 达成 **820 万美元** 合作模式，由 Sunon 出资持有 12 台 NVIDIA HGX B300 服务器（96 颗 GPU）并交由 Exascale 在美数据中心运营。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **大华股份（SZSE: 002236.SZ）子公司中标中国移动 36.94 亿元 AI 超节点采购项目（12 月 21 日公告）**：下属子公司 **浙江华启智慧科技有限公司** 中标「中国移动 2026 年至 2027 年新一代人工智能超节点设备（第二批）集中采购项目」，含税中标金额约 **36.94 亿元**，中标份额 **12.28%**（交货期 30 天，构成关联交易），两批集采累计中标金额达约 **63.24 亿元**。
+
+- **景旺电子（SSE: 603228.SH）拟发可转债不超 45.19 亿元投向 20 层以上 AI 算力 PCB（12 月 21 日晚间公告）**：董事会审议通过向不特定对象发行可转债预案，拟募资不超 **45.19 亿元**，其中 **33.89 亿元** 投入珠海高密度线路板扩建项目，建成后新增年产 24 万平方米 **20 层以上** 高多层板产能，面向 AI 算力、高速网络通信及汽车智驾等领域。
+
+- **新迅达（300518.SZ）、精测电子（300567.SZ）与天阳科技（300872.SZ）晚间披露（12 月 21 日）**：**新迅达** 拟通过 6,500 万元增资及 4,358.57 万元股权收购（合计约 **1.09 亿元**）取得近/短波红外光芯片企业 **北京英孚瑞半导体** **52.9144%** 控股权；**精测电子** 控股子公司上海精测签订 **1.58 亿元** 半导体前道量检测（膜厚、OCD）设备销售合同；**天阳科技** 披露与云粒智慧签署 **6.94 亿元**（含税、60 个月）算力云服务协议，同时公告收到 **西藏证监局《行政处罚事先告知书》**，因微信公众号披露涉及英伟达 5500 芯片合同时遗漏风险提示构成误导性陈述，拟对公司警告并罚款 **200 万元**、对两位高管各罚 100 万元。
+
+- **芯天下（06678.HK）开启港股招股与跟踪标的动态**：存储芯片设计商 **芯天下（06678.HK）** 于 **12 月 21 日–24 日** 港股公开招股，拟全球发售 **1,378.1 万股 H 股**，发售价 **34.40–51.40 港元**，募资总额约 **4.74 亿–7.08 亿港元**（广发融资香港、中信证券香港联席保荐，预期 12 月 30 日挂牌）。ListedFacts 已建档公司中，**雄塑科技（300599.SZ）** 披露第二次临时股东会决议公告，以 **99.6096%** 同意率（同意 34,724,259 股、反对 88,200 股、弃权 47,900 股，关联方 53,987,400 股回避表决）审议通过 6.08 亿元收购深圳芯源 76% 股权议案；**汇聚科技（01729.HK）** 与 **华领医药-B（02552.HK）** 12 月 21 日无新增港交所法定公告。
+
+## 三、未来 24–72 小时客观事件日历（12 月 22 日至 25 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 22 日（周二）美股 | 美国商务部 BIS / 咨商会 | BIS 47 家实体清单规则《联邦公报》正式刊登；美国 12 月消费者信心指数（10:00 ET） |
+| 12 月 22 日（周二）CST | 新易盛（300502.SZ） | 12 月 28 日第四次临时股东会股权登记日（第六届董事会换届） |
+| 12 月 23 日（周三）08:30 ET | 美国 BEA / 普查局 / 劳工部 | 节前集中数据窗：Q3 GDP 终值、11 月 PCE 物价与个人收支、11 月耐用品订单、周初请失业金 |
+| 12 月 24 日（周四）CST / 港股 | 曦华科技（06155.HK）/ 芯天下（06678.HK）/ 港交所 | 两只芯片新股港股招股截止；港股半日市；港股通 12 月 24 日下午至 25 日暂停服务 |
+| 12 月 24 日 – 25 日 | 美股与港股 | 欧美圣诞安排：12 月 24 日美股 13:00 ET 提前休市；12 月 25 日美股与港股休市（A 股正常开市） |
+
+## Primary Sources
+- [2026-12-21] U.S. House Foreign Affairs Committee — House Passage of the Export Controls Modernization Act of 2026 (331–0): https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026
+- [2026-12-21] SEC Form 8-K — Blackstone Digital Infrastructure Trust Inc. (USD 5.0B AWS Data Center JV): https://www.sec.gov/Archives/edgar/data/2100161/000119312526503991/d260172d8k.htm
+- [2026-12-21] GlobeNewswire / Bitdeer — 620 MW Brazoria County, Texas Site Acquisition for AI Infrastructure: https://www.globenewswire.com/news-release/2026/12/21/3425645/0/en/bitdeer-deepens-commitment-to-u-s-ai-infrastructure-expands-u-s-power-portfolio-by-approximately-0-6-gw-to-approximately-2-5-gw-with-texas-expansion.html
+- [2026-12-21] Nasdaq Investor Relations — Annual Reconstitution of the Nasdaq-100 Index (Effective Dec 21, 2026): https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr
+- [2026-12-21] Securities Times (STCN) — Dahua Technology (002236.SZ) RMB 3.694B China Mobile AI Supernode Award: https://www.stcn.com/article/detail/4390025.html
+- [2026-12-21] NBD — Jingwang Electronics (603228.SH) RMB 4.519B Convertible Bond Proposal for High-Density AI PCBs: https://www.nbd.com.cn/articles/2026-12-21/4683824.html
+- [2026-12-21] Securities Times (STCN) — Tianyang Technology (300872.SZ), Xinxunda (300518.SZ) & Jingce Electronic (300567.SZ) Filings: https://www.stcn.com/article/detail/4390161.html
+- [2026-12-21] SZSE / Sina Finance — Xiongsu Technology (300599.SZ) 2026 2nd EGM Resolution Announcement: https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300599&id=12773516
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
