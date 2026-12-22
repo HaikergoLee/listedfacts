@@ -1,0 +1,114 @@
+# US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers
+
+> Filing-anchored cash-flow and valuation audit of US physical AI and humanoid robotics equities as of Dec 2026, covering Cognex-RealSense, AMD-World Labs, Amazon-Fauna, and Owner FCF ex-SBC.
+> 中文标题：2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层
+> 中文摘要：基于 SEC EDGAR 10-K/10-Q 原始财报（扣 SBC 后 Owner FCF 与去商誉 ROIC）叠加 2026 年底三笔最新交割并购（CGNX/AMD/AMZN），穿透美股物理 AI 与人形机器人核心标的真实赔率。
+
+- **Category**: industry (US EQUITIES · SEC CASH-FLOW AUDIT)
+- **As of**: 2026-12-22
+- **Canonical URL**: https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/
+- **Status**: SEC XBRL Verified · 2026-12-21 Close
+
+## Key Verified Facts
+- **NVDA EV / LTM FCF**: 22.9x (Owner FCF +$141.0B)
+- **CGNX + RealSense**: 27.6x EV/FCF ($500M Cash Deal · 69.7% GM)
+- **AMD + World Labs**: $8.2B Deal (All-Stock · 117.6x EV/FCF)
+- **TSLA EV / LTM FCF**: 408.4x (Owner FCF -$1.0B ex-SBC)
+- **TKR Mechanical Drives**: 20.5x EV/FCF (Cone Drive + SPINEA)
+- **ENVX Cash-Burn Alert**: -$128.8M FCF ($1.19 · 20% Layoffs)
+
+## English Brief
+
+## 1. Three Late-2026 M&As & One Edge-Chip Shift That Reshaped Public Equities
+
+Many outdated robotics stock lists still classify several key software and 3D perception assets as private startups. Statutory disclosures and official transaction completions through December 2026 substantially changed which listed equities own these capabilities:
+
+- **Cognex (NASDAQ: CGNX) Completed USD 500M All-Cash Acquisition of RealSense (Dec 2026):** Following its spin-off from Intel, RealSense was acquired by Cognex in an all-cash transaction (ex-facial authentication annualized revenue of ~USD 80M–90M). Combined with Cognex's core machine-vision base (69.7% LTM gross margin, 25.4% LTM FCF margin, 34.8% ex-goodwill ROIC), CGNX trades at **27.6x EV/LTM FCF** (pro forma EV ~USD 8.4B post-cash settlement).
+- **AMD (NASDAQ: AMD) Completed USD 8.2B All-Stock Acquisition of World Labs (Nov 2026):** AMD acquired 3D spatial intelligence and world-model pioneer World Labs (flagship model: Marble), with co-founder Fei-Fei Li joining AMD as EVP and Chief Scientist. The transaction adds physical simulation capabilities alongside AMD's compute portfolio, though AMD trades at **117.6x EV/LTM FCF** as of Dec 21, 2026.
+- **Amazon (NASDAQ: AMZN) Acquired Fauna Robotics (Mar 2026):** Amazon folded lightweight bipedal developer platform Fauna Robotics (Sprout) into its Personal Robotics Group, marking direct hardware ownership beyond cloud training infrastructure.
+- **Qualcomm (NASDAQ: QCOM) Launched Dragonwing IQ10 (2026):** Designed for full-size humanoid and AMR edge inference (supporting up to 80B-parameter models on-device), Dragonwing IQ10 positions QCOM (**21.3x EV/LTM FCF**, 20.1% FCF margin) as a lower-power alternative edge silicon supplier.
+
+![2026 US Humanoid Robotics: Three Key M&As and Four Cash-Flow Valuation Tiers](assets/chart1-ma-tiers.png)
+
+## 2. SEC EDGAR 10-K / 10-Q Cash-Flow & Valuation Audit (As of 2026-12-21 Close)
+
+To separate durable cash-generating platforms from option-priced narratives and cash-burning single-theme stocks, all figures below are extracted directly from SEC EDGAR XBRL filings (LTM through Q3 2026 / FY26). **Owner FCF = Operating Cash Flow - CapEx - Stock-Based Compensation (SBC)**; **ex-Goodwill ROIC** removes acquisition goodwill distortion across industrial roll-ups.
+
+| Ticker | Core Role | Market Cap ($B) | EV ($B) | LTM Rev ($B / YoY) | Gross Margin | LTM FCF ($M / %) | Owner FCF ex-SBC ($M) | ex-GW ROIC | EV / LTM FCF |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **NVDA** | Physical AI stack (GR00T/Cosmos/Jetson) | 3,420.9 | 3,399.7 | 361.8 (+98.7%) | 74.9% | 148,723 (41.1%) | +141,048 | 86.2% | **22.9x** |
+| **CGNX** | Machine vision + RealSense 3D depth | 8.59 | 7.90 | 1.13 (+17.7%) | 69.7% | 286 (25.4%) | +238 | 34.8% | **27.6x** |
+| **TKR** | US-made harmonic (Cone Drive) & cycloidal | 7.55 | 9.06 | 4.81 (+6.7%) | 31.3% | 443 (9.2%) | +415 | 13.1% | **20.5x** |
+| **QCOM** | Dragonwing IQ10 edge robotics silicon | 177.2 | 184.1 | 43.1 (-2.6%) | 53.1% | 8,651 (20.1%) | +5,199 | 32.6% | **21.3x** |
+| **JBL** | Contract manufacturing & factory piloting | 33.30 | 34.94 | 36.0 (+20.6%) | 9.2% | 1,374 (3.8%) | +1,234 | 66.4% | **25.4x** |
+| **NOVT** | ATI 6-axis force sensors + Celera motion | 6.11 | 6.79 | 1.09 (+14.7%) | 44.5% | 140 (12.9%) | +103 | 7.6% | 48.4x |
+| **RRX** | Screws, frameless & micro motors | 11.38 | 15.38 | 6.15 (+4.9%) | 37.8% | 486 (7.9%) | +458 | 11.0% | 31.7x |
+| **AMD** | Embedded + World Labs 3D world models | 838.7 | 830.0 | 45.4 (+44.3%) | 53.7% | 7,056 (15.5%) | +5,057 | 18.6% | 117.6x |
+| **GOOGL** | DeepMind Gemini Robotics (heavy CapEx) | 3,588.7 | 3,449.7 | 471.1 (+23.6%) | 60.9% | 19,747 (4.2%) | -10,662 | 25.8% | 174.7x |
+| **TSLA** | Full-body Optimus platform | 1,386.4 | 1,349.0 | 103.6 (+12.5%) | 19.3% | 3,303 (3.2%) | -997 | 5.3% | **408.4x** |
+| **AMPX** | SiCore high-energy silicon-anode cells | 1.28 | 1.22 | 0.13 (+112.9%) | 25.0% | -62 (-49.1%) | -71 | -50.8% | N/M |
+| **ENVX** | Silicon-anode battery (26Q3 restructuring) | 0.26 | 0.38 | 0.04 (+34.6%) | 22.3% | -129 (-330.9%) | -174 | -47.1% | N/M |
+
+![US Physical AI & Robotics Core Equities: SEC Cash-Flow Quality vs EV/FCF Matrix](assets/chart2-sec-cashflow-matrix.png)
+
+## 3. Three Structural Cash-Flow Divergences Highlighted by Filings
+
+1. **Option Pricing vs. Cash-Flow Reality:** Tesla (TSLA) trades at 408.4x EV/LTM FCF with negative USD 1.00B Owner FCF after USD 4.30B SBC, reflecting heavy forward option value on autonomous vehicles and robotics. By contrast, NVIDIA (22.9x), Cognex (27.6x), Timken (20.5x), and Qualcomm (21.3x) remain anchored by positive cash-generating core franchises.
+2. **Prototype Order Pulses vs. Steady Production:** Regal Rexnord (RRX) disclosed a USD 100M+ commercial robotics pipeline, yet Q1 2026 humanoid bookings dropped to roughly USD 1M following an earlier ~USD 40M prototype surge—while carrying USD 4.0B net debt—illustrating how lumpy early-stage development orders can be.
+3. **Battery Sub-Sector Bifurcation:** Within silicon-anode batteries, Amprius (AMPX) expanded LTM revenue +112.9% YoY to USD 125.8M with positive 25.0% gross margin and net cash, whereas Enovix (ENVX) recorded USD 38.9M LTM revenue, negative USD 128.8M FCF, USD 117M net debt, and a 20% workforce restructuring in Q3 2026.
+
+## 中文专题
+
+## 一、2026 年底三笔被忽略的正式并购与芯片变局
+
+市场流传的许多美股机器人概念名单已明显过时。截至 2026 年 12 月，三起完成交割的公开并购和一项端侧新品发布，直接改写了二级市场的核心标的归属：
+
+- **康耐视（Cognex, NASDAQ: CGNX）5 亿美元全现金收购 RealSense（2026 年 12 月交割）：** 原 Intel 旗下的 3D 深度视觉业务分拆独立后，已于 12 月初被康耐视全现金收购（剥离人脸认证后 2026 年化营收约 8,000–9,000 万美元）。叠加康耐视自身 **69.7% 毛利率**、**25.4% FCF 利润率** 与 **34.8% 去商誉 ROIC**，升级为「工业机器视觉 + 机器人 3D 深度视觉」双核，当前 EV/LTM FCF 仅 **27.6 倍**（支付 5 亿现金后备考 EV 约 84 亿美元）。
+- **AMD（NASDAQ: AMD）82 亿美元全股收购 World Labs（2026 年 11 月交割）：** 吞并李飞飞联合创立的 3D 空间智能与世界模型先锋（产品 Marble），李飞飞出任 AMD EVP 兼首席科学家，显著补齐物理仿真与世界模型短板；不过按 2026-12-21 收盘价计算，AMD 的 EV/LTM FCF 已达 **117.6 倍**。
+- **亚马逊（NASDAQ: AMZN）收购 Fauna Robotics（2026 年 3 月）+ 高通（NASDAQ: QCOM）发布 Dragonwing IQ10：** 亚马逊收购轻量交互双足团队并入个人机器人事业部；高通推出支持端侧运行最高 80B 参数模型的 Dragonwing IQ10 端侧 AI 平台并官宣对接头部整机生态，当前 EV/FCF 仅 **21.3 倍**。
+
+![2026 年底美股人形机器人：三笔改写格局的并购与四大现金流分层](assets/chart1-ma-tiers.png)
+
+## 二、SEC EDGAR 一手财报体检：真实自由现金流与估值分层（截至 2026-12-21 收盘）
+
+全部财务数据提取自 SEC EDGAR 官方 10-K/10-Q XBRL 原始财报（LTM 截至 2026Q3 / FY26），统一采用两项硬指标：**扣 SBC 后的真实自由现金流（Owner FCF = 经营现金流 - 资本开支 - 股权激励费用）** 与 **去商誉 ROIC**（总市值与 EV 单位统一为亿美元）：
+
+| 股票代码 | 公司与核心卡位 | 总市值（亿美元） | LTM 营收（亿美元 / YoY） | 毛利率 | 扣 SBC 后 Owner FCF | 去商誉 ROIC | EV / LTM FCF |
+|---|---|---:|---:|---:|---:|---:|---:|
+| **NVDA** | 英伟达（GR00T/Cosmos/Jetson） | 34,209 | 3,618 (+98.7%) | 74.9% | **+1,410 亿美元** | 86.2% | **22.9×** |
+| **CGNX** | 康耐视（机器视觉+RealSense） | 85.9 | 11.3 (+17.7%) | 69.7% | **+2.38 亿美元** | 34.8% | **27.6×** |
+| **TKR** | 铁姆肯（美产谐波+摆线减速器） | 75.5 | 48.1 (+6.7%) | 31.3% | **+4.15 亿美元** | 13.1% | **20.5×** |
+| **QCOM** | 高通（Dragonwing IQ10 端侧） | 1,772 | 431.2 (-2.6%) | 53.1% | **+52.0 亿美元** | 32.6% | **21.3×** |
+| **JBL** | 捷普（头部整机全球代工） | 333.0 | 359.5 (+20.6%) | 9.2% | **+12.3 亿美元** | 66.4% | **25.4×** |
+| **NOVT** | 诺凡特（ATI 六维力+精密电机） | 61.1 | 10.9 (+14.7%) | 44.5% | **+1.03 亿美元** | 7.6% | 48.4× |
+| **RRX** | 雷格尔（丝杠/无框/微型电机） | 113.8 | 61.5 (+4.9%) | 37.8% | **+4.58 亿美元** | 11.0% | 31.7× |
+| **AMD** | 超威半导体（并购 World Labs） | 8,387 | 454.4 (+44.3%) | 53.7% | **+50.6 亿美元** | 18.6% | 117.6× |
+| **GOOGL** | 谷歌（DeepMind / 重 AI CapEx） | 35,887 | 4,711 (+23.6%) | 60.9% | **-106.6 亿美元** | 25.8% | 174.7× |
+| **TSLA** | 特斯拉（Optimus 整机旗手） | 13,864 | 1,036 (+12.5%) | 19.3% | **-10.0 亿美元** | 5.3% | **408.4×** |
+| **AMPX** | Amprius（硅负极高比能电芯） | 12.8 | 1.26 (+112.9%) | 25.0% | -0.71 亿美元 | -50.8% | N/M |
+| **ENVX** | Enovix（硅负极电池/26Q3 裁员） | 2.6 | 0.39 (+34.6%) | 22.3% | **-1.74 亿美元** | -47.1% | N/M |
+
+![美股物理 AI 与人形机器人核心标的：SEC 现金流造血 × 估值全景矩阵](assets/chart2-sec-cashflow-matrix.png)
+
+## 三、财报揭示的三大关键分化信号
+
+1. **高倍远期期权 vs 现金牛卖水人：** 特斯拉（TSLA）EV 达 1.35 万亿美元、LTM FCF 33.0 亿美元（扣 43 亿 SBC 后 Owner FCF 为 -10.0 亿美元），408.4 倍 EV/FCF 高度预支远期期权；反观英伟达（22.9×）、康耐视（27.6×）、铁姆肯（20.5×）与高通（21.3×）均具备厚实的主业自由现金流托底。
+2. **早期研发期的订单脉冲特征：** 雷格尔（RRX）披露逾 1 亿美元商业管道，但 2026Q1 实际人形新增订单由前期约 4,000 万美元原型采购脉冲回落至约 100 万美元，且净债达 40 亿美元，说明早期试点阶段不可线性外推。
+3. **细分电池赛道的冰火分化：** 同为硅负极高比能电池，Amprius（AMPX）依托无人机放量实现 LTM 营收同比 +112.9% 至 1.26 亿美元且零负债；Enovix（ENVX）LTM 营收仅 3,890 万美元、年烧 FCF 1.29 亿美元、净债 1.17 亿美元并在 2026Q3 宣布裁员 20% 重组。
+
+## Key Q&A
+### Q: Which US listed equities acquired major physical AI or 3D vision assets in 2026?
+Cognex (CGNX) completed a USD 500M all-cash acquisition of RealSense in December 2026; AMD completed an USD 8.2B all-stock acquisition of World Labs in November 2026; Amazon (AMZN) acquired Fauna Robotics in March 2026.
+**问：2026 年有哪些美股上市公司通过并购补齐了物理 AI 或 3D 视觉能力？** 康耐视（CGNX）于 2026 年 12 月以 5 亿美元全现金完成收购 RealSense；AMD 于 2026 年 11 月以 82 亿美元全股收购 World Labs；亚马逊（AMZN）于 2026 年 3 月收购 Fauna Robotics。
+
+### Q: How do Tesla (TSLA) and NVIDIA (NVDA) compare on SEC free cash flow multiples as of Dec 2026?
+Based on SEC LTM filings through Q3 2026 and Dec 21 closing prices, Tesla trades at 408.4x EV/LTM FCF (USD 3.30B FCF; -USD 1.00B Owner FCF ex-SBC), whereas NVIDIA trades at 22.9x EV/LTM FCF (USD 148.7B FCF; USD 141.0B Owner FCF ex-SBC).
+**问：截至 2026 年底，特斯拉与英伟达在 SEC 自由现金流估值上差距有多大？** 据截至 2026Q3 的 SEC 财报与 12 月 21 日收盘价，特斯拉 EV/LTM FCF 为 408.4 倍（扣 SBC 后 Owner FCF 为 -10.0 亿美元），而英伟达 EV/LTM FCF 仅 22.9 倍（扣 SBC 后 Owner FCF 高达 1,410 亿美元）。
+
+## Primary Sources
+- [2026-12-21] SEC EDGAR 10-K / 10-Q XBRL Filings (NVDA, TSLA, GOOGL, AMD, CGNX, QCOM, TKR, NOVT, RRX, JBL, AMPX, ENVX): https://www.sec.gov/edgar/searchedgar/companysearch
+- [2026-12-02] Cognex Completes USD 500M All-Cash Acquisition of RealSense: https://www.cognex.com/company/press-room
+- [2026-11-13] AMD Completes Acquisition of World Labs: https://ir.amd.com/news-events/press-releases
+- [2026-06-01] Qualcomm Dragonwing IQ10 Edge AI Platform for Humanoid & AMR Robotics: https://www.qualcomm.com/products/internet-of-things/industrial/robotics
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

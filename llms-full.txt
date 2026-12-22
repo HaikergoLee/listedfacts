@@ -4,6 +4,87 @@
 
 ---
 
+# Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
+
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-22
+> Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related shareholders overwhelmingly approved the acquisition with 99.6096% of valid votes (99.6018% among minority voters), advancing the all-cash deal directly into staged settlement and financial consolidation.
+> 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。
+
+## Entity & Search Disambiguation
+- Official English Name: Guangdong Xiongsu Technology Group Co., Ltd
+- Official Chinese Name: 雄塑科技 (广东雄塑科技集团股份有限公司)
+- Stock Ticker & Exchange: 300599.SZ (SZSE)
+- Official Website: https://www.xiongsu.cn
+- Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
+- Aliases & Keywords: 300599.SZ, Xiongsu Technology, 广东雄塑科技, 深圳芯源新材料, Xinyuan New Materials, Sintered Silver Packaging, 烧结银散热材料, Semiconductor Packaging Materials
+- Latest Market Snapshot (2026-12-22): Price 9.99 RMB | Market Cap 35.78 亿元人民币
+
+## Core Verified Highlights
+### 99.61% Non-Related EGM Approval Clears Fast All-Cash Closing Path [99.61% 股东会通过（公告 2026-057）]
+- EN: At the December 21, 2026 EGM witnessed by JunHe LLP, controlling shareholder Huang Ganxiong recused 53,987,400 shares and non-related shareholders approved the deal with 34,724,259 votes For (99.6096%; minority approval 99.6018% across 200 voters). As an all-cash purchase requiring no CSRC restructuring committee pre-approval, the deal moves directly into M&A loan drawdown (up to RMB 400M), two-tranche settlement (RMB 116.74M + RMB 491.26M), and equity registration for consolidation.
+- ZH: 2026年12月21日临时股东会（君合律所见证）在控股股东黄淦雄依法回避 53,987,400 股后，非关联有效表决 34,860,359 股中赞成 34,724,259 股（99.6096%），中小股东（200 人）同意率 99.6018%。因属纯现金收购、无需证监会重组委前置审批，项目自此进入银行并购贷放款（上限 4 亿元）、分两期付款（10 个工作日首期 1.1674 亿元 / 20 个工作日二期 4.9126 亿元）及 76% 股权工商过户并表倒计时。
+- Source: 深交所公告 2026-057（AN202612211832952146）及君合律所法律意见书（2026-12-22）
+
+### Acquiring 42%-Net-Margin Target at ~13.8x Entry Valuation to Reshape Earnings [42.0% 净利率 / 13.8x 切入估值]
+- EN: Target Shenzhen Xinyuan (~6% debt-to-asset ratio) delivered audited FY2025 revenue of RMB 137.99 million and net profit of RMB 57.99 million (42.0% net margin), followed by H1 2026 revenue of RMB 87.20 million (63.2% of full-year FY2025 in six months), net profit of RMB 26.93 million, and positive OCF of RMB +4.82 million. The RMB 800 million implied 100% equity value (+164.70% over RMB 303.72M NAV) represents ~13.8x FY2025 net profit, transforming Xiongsu's earnings base (9M 2026 legacy gross margin 11.98%, net loss RMB -20.5 million).
+- ZH: 标的公司芯源新材料资产负债率仅约 6%，2025 年经审计营收 1.3799 亿元、净利润 5,798.82 万元（净利率 42.0%）；2026H1 营收 8,720.28 万元（半年即完成去年全年的 63.2%）、净利润 2,692.66 万元，且经营现金流由负转正至 +481.74 万元。6.08 亿元买 76%（100% 作价 8.00 亿元，较 2026 年 6 月末净资产 3.0372 亿元增值 164.70%）对应 2025 年实绩与 2026 年承诺净利（5,800 万元）仅约 13.8 倍，并表后将显著改善雄塑传统主业（2026Q3 毛利率 11.98%、前三季度归母净亏损 -2,050 万元）的盈利结构。
+- Source: 芯源新材料审计报告、评估报告与雄塑科技 2026 三季报
+
+### Dual Sintered Silver & Copper Roadmap Backed by Tier-1 Auto/Tech Ecosystem [哈工大底座 + 比亚迪/小米背书]
+- EN: Built on Harbin Institute of Technology (HIT) materials R&D with pre-deal backing from BYD (8.50%) and Xiaomi Smart Manufacturing Fund (8.26%), Xinyuan maintains an existing BYD supply framework running through 2027 (confirmed in Xiongsu's Dec 9 institutional Q&A). Published product lines span pressure/pressureless sintered silver (≥ 100–200 W/(m·K)), large-area module-attach silver (≥ 200 W/(m·K)), and cost-down sintered copper / DTC copper electrodes (≥ 200–250 W/(m·K)), serving 800V EV SiC modules and adjacent AI data-center 800V HVDC power modules.
+- ZH: 芯源源自哈尔滨工业大学材料学技术体系，交易前获比亚迪（持股 8.50%）与北京小米智造基金（持股 8.26%）入股；12 月 9 日机构调研明确确认与比亚迪既有供货框架协议覆盖至 2027 年。公开规格覆盖芯片级有压/无压烧结银（≥ 200 / ≥ 100 W/(m·K)）、系统级大面积模块烧结银（≥ 200 W/(m·K)）以及前瞻烧结铜/DTC 铜电极路线（≥ 200–250 W/(m·K)），服务 800V 车规 SiC 主驱模块并向 AI 数据中心 800V 高压直流电源模块延伸。
+- Source: 雄塑科技 2026-12-09 投资者关系活动记录表（2026-003）及芯源公开产品规格
+
+### Stepping RMB 192M 3-Year Earnout Plus Non-Dilutive RMB 160M Founder Lock-Up [3 年 1.92 亿对赌 + 1.60 亿锁两年]
+- EN: Sellers committed to audited net profit (lower of GAAP/non-GAAP) of ≥ RMB 58.00M (2026), ≥ RMB 122.00M cumulative (2026–2027), and ≥ RMB 192.00M cumulative (2026–2028), with excess-profit incentives (50% above RMB 192M, capped at RMB 121.6M) paid over 60 months tied to receivables collection and impairment testing. In parallel, founder Hu Bo purchases 17,906,600 existing shares (5.00%) at RMB 8.94/share (RMB 160.09M) under a 24-month lock-up with zero share dilution.
+- ZH: 业绩承诺方承诺芯源 2026 年、2026–2027 年累计、2026–2028 年累计经审计扣非前后孰低净利润分别不低于 5,800 万元、1.22 亿元、1.92 亿元（超额部分 50% 奖励封顶 1.216 亿元，分 60 个月支付并与应收款回收及减值挂钩）。同时芯源核心创始人胡博以 8.94 元/股协议受让控股股东阵营 5.00% 存量老股（1,790.66 万股，总价 1.6009 亿元）并锁定 24 个月，零摊薄实现核心团队深度绑定。
+- Source: 2026-12-04 正式附条件收购协议及 5% 协议转让公告
+
+## Reported Financial Performance
+| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
+|---|---:|---:|---:|---:|---:|
+| 2026三季报 | 598.0M RMB | -13.22% | 11.98% | -20.5M RMB | 10.33% |
+| 2026中报 | 405.3M RMB | -14.33% | 13.93% | 15.0M RMB | 11.39% |
+| 2026一季报 | 217.6M RMB | -0.58% | 13.07% | 32.3M RMB | 12.31% |
+| 2025年报 | 909.6M RMB | -11.75% | 12.11% | -80.8M RMB | 13.23% |
+| 2025三季报 | 689.1M RMB | -8.54% | 12.78% | -21.0M RMB | 12.26% |
+
+## Investor FAQ (Direct Answers)
+### Q: Did Xiongsu Technology (300599.SZ) shareholders approve the RMB 608M acquisition of Shenzhen Xinyuan?
+A (EN): Yes. Per SZSE Announcement 2026-057 (disclosed December 22, 2026), at the December 21, 2026 EGM, after controlling shareholder Huang Ganxiong recused 53,987,400 shares, non-related shareholders approved the RMB 608 million cash acquisition of 76% of Shenzhen Xinyuan with 99.6096% of valid votes (99.6018% among minority voters), witnessed by JunHe LLP.
+A (ZH): 已高票通过。根据深交所 2026-057 号公告（2026年12月22日披露），在 2026年12月21日第二次临时股东会上，关联控股股东黄淦雄回避表决 5,398.74 万股后，非关联股东以 99.6096%（中小股东 99.6018%）赞成率通过 6.08 亿元现金收购芯源新材料 76% 股权议案，君合律所出具合法有效法律意见书。
+
+### Q: What are Shenzhen Xinyuan's audited financials, valuation multiple, and 3-year earnout?
+A (EN): Audited FY2025 revenue was RMB 137.99M with net profit of RMB 57.99M (42.0% net margin); H1 2026 revenue reached RMB 87.20M with net profit of RMB 26.93M and positive OCF of RMB +4.82M (~6% debt ratio). Implied 100% equity valuation is RMB 800M (~13.8x FY25 NP), backed by audited net profit commitments (lower of GAAP/non-GAAP) of ≥ RMB 58M (2026), ≥ RMB 122M cum (2026–27), and ≥ RMB 192M cum (2026–28).
+A (ZH): 芯源新材料 2025 年经审计营收 1.3799 亿元、净利润 5,798.82 万元（净利率 42.0%），2026H1 营收 8,720.28 万元、净利润 2,692.66 万元、经营现金流转正至 +481.74 万元，资产负债率约 6%。100% 股权作价 8.00 亿元（约 13.8 倍 2025 年净利），业绩承诺为 2026 年 ≥ 5,800 万元、2026–2027 年累计 ≥ 1.22 亿元、2026–2028 年累计 ≥ 1.92 亿元（扣非前后孰低）。
+
+### Q: What are Shenzhen Xinyuan's sintered silver/copper products and verified Tier-1 backers?
+A (EN): Founded with Harbin Institute of Technology (HIT) materials R&D heritage, Xinyuan was backed pre-deal by BYD (8.50%) and Xiaomi Smart Manufacturing Fund (8.26%), with an existing BYD supply framework running through 2027 (Dec 9 institutional Q&A). Products cover pressure/pressureless sintered silver (≥ 100–200 W/(m·K)) and sintered copper (≥ 200–250 W/(m·K)) for 800V EV SiC power modules and adjacent AI 800V HVDC power packaging.
+A (ZH): 芯源技术源自哈工大材料学体系，交易前获比亚迪（8.50%）和北京小米智造基金（8.26%）入股，雄塑 12 月 9 日机构调研确认与比亚迪既有供货框架覆盖至 2027 年。产品覆盖有压/无压烧结银（≥ 100–200 W/(m·K)）与烧结铜（≥ 200–250 W/(m·K)），服务 800V 车规 SiC 模块及 AI 数据中心 800V 高压直流电源等功率封装场景。
+
+### Q: When does consolidation happen after EGM approval, and what risks remain?
+A (EN): As an all-cash purchase requiring no CSRC restructuring committee review, consolidation follows M&A loan drawdown (up to RMB 400M), two-tranche settlement (RMB 116.74M + RMB 491.26M), and 76% equity registration. Key watchpoints are RMB 121.28M receivables conversion (18M cumulative OCF RMB -6.66M), goodwill impairment, and the after-tax net proceeds cap on earnout compensation.
+A (ZH): 因属纯现金收购，无需证监会重组委前置审批，后续依次完成最高 4 亿元并购贷审批放款、分两期现金付款（10 个工作日首期 1.1674 亿 / 20 个工作日二期 4.9126 亿）及 76% 股权工商变更过户即可并表。同步需跟踪 1.2128 亿元应收类款项回款节奏、商誉减值及以税后净对价为上限的业绩补偿条款。
+
+## Disclosed Key Risks & Watch Items
+- **Closing Execution & Consolidation Timing**: Following the 99.61% EGM approval, financial consolidation still depends on M&A bank loan drawdown (up to RMB 400M), two-tranche cash settlement (RMB 116.74M + RMB 491.26M), formal 76% equity registration, and CSDC settlement of Hu Bo's 5% secondary block.
+- **Target Receivables & Operating Cash Conversion**: While H1 2026 OCF turned positive (RMB +4.82M), cumulative 18-month OCF across FY2025–H1 2026 was RMB -6.66M against RMB 84.91M cumulative net profit, with receivables and notes totaling RMB 121.28M as of June 30, 2026.
+- **Goodwill Impairment & Earnout Compensation Cap**: The 164.70% acquisition premium creates acquisition goodwill; seller earnout compensation is capped at sellers' net after-tax proceeds received (not full RMB 608M gross cash), leaving residual goodwill impairment risk if earnings fall sharply short.
+- **End-Market Scope Precision & M&A Debt Service**: Disclosed commercial volume is anchored in automotive SiC and industrial/telecom power modules; AI 800V HVDC data-center power adoption should be verified via future filings rather than conflated with direct AI GPU die-attach. M&A debt will also raise interest expense.
+
+## Recent Primary Exchange Filings
+- [2026-12-22] 雄塑科技:2026年第二次临时股东会决议公告（公告编号：2026-057）: https://data.eastmoney.com/notices/detail/300599/AN202612211832952146.html
+- [2026-12-22] 雄塑科技:北京市君合（广州）律师事务所关于2026年第二次临时股东会的法律意见书: https://data.eastmoney.com/notices/detail/300599/AN202612211832952137.html
+- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
+- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
+- [2026-12-05] 雄塑科技:关于现金收购深圳芯源新材料有限公司76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+- [2026-10-09] 雄塑科技:关于筹划股权收购事项暨签署收购意向协议的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
+
+## Disclosure Policy
+100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+
+---
+
 # Hua Medicine (华领医药-B) — 02552.HK
 
 > Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-22
@@ -83,87 +164,6 @@ A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导
 - [2024-11-22] 关于华堂宁的业务最新发展内幕消息: https://data.eastmoney.com/notices/detail/02552/AN202411221641018388.html
 - [2026-11-23] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202611231831941268.html
 - [2025-12-09] 自愿性公告: https://data.eastmoney.com/notices/detail/02552/AN202512091797079106.html
-
-## Disclosure Policy
-100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
-
----
-
-# Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
-
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-22
-> Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related shareholders overwhelmingly approved the acquisition with 99.6096% of valid votes (99.6018% among minority voters), advancing the all-cash deal directly into staged settlement and financial consolidation.
-> 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。
-
-## Entity & Search Disambiguation
-- Official English Name: Guangdong Xiongsu Technology Group Co., Ltd
-- Official Chinese Name: 雄塑科技 (广东雄塑科技集团股份有限公司)
-- Stock Ticker & Exchange: 300599.SZ (SZSE)
-- Official Website: https://www.xiongsu.cn
-- Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
-- Aliases & Keywords: 300599.SZ, Xiongsu Technology, 广东雄塑科技, 深圳芯源新材料, Xinyuan New Materials, Sintered Silver Packaging, 烧结银散热材料, Semiconductor Packaging Materials
-- Latest Market Snapshot (2026-12-22): Price 9.99 RMB | Market Cap 35.78 亿元人民币
-
-## Core Verified Highlights
-### 99.61% Non-Related EGM Approval Clears Fast All-Cash Closing Path [99.61% 股东会通过（公告 2026-057）]
-- EN: At the December 21, 2026 EGM witnessed by JunHe LLP, controlling shareholder Huang Ganxiong recused 53,987,400 shares and non-related shareholders approved the deal with 34,724,259 votes For (99.6096%; minority approval 99.6018% across 200 voters). As an all-cash purchase requiring no CSRC restructuring committee pre-approval, the deal moves directly into M&A loan drawdown (up to RMB 400M), two-tranche settlement (RMB 116.74M + RMB 491.26M), and equity registration for consolidation.
-- ZH: 2026年12月21日临时股东会（君合律所见证）在控股股东黄淦雄依法回避 53,987,400 股后，非关联有效表决 34,860,359 股中赞成 34,724,259 股（99.6096%），中小股东（200 人）同意率 99.6018%。因属纯现金收购、无需证监会重组委前置审批，项目自此进入银行并购贷放款（上限 4 亿元）、分两期付款（10 个工作日首期 1.1674 亿元 / 20 个工作日二期 4.9126 亿元）及 76% 股权工商过户并表倒计时。
-- Source: 深交所公告 2026-057（AN202612211832952146）及君合律所法律意见书（2026-12-22）
-
-### Acquiring 42%-Net-Margin Target at ~13.8x Entry Valuation to Reshape Earnings [42.0% 净利率 / 13.8x 切入估值]
-- EN: Target Shenzhen Xinyuan (~6% debt-to-asset ratio) delivered audited FY2025 revenue of RMB 137.99 million and net profit of RMB 57.99 million (42.0% net margin), followed by H1 2026 revenue of RMB 87.20 million (63.2% of full-year FY2025 in six months), net profit of RMB 26.93 million, and positive OCF of RMB +4.82 million. The RMB 800 million implied 100% equity value (+164.70% over RMB 303.72M NAV) represents ~13.8x FY2025 net profit, transforming Xiongsu's earnings base (9M 2026 legacy gross margin 11.98%, net loss RMB -20.5 million).
-- ZH: 标的公司芯源新材料资产负债率仅约 6%，2025 年经审计营收 1.3799 亿元、净利润 5,798.82 万元（净利率 42.0%）；2026H1 营收 8,720.28 万元（半年即完成去年全年的 63.2%）、净利润 2,692.66 万元，且经营现金流由负转正至 +481.74 万元。6.08 亿元买 76%（100% 作价 8.00 亿元，较 2026 年 6 月末净资产 3.0372 亿元增值 164.70%）对应 2025 年实绩与 2026 年承诺净利（5,800 万元）仅约 13.8 倍，并表后将显著改善雄塑传统主业（2026Q3 毛利率 11.98%、前三季度归母净亏损 -2,050 万元）的盈利结构。
-- Source: 芯源新材料审计报告、评估报告与雄塑科技 2026 三季报
-
-### Dual Sintered Silver & Copper Roadmap Backed by Tier-1 Auto/Tech Ecosystem [哈工大底座 + 比亚迪/小米背书]
-- EN: Built on Harbin Institute of Technology (HIT) materials R&D with pre-deal backing from BYD (8.50%) and Xiaomi Smart Manufacturing Fund (8.26%), Xinyuan maintains an existing BYD supply framework running through 2027 (confirmed in Xiongsu's Dec 9 institutional Q&A). Published product lines span pressure/pressureless sintered silver (≥ 100–200 W/(m·K)), large-area module-attach silver (≥ 200 W/(m·K)), and cost-down sintered copper / DTC copper electrodes (≥ 200–250 W/(m·K)), serving 800V EV SiC modules and adjacent AI data-center 800V HVDC power modules.
-- ZH: 芯源源自哈尔滨工业大学材料学技术体系，交易前获比亚迪（持股 8.50%）与北京小米智造基金（持股 8.26%）入股；12 月 9 日机构调研明确确认与比亚迪既有供货框架协议覆盖至 2027 年。公开规格覆盖芯片级有压/无压烧结银（≥ 200 / ≥ 100 W/(m·K)）、系统级大面积模块烧结银（≥ 200 W/(m·K)）以及前瞻烧结铜/DTC 铜电极路线（≥ 200–250 W/(m·K)），服务 800V 车规 SiC 主驱模块并向 AI 数据中心 800V 高压直流电源模块延伸。
-- Source: 雄塑科技 2026-12-09 投资者关系活动记录表（2026-003）及芯源公开产品规格
-
-### Stepping RMB 192M 3-Year Earnout Plus Non-Dilutive RMB 160M Founder Lock-Up [3 年 1.92 亿对赌 + 1.60 亿锁两年]
-- EN: Sellers committed to audited net profit (lower of GAAP/non-GAAP) of ≥ RMB 58.00M (2026), ≥ RMB 122.00M cumulative (2026–2027), and ≥ RMB 192.00M cumulative (2026–2028), with excess-profit incentives (50% above RMB 192M, capped at RMB 121.6M) paid over 60 months tied to receivables collection and impairment testing. In parallel, founder Hu Bo purchases 17,906,600 existing shares (5.00%) at RMB 8.94/share (RMB 160.09M) under a 24-month lock-up with zero share dilution.
-- ZH: 业绩承诺方承诺芯源 2026 年、2026–2027 年累计、2026–2028 年累计经审计扣非前后孰低净利润分别不低于 5,800 万元、1.22 亿元、1.92 亿元（超额部分 50% 奖励封顶 1.216 亿元，分 60 个月支付并与应收款回收及减值挂钩）。同时芯源核心创始人胡博以 8.94 元/股协议受让控股股东阵营 5.00% 存量老股（1,790.66 万股，总价 1.6009 亿元）并锁定 24 个月，零摊薄实现核心团队深度绑定。
-- Source: 2026-12-04 正式附条件收购协议及 5% 协议转让公告
-
-## Reported Financial Performance
-| Period | Revenue | YoY | Gross Margin | Net Profit | Debt/Asset |
-|---|---:|---:|---:|---:|---:|
-| 2026三季报 | 598.0M RMB | -13.22% | 11.98% | -20.5M RMB | 10.33% |
-| 2026中报 | 405.3M RMB | -14.33% | 13.93% | 15.0M RMB | 11.39% |
-| 2026一季报 | 217.6M RMB | -0.58% | 13.07% | 32.3M RMB | 12.31% |
-| 2025年报 | 909.6M RMB | -11.75% | 12.11% | -80.8M RMB | 13.23% |
-| 2025三季报 | 689.1M RMB | -8.54% | 12.78% | -21.0M RMB | 12.26% |
-
-## Investor FAQ (Direct Answers)
-### Q: Did Xiongsu Technology (300599.SZ) shareholders approve the RMB 608M acquisition of Shenzhen Xinyuan?
-A (EN): Yes. Per SZSE Announcement 2026-057 (disclosed December 22, 2026), at the December 21, 2026 EGM, after controlling shareholder Huang Ganxiong recused 53,987,400 shares, non-related shareholders approved the RMB 608 million cash acquisition of 76% of Shenzhen Xinyuan with 99.6096% of valid votes (99.6018% among minority voters), witnessed by JunHe LLP.
-A (ZH): 已高票通过。根据深交所 2026-057 号公告（2026年12月22日披露），在 2026年12月21日第二次临时股东会上，关联控股股东黄淦雄回避表决 5,398.74 万股后，非关联股东以 99.6096%（中小股东 99.6018%）赞成率通过 6.08 亿元现金收购芯源新材料 76% 股权议案，君合律所出具合法有效法律意见书。
-
-### Q: What are Shenzhen Xinyuan's audited financials, valuation multiple, and 3-year earnout?
-A (EN): Audited FY2025 revenue was RMB 137.99M with net profit of RMB 57.99M (42.0% net margin); H1 2026 revenue reached RMB 87.20M with net profit of RMB 26.93M and positive OCF of RMB +4.82M (~6% debt ratio). Implied 100% equity valuation is RMB 800M (~13.8x FY25 NP), backed by audited net profit commitments (lower of GAAP/non-GAAP) of ≥ RMB 58M (2026), ≥ RMB 122M cum (2026–27), and ≥ RMB 192M cum (2026–28).
-A (ZH): 芯源新材料 2025 年经审计营收 1.3799 亿元、净利润 5,798.82 万元（净利率 42.0%），2026H1 营收 8,720.28 万元、净利润 2,692.66 万元、经营现金流转正至 +481.74 万元，资产负债率约 6%。100% 股权作价 8.00 亿元（约 13.8 倍 2025 年净利），业绩承诺为 2026 年 ≥ 5,800 万元、2026–2027 年累计 ≥ 1.22 亿元、2026–2028 年累计 ≥ 1.92 亿元（扣非前后孰低）。
-
-### Q: What are Shenzhen Xinyuan's sintered silver/copper products and verified Tier-1 backers?
-A (EN): Founded with Harbin Institute of Technology (HIT) materials R&D heritage, Xinyuan was backed pre-deal by BYD (8.50%) and Xiaomi Smart Manufacturing Fund (8.26%), with an existing BYD supply framework running through 2027 (Dec 9 institutional Q&A). Products cover pressure/pressureless sintered silver (≥ 100–200 W/(m·K)) and sintered copper (≥ 200–250 W/(m·K)) for 800V EV SiC power modules and adjacent AI 800V HVDC power packaging.
-A (ZH): 芯源技术源自哈工大材料学体系，交易前获比亚迪（8.50%）和北京小米智造基金（8.26%）入股，雄塑 12 月 9 日机构调研确认与比亚迪既有供货框架覆盖至 2027 年。产品覆盖有压/无压烧结银（≥ 100–200 W/(m·K)）与烧结铜（≥ 200–250 W/(m·K)），服务 800V 车规 SiC 模块及 AI 数据中心 800V 高压直流电源等功率封装场景。
-
-### Q: When does consolidation happen after EGM approval, and what risks remain?
-A (EN): As an all-cash purchase requiring no CSRC restructuring committee review, consolidation follows M&A loan drawdown (up to RMB 400M), two-tranche settlement (RMB 116.74M + RMB 491.26M), and 76% equity registration. Key watchpoints are RMB 121.28M receivables conversion (18M cumulative OCF RMB -6.66M), goodwill impairment, and the after-tax net proceeds cap on earnout compensation.
-A (ZH): 因属纯现金收购，无需证监会重组委前置审批，后续依次完成最高 4 亿元并购贷审批放款、分两期现金付款（10 个工作日首期 1.1674 亿 / 20 个工作日二期 4.9126 亿）及 76% 股权工商变更过户即可并表。同步需跟踪 1.2128 亿元应收类款项回款节奏、商誉减值及以税后净对价为上限的业绩补偿条款。
-
-## Disclosed Key Risks & Watch Items
-- **Closing Execution & Consolidation Timing**: Following the 99.61% EGM approval, financial consolidation still depends on M&A bank loan drawdown (up to RMB 400M), two-tranche cash settlement (RMB 116.74M + RMB 491.26M), formal 76% equity registration, and CSDC settlement of Hu Bo's 5% secondary block.
-- **Target Receivables & Operating Cash Conversion**: While H1 2026 OCF turned positive (RMB +4.82M), cumulative 18-month OCF across FY2025–H1 2026 was RMB -6.66M against RMB 84.91M cumulative net profit, with receivables and notes totaling RMB 121.28M as of June 30, 2026.
-- **Goodwill Impairment & Earnout Compensation Cap**: The 164.70% acquisition premium creates acquisition goodwill; seller earnout compensation is capped at sellers' net after-tax proceeds received (not full RMB 608M gross cash), leaving residual goodwill impairment risk if earnings fall sharply short.
-- **End-Market Scope Precision & M&A Debt Service**: Disclosed commercial volume is anchored in automotive SiC and industrial/telecom power modules; AI 800V HVDC data-center power adoption should be verified via future filings rather than conflated with direct AI GPU die-attach. M&A debt will also raise interest expense.
-
-## Recent Primary Exchange Filings
-- [2026-12-22] 雄塑科技:2026年第二次临时股东会决议公告（公告编号：2026-057）: https://data.eastmoney.com/notices/detail/300599/AN202612211832952146.html
-- [2026-12-22] 雄塑科技:北京市君合（广州）律师事务所关于2026年第二次临时股东会的法律意见书: https://data.eastmoney.com/notices/detail/300599/AN202612211832952137.html
-- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
-- [2026-12-05] 雄塑科技:深圳芯源新材料有限公司股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
-- [2026-12-05] 雄塑科技:关于现金收购深圳芯源新材料有限公司76%股权暨关联交易的公告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
-- [2026-10-09] 雄塑科技:关于筹划股权收购事项暨签署收购意向协议的提示性公告: https://data.eastmoney.com/notices/detail/300599/AN202610081830216087.html
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
@@ -340,6 +340,123 @@ A (ZH): 截至 2026-09-30，公司持有 103.76 亿美元现金及短期美债�
 
 ## Disclosure Policy
 100% anchored to public exchange filings and corporate disclosures. Informational reference only; not investment advice.
+
+---
+
+# US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers
+
+> Filing-anchored cash-flow and valuation audit of US physical AI and humanoid robotics equities as of Dec 2026, covering Cognex-RealSense, AMD-World Labs, Amazon-Fauna, and Owner FCF ex-SBC.
+> 中文标题：2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层
+> 中文摘要：基于 SEC EDGAR 10-K/10-Q 原始财报（扣 SBC 后 Owner FCF 与去商誉 ROIC）叠加 2026 年底三笔最新交割并购（CGNX/AMD/AMZN），穿透美股物理 AI 与人形机器人核心标的真实赔率。
+
+- **Category**: industry (US EQUITIES · SEC CASH-FLOW AUDIT)
+- **As of**: 2026-12-22
+- **Canonical URL**: https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/
+- **Status**: SEC XBRL Verified · 2026-12-21 Close
+
+## Key Verified Facts
+- **NVDA EV / LTM FCF**: 22.9x (Owner FCF +$141.0B)
+- **CGNX + RealSense**: 27.6x EV/FCF ($500M Cash Deal · 69.7% GM)
+- **AMD + World Labs**: $8.2B Deal (All-Stock · 117.6x EV/FCF)
+- **TSLA EV / LTM FCF**: 408.4x (Owner FCF -$1.0B ex-SBC)
+- **TKR Mechanical Drives**: 20.5x EV/FCF (Cone Drive + SPINEA)
+- **ENVX Cash-Burn Alert**: -$128.8M FCF ($1.19 · 20% Layoffs)
+
+## English Brief
+
+## 1. Three Late-2026 M&As & One Edge-Chip Shift That Reshaped Public Equities
+
+Many outdated robotics stock lists still classify several key software and 3D perception assets as private startups. Statutory disclosures and official transaction completions through December 2026 substantially changed which listed equities own these capabilities:
+
+- **Cognex (NASDAQ: CGNX) Completed USD 500M All-Cash Acquisition of RealSense (Dec 2026):** Following its spin-off from Intel, RealSense was acquired by Cognex in an all-cash transaction (ex-facial authentication annualized revenue of ~USD 80M–90M). Combined with Cognex's core machine-vision base (69.7% LTM gross margin, 25.4% LTM FCF margin, 34.8% ex-goodwill ROIC), CGNX trades at **27.6x EV/LTM FCF** (pro forma EV ~USD 8.4B post-cash settlement).
+- **AMD (NASDAQ: AMD) Completed USD 8.2B All-Stock Acquisition of World Labs (Nov 2026):** AMD acquired 3D spatial intelligence and world-model pioneer World Labs (flagship model: Marble), with co-founder Fei-Fei Li joining AMD as EVP and Chief Scientist. The transaction adds physical simulation capabilities alongside AMD's compute portfolio, though AMD trades at **117.6x EV/LTM FCF** as of Dec 21, 2026.
+- **Amazon (NASDAQ: AMZN) Acquired Fauna Robotics (Mar 2026):** Amazon folded lightweight bipedal developer platform Fauna Robotics (Sprout) into its Personal Robotics Group, marking direct hardware ownership beyond cloud training infrastructure.
+- **Qualcomm (NASDAQ: QCOM) Launched Dragonwing IQ10 (2026):** Designed for full-size humanoid and AMR edge inference (supporting up to 80B-parameter models on-device), Dragonwing IQ10 positions QCOM (**21.3x EV/LTM FCF**, 20.1% FCF margin) as a lower-power alternative edge silicon supplier.
+
+![2026 US Humanoid Robotics: Three Key M&As and Four Cash-Flow Valuation Tiers](assets/chart1-ma-tiers.png)
+
+## 2. SEC EDGAR 10-K / 10-Q Cash-Flow & Valuation Audit (As of 2026-12-21 Close)
+
+To separate durable cash-generating platforms from option-priced narratives and cash-burning single-theme stocks, all figures below are extracted directly from SEC EDGAR XBRL filings (LTM through Q3 2026 / FY26). **Owner FCF = Operating Cash Flow - CapEx - Stock-Based Compensation (SBC)**; **ex-Goodwill ROIC** removes acquisition goodwill distortion across industrial roll-ups.
+
+| Ticker | Core Role | Market Cap ($B) | EV ($B) | LTM Rev ($B / YoY) | Gross Margin | LTM FCF ($M / %) | Owner FCF ex-SBC ($M) | ex-GW ROIC | EV / LTM FCF |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **NVDA** | Physical AI stack (GR00T/Cosmos/Jetson) | 3,420.9 | 3,399.7 | 361.8 (+98.7%) | 74.9% | 148,723 (41.1%) | +141,048 | 86.2% | **22.9x** |
+| **CGNX** | Machine vision + RealSense 3D depth | 8.59 | 7.90 | 1.13 (+17.7%) | 69.7% | 286 (25.4%) | +238 | 34.8% | **27.6x** |
+| **TKR** | US-made harmonic (Cone Drive) & cycloidal | 7.55 | 9.06 | 4.81 (+6.7%) | 31.3% | 443 (9.2%) | +415 | 13.1% | **20.5x** |
+| **QCOM** | Dragonwing IQ10 edge robotics silicon | 177.2 | 184.1 | 43.1 (-2.6%) | 53.1% | 8,651 (20.1%) | +5,199 | 32.6% | **21.3x** |
+| **JBL** | Contract manufacturing & factory piloting | 33.30 | 34.94 | 36.0 (+20.6%) | 9.2% | 1,374 (3.8%) | +1,234 | 66.4% | **25.4x** |
+| **NOVT** | ATI 6-axis force sensors + Celera motion | 6.11 | 6.79 | 1.09 (+14.7%) | 44.5% | 140 (12.9%) | +103 | 7.6% | 48.4x |
+| **RRX** | Screws, frameless & micro motors | 11.38 | 15.38 | 6.15 (+4.9%) | 37.8% | 486 (7.9%) | +458 | 11.0% | 31.7x |
+| **AMD** | Embedded + World Labs 3D world models | 838.7 | 830.0 | 45.4 (+44.3%) | 53.7% | 7,056 (15.5%) | +5,057 | 18.6% | 117.6x |
+| **GOOGL** | DeepMind Gemini Robotics (heavy CapEx) | 3,588.7 | 3,449.7 | 471.1 (+23.6%) | 60.9% | 19,747 (4.2%) | -10,662 | 25.8% | 174.7x |
+| **TSLA** | Full-body Optimus platform | 1,386.4 | 1,349.0 | 103.6 (+12.5%) | 19.3% | 3,303 (3.2%) | -997 | 5.3% | **408.4x** |
+| **AMPX** | SiCore high-energy silicon-anode cells | 1.28 | 1.22 | 0.13 (+112.9%) | 25.0% | -62 (-49.1%) | -71 | -50.8% | N/M |
+| **ENVX** | Silicon-anode battery (26Q3 restructuring) | 0.26 | 0.38 | 0.04 (+34.6%) | 22.3% | -129 (-330.9%) | -174 | -47.1% | N/M |
+
+![US Physical AI & Robotics Core Equities: SEC Cash-Flow Quality vs EV/FCF Matrix](assets/chart2-sec-cashflow-matrix.png)
+
+## 3. Three Structural Cash-Flow Divergences Highlighted by Filings
+
+1. **Option Pricing vs. Cash-Flow Reality:** Tesla (TSLA) trades at 408.4x EV/LTM FCF with negative USD 1.00B Owner FCF after USD 4.30B SBC, reflecting heavy forward option value on autonomous vehicles and robotics. By contrast, NVIDIA (22.9x), Cognex (27.6x), Timken (20.5x), and Qualcomm (21.3x) remain anchored by positive cash-generating core franchises.
+2. **Prototype Order Pulses vs. Steady Production:** Regal Rexnord (RRX) disclosed a USD 100M+ commercial robotics pipeline, yet Q1 2026 humanoid bookings dropped to roughly USD 1M following an earlier ~USD 40M prototype surge—while carrying USD 4.0B net debt—illustrating how lumpy early-stage development orders can be.
+3. **Battery Sub-Sector Bifurcation:** Within silicon-anode batteries, Amprius (AMPX) expanded LTM revenue +112.9% YoY to USD 125.8M with positive 25.0% gross margin and net cash, whereas Enovix (ENVX) recorded USD 38.9M LTM revenue, negative USD 128.8M FCF, USD 117M net debt, and a 20% workforce restructuring in Q3 2026.
+
+## 中文专题
+
+## 一、2026 年底三笔被忽略的正式并购与芯片变局
+
+市场流传的许多美股机器人概念名单已明显过时。截至 2026 年 12 月，三起完成交割的公开并购和一项端侧新品发布，直接改写了二级市场的核心标的归属：
+
+- **康耐视（Cognex, NASDAQ: CGNX）5 亿美元全现金收购 RealSense（2026 年 12 月交割）：** 原 Intel 旗下的 3D 深度视觉业务分拆独立后，已于 12 月初被康耐视全现金收购（剥离人脸认证后 2026 年化营收约 8,000–9,000 万美元）。叠加康耐视自身 **69.7% 毛利率**、**25.4% FCF 利润率** 与 **34.8% 去商誉 ROIC**，升级为「工业机器视觉 + 机器人 3D 深度视觉」双核，当前 EV/LTM FCF 仅 **27.6 倍**（支付 5 亿现金后备考 EV 约 84 亿美元）。
+- **AMD（NASDAQ: AMD）82 亿美元全股收购 World Labs（2026 年 11 月交割）：** 吞并李飞飞联合创立的 3D 空间智能与世界模型先锋（产品 Marble），李飞飞出任 AMD EVP 兼首席科学家，显著补齐物理仿真与世界模型短板；不过按 2026-12-21 收盘价计算，AMD 的 EV/LTM FCF 已达 **117.6 倍**。
+- **亚马逊（NASDAQ: AMZN）收购 Fauna Robotics（2026 年 3 月）+ 高通（NASDAQ: QCOM）发布 Dragonwing IQ10：** 亚马逊收购轻量交互双足团队并入个人机器人事业部；高通推出支持端侧运行最高 80B 参数模型的 Dragonwing IQ10 端侧 AI 平台并官宣对接头部整机生态，当前 EV/FCF 仅 **21.3 倍**。
+
+![2026 年底美股人形机器人：三笔改写格局的并购与四大现金流分层](assets/chart1-ma-tiers.png)
+
+## 二、SEC EDGAR 一手财报体检：真实自由现金流与估值分层（截至 2026-12-21 收盘）
+
+全部财务数据提取自 SEC EDGAR 官方 10-K/10-Q XBRL 原始财报（LTM 截至 2026Q3 / FY26），统一采用两项硬指标：**扣 SBC 后的真实自由现金流（Owner FCF = 经营现金流 - 资本开支 - 股权激励费用）** 与 **去商誉 ROIC**（总市值与 EV 单位统一为亿美元）：
+
+| 股票代码 | 公司与核心卡位 | 总市值（亿美元） | LTM 营收（亿美元 / YoY） | 毛利率 | 扣 SBC 后 Owner FCF | 去商誉 ROIC | EV / LTM FCF |
+|---|---|---:|---:|---:|---:|---:|---:|
+| **NVDA** | 英伟达（GR00T/Cosmos/Jetson） | 34,209 | 3,618 (+98.7%) | 74.9% | **+1,410 亿美元** | 86.2% | **22.9×** |
+| **CGNX** | 康耐视（机器视觉+RealSense） | 85.9 | 11.3 (+17.7%) | 69.7% | **+2.38 亿美元** | 34.8% | **27.6×** |
+| **TKR** | 铁姆肯（美产谐波+摆线减速器） | 75.5 | 48.1 (+6.7%) | 31.3% | **+4.15 亿美元** | 13.1% | **20.5×** |
+| **QCOM** | 高通（Dragonwing IQ10 端侧） | 1,772 | 431.2 (-2.6%) | 53.1% | **+52.0 亿美元** | 32.6% | **21.3×** |
+| **JBL** | 捷普（头部整机全球代工） | 333.0 | 359.5 (+20.6%) | 9.2% | **+12.3 亿美元** | 66.4% | **25.4×** |
+| **NOVT** | 诺凡特（ATI 六维力+精密电机） | 61.1 | 10.9 (+14.7%) | 44.5% | **+1.03 亿美元** | 7.6% | 48.4× |
+| **RRX** | 雷格尔（丝杠/无框/微型电机） | 113.8 | 61.5 (+4.9%) | 37.8% | **+4.58 亿美元** | 11.0% | 31.7× |
+| **AMD** | 超威半导体（并购 World Labs） | 8,387 | 454.4 (+44.3%) | 53.7% | **+50.6 亿美元** | 18.6% | 117.6× |
+| **GOOGL** | 谷歌（DeepMind / 重 AI CapEx） | 35,887 | 4,711 (+23.6%) | 60.9% | **-106.6 亿美元** | 25.8% | 174.7× |
+| **TSLA** | 特斯拉（Optimus 整机旗手） | 13,864 | 1,036 (+12.5%) | 19.3% | **-10.0 亿美元** | 5.3% | **408.4×** |
+| **AMPX** | Amprius（硅负极高比能电芯） | 12.8 | 1.26 (+112.9%) | 25.0% | -0.71 亿美元 | -50.8% | N/M |
+| **ENVX** | Enovix（硅负极电池/26Q3 裁员） | 2.6 | 0.39 (+34.6%) | 22.3% | **-1.74 亿美元** | -47.1% | N/M |
+
+![美股物理 AI 与人形机器人核心标的：SEC 现金流造血 × 估值全景矩阵](assets/chart2-sec-cashflow-matrix.png)
+
+## 三、财报揭示的三大关键分化信号
+
+1. **高倍远期期权 vs 现金牛卖水人：** 特斯拉（TSLA）EV 达 1.35 万亿美元、LTM FCF 33.0 亿美元（扣 43 亿 SBC 后 Owner FCF 为 -10.0 亿美元），408.4 倍 EV/FCF 高度预支远期期权；反观英伟达（22.9×）、康耐视（27.6×）、铁姆肯（20.5×）与高通（21.3×）均具备厚实的主业自由现金流托底。
+2. **早期研发期的订单脉冲特征：** 雷格尔（RRX）披露逾 1 亿美元商业管道，但 2026Q1 实际人形新增订单由前期约 4,000 万美元原型采购脉冲回落至约 100 万美元，且净债达 40 亿美元，说明早期试点阶段不可线性外推。
+3. **细分电池赛道的冰火分化：** 同为硅负极高比能电池，Amprius（AMPX）依托无人机放量实现 LTM 营收同比 +112.9% 至 1.26 亿美元且零负债；Enovix（ENVX）LTM 营收仅 3,890 万美元、年烧 FCF 1.29 亿美元、净债 1.17 亿美元并在 2026Q3 宣布裁员 20% 重组。
+
+## Key Q&A
+### Q: Which US listed equities acquired major physical AI or 3D vision assets in 2026?
+Cognex (CGNX) completed a USD 500M all-cash acquisition of RealSense in December 2026; AMD completed an USD 8.2B all-stock acquisition of World Labs in November 2026; Amazon (AMZN) acquired Fauna Robotics in March 2026.
+**问：2026 年有哪些美股上市公司通过并购补齐了物理 AI 或 3D 视觉能力？** 康耐视（CGNX）于 2026 年 12 月以 5 亿美元全现金完成收购 RealSense；AMD 于 2026 年 11 月以 82 亿美元全股收购 World Labs；亚马逊（AMZN）于 2026 年 3 月收购 Fauna Robotics。
+
+### Q: How do Tesla (TSLA) and NVIDIA (NVDA) compare on SEC free cash flow multiples as of Dec 2026?
+Based on SEC LTM filings through Q3 2026 and Dec 21 closing prices, Tesla trades at 408.4x EV/LTM FCF (USD 3.30B FCF; -USD 1.00B Owner FCF ex-SBC), whereas NVIDIA trades at 22.9x EV/LTM FCF (USD 148.7B FCF; USD 141.0B Owner FCF ex-SBC).
+**问：截至 2026 年底，特斯拉与英伟达在 SEC 自由现金流估值上差距有多大？** 据截至 2026Q3 的 SEC 财报与 12 月 21 日收盘价，特斯拉 EV/LTM FCF 为 408.4 倍（扣 SBC 后 Owner FCF 为 -10.0 亿美元），而英伟达 EV/LTM FCF 仅 22.9 倍（扣 SBC 后 Owner FCF 高达 1,410 亿美元）。
+
+## Primary Sources
+- [2026-12-21] SEC EDGAR 10-K / 10-Q XBRL Filings (NVDA, TSLA, GOOGL, AMD, CGNX, QCOM, TKR, NOVT, RRX, JBL, AMPX, ENVX): https://www.sec.gov/edgar/searchedgar/companysearch
+- [2026-12-02] Cognex Completes USD 500M All-Cash Acquisition of RealSense: https://www.cognex.com/company/press-room
+- [2026-11-13] AMD Completes Acquisition of World Labs: https://ir.amd.com/news-events/press-releases
+- [2026-06-01] Qualcomm Dragonwing IQ10 Edge AI Platform for Humanoid & AMR Robotics: https://www.qualcomm.com/products/internet-of-things/industrial/robotics
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
 
 ---
 

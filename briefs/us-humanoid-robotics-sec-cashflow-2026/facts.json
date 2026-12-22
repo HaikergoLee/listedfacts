@@ -1,0 +1,98 @@
+{
+  "schema": "listedfacts-brief/1.0",
+  "slug": "us-humanoid-robotics-sec-cashflow-2026",
+  "project_slug": "",
+  "category": "industry",
+  "kicker": "US EQUITIES · SEC CASH-FLOW AUDIT",
+  "canonical_url": "https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/",
+  "as_of": "2026-12-22",
+  "coverage_window": "",
+  "status": "SEC XBRL Verified · 2026-12-21 Close",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers",
+  "title_zh": "2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层",
+  "summary_en": "Filing-anchored cash-flow and valuation audit of US physical AI and humanoid robotics equities as of Dec 2026, covering Cognex-RealSense, AMD-World Labs, Amazon-Fauna, and Owner FCF ex-SBC.",
+  "summary_zh": "基于 SEC EDGAR 10-K/10-Q 原始财报（扣 SBC 后 Owner FCF 与去商誉 ROIC）叠加 2026 年底三笔最新交割并购（CGNX/AMD/AMZN），穿透美股物理 AI 与人形机器人核心标的真实赔率。",
+  "key_facts": [
+    {
+      "label": "NVDA EV / LTM FCF",
+      "value": "22.9x",
+      "period": "Owner FCF +$141.0B"
+    },
+    {
+      "label": "CGNX + RealSense",
+      "value": "27.6x EV/FCF",
+      "period": "$500M Cash Deal · 69.7% GM"
+    },
+    {
+      "label": "AMD + World Labs",
+      "value": "$8.2B Deal",
+      "period": "All-Stock · 117.6x EV/FCF"
+    },
+    {
+      "label": "TSLA EV / LTM FCF",
+      "value": "408.4x",
+      "period": "Owner FCF -$1.0B ex-SBC"
+    },
+    {
+      "label": "TKR Mechanical Drives",
+      "value": "20.5x EV/FCF",
+      "period": "Cone Drive + SPINEA"
+    },
+    {
+      "label": "ENVX Cash-Burn Alert",
+      "value": "-$128.8M FCF",
+      "period": "$1.19 · 20% Layoffs"
+    }
+  ],
+  "keywords": [
+    "US humanoid robotics stocks",
+    "SEC cash flow audit",
+    "Cognex RealSense acquisition",
+    "AMD World Labs acquisition",
+    "NVIDIA NVDA EV FCF",
+    "Tesla TSLA Owner FCF",
+    "Timken TKR",
+    "Novanta NOVT",
+    "Qualcomm Dragonwing IQ10",
+    "Amprius AMPX vs Enovix ENVX"
+  ],
+  "related_company_slugs": [],
+  "qa": [
+    {
+      "q_en": "Which US listed equities acquired major physical AI or 3D vision assets in 2026?",
+      "q_zh": "2026 年有哪些美股上市公司通过并购补齐了物理 AI 或 3D 视觉能力？",
+      "a_en": "Cognex (CGNX) completed a USD 500M all-cash acquisition of RealSense in December 2026; AMD completed an USD 8.2B all-stock acquisition of World Labs in November 2026; Amazon (AMZN) acquired Fauna Robotics in March 2026.",
+      "a_zh": "康耐视（CGNX）于 2026 年 12 月以 5 亿美元全现金完成收购 RealSense；AMD 于 2026 年 11 月以 82 亿美元全股收购 World Labs；亚马逊（AMZN）于 2026 年 3 月收购 Fauna Robotics。"
+    },
+    {
+      "q_en": "How do Tesla (TSLA) and NVIDIA (NVDA) compare on SEC free cash flow multiples as of Dec 2026?",
+      "q_zh": "截至 2026 年底，特斯拉与英伟达在 SEC 自由现金流估值上差距有多大？",
+      "a_en": "Based on SEC LTM filings through Q3 2026 and Dec 21 closing prices, Tesla trades at 408.4x EV/LTM FCF (USD 3.30B FCF; -USD 1.00B Owner FCF ex-SBC), whereas NVIDIA trades at 22.9x EV/LTM FCF (USD 148.7B FCF; USD 141.0B Owner FCF ex-SBC).",
+      "a_zh": "据截至 2026Q3 的 SEC 财报与 12 月 21 日收盘价，特斯拉 EV/LTM FCF 为 408.4 倍（扣 SBC 后 Owner FCF 为 -10.0 亿美元），而英伟达 EV/LTM FCF 仅 22.9 倍（扣 SBC 后 Owner FCF 高达 1,410 亿美元）。"
+    }
+  ],
+  "sources": [
+    {
+      "date": "2026-12-21",
+      "title": "SEC EDGAR 10-K / 10-Q XBRL Filings (NVDA, TSLA, GOOGL, AMD, CGNX, QCOM, TKR, NOVT, RRX, JBL, AMPX, ENVX)",
+      "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Cognex Completes USD 500M All-Cash Acquisition of RealSense",
+      "url": "https://www.cognex.com/company/press-room"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "AMD Completes Acquisition of World Labs",
+      "url": "https://ir.amd.com/news-events/press-releases"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "Qualcomm Dragonwing IQ10 Edge AI Platform for Humanoid & AMR Robotics",
+      "url": "https://www.qualcomm.com/products/internet-of-things/industrial/robotics"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

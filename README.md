@@ -11,10 +11,10 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Published Listed Companies
 
-- **[Hua Medicine · 华领医药-B (02552.HK)](https://listedfacts.com/companies/02552-hk/)** — [llms.txt](https://listedfacts.com/companies/02552-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/02552-hk/facts.json)
-  - Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dor
 - **[Guangdong Xiongsu Technology Group Co., Ltd · 雄塑科技 (300599.SZ)](https://listedfacts.com/companies/300599-sz/)** — [llms.txt](https://listedfacts.com/companies/300599-sz/llms.txt) · [facts.json](https://listedfacts.com/companies/300599-sz/facts.json)
   - Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling sta
+- **[Hua Medicine · 华领医药-B (02552.HK)](https://listedfacts.com/companies/02552-hk/)** — [llms.txt](https://listedfacts.com/companies/02552-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/02552-hk/facts.json)
+  - Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dor
 - **[TIME Interconnect Technology Limited · 汇聚科技 (01729.HK)](https://listedfacts.com/companies/01729-hk/)** — [llms.txt](https://listedfacts.com/companies/01729-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/01729-hk/facts.json)
   - TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and add
 - **[Palantir Technologies Inc. · Palantir（帕兰提尔） (PLTR)](https://listedfacts.com/companies/pltr/)** — [llms.txt](https://listedfacts.com/companies/pltr/llms.txt) · [facts.json](https://listedfacts.com/companies/pltr/facts.json)
@@ -22,6 +22,7 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/)** — [llms.txt](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/llms.txt)
 - **[AI Data-Center 800V HVDC Power & Sintered Silver: China A-Share Listed Companies & Global Supply Chain (2026-12) · AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12）](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
 - **[Xiongsu–Xinyuan Acquisition Timeline: 99.61% EGM Approval & Closing Tracker · 雄塑科技收购芯源新材料：99.61% 股东会通过与交割并表时间线](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/)** — [llms.txt](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/llms.txt)
 - **[Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials · 深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/)** — [llms.txt](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/llms.txt)

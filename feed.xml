@@ -6,7 +6,15 @@
   <link rel="self" type="application/atom+xml" href="https://listedfacts.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://listedfacts.com/" />
   <id>https://listedfacts.com/</id>
-  <updated>2026-12-22T04:47:14Z</updated>
+  <updated>2026-12-22T07:21:27Z</updated>
+  <entry>
+    <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
+    <id>https://listedfacts.com/companies/300599-sz/</id>
+    <updated>2026-12-22T04:47:32Z</updated>
+    <summary type="text">Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related sharehol</summary>
+    <author><name>Guangdong Xiongsu Technology Group Co., Ltd</name></author>
+  </entry>
   <entry>
     <title>Hua Medicine (02552.HK) · 华领医药-B — Investor Fact Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/02552-hk/" />
@@ -14,14 +22,6 @@
     <updated>2026-12-22T04:47:12Z</updated>
     <summary type="text">Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world&#x27;s first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA&#x27;s acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansi</summary>
     <author><name>Hua Medicine</name></author>
-  </entry>
-  <entry>
-    <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
-    <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
-    <id>https://listedfacts.com/companies/300599-sz/</id>
-    <updated>2026-12-22T04:47:12Z</updated>
-    <summary type="text">Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related sharehol</summary>
-    <author><name>Guangdong Xiongsu Technology Group Co., Ltd</name></author>
   </entry>
   <entry>
     <title>TIME Interconnect Technology Limited (01729.HK) · 汇聚科技 — Investor Fact Brief</title>
@@ -38,6 +38,14 @@
     <updated>2026-12-22T04:47:12Z</updated>
     <summary type="text">Palantir Technologies Inc. (NASDAQ: PLTR; S&amp;P 500 &amp; Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% m</summary>
     <author><name>Palantir Technologies Inc.</name></author>
+  </entry>
+  <entry>
+    <title>US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&amp;As &amp; Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层 — ListedFacts Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/" />
+    <id>https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/</id>
+    <updated>2026-12-22T07:20:37Z</updated>
+    <summary type="text">Filing-anchored cash-flow and valuation audit of US physical AI and humanoid robotics equities as of Dec 2026, covering Cognex-RealSense, AMD-World Labs, Amazon-Fauna, and Owner FCF ex-SBC. | 基于 SEC EDGAR 10-K/10-Q 原始财报（扣 SBC 后 Owner FCF 与去商誉 ROIC）叠加 2026 年底三笔最新交割并购（CGNX/AMD/AMZN），穿透美股物理 AI 与人形机器人核心标的真实赔率。</summary>
+    <author><name>ListedFacts</name></author>
   </entry>
   <entry>
     <title>AI Data-Center 800V HVDC Power &amp; Sintered Silver: China A-Share Listed Companies &amp; Global Supply Chain (2026-12) · AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12） — ListedFacts Brief</title>
