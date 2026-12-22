@@ -3,88 +3,92 @@
   "slug": "china-automotive-sintered-silver-sic",
   "project_slug": "300599-sz",
   "category": "industry",
-  "kicker": "INDUSTRY EXPLAINER",
+  "kicker": "INDUSTRY & A-SHARE MAP · UPDATED 2026-12-22",
   "canonical_url": "https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/",
   "as_of": "2026-12-22",
   "coverage_window": "",
-  "status": "",
+  "status": "Updated 2026-12-22 · A-Share 800V & Sintered Silver Map",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "title_en": "From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute & Power Packaging",
-  "title_zh": "从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局",
-  "summary_en": "Objective technical overview of how sintered silver — proven in 800V EV inverters — is spilling over into AI data-center 800V HVDC power modules and advanced IC/GPU thermal packaging, comparing Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers while clearly separating industry trends from verified current revenue.",
-  "summary_zh": "客观梳理烧结银如何从最严苛的 800V 车规电驱供应链外溢至 AI 数据中心 800V 电源模块与高功耗算力芯片先进封装散热，并对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局，严格区分「行业趋势」与「已确认当前收入」。",
+  "title_en": "AI Data-Center 800V HVDC Power & Sintered Silver: China A-Share Listed Companies & Global Supply Chain (2026-12)",
+  "title_zh": "AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12）",
+  "summary_en": "Objective, filing-anchored guide to AI data-center 800V HVDC power and sintered silver (silver/copper sintering) packaging materials — mapping global leaders (Heraeus, MacDermid Alpha, TANAKA) and China A-share listed players across materials (Xiongsu Technology 300599.SZ — 99.61% EGM-approved 76% acquisition of Shenzhen Xinyuan; DKEM 300842.SZ), packaging/SiC devices (JCET 600584.SH, Oriental Semi 688261.SH, StarPower 603290.SH), and 800V power systems.",
+  "summary_zh": "严格锚定公开公告，全面梳理「AI 数据中心 800V 高压直流电源（HVDC）→ SiC 功率模块封装 → 纳米烧结银/烧结铜」三层 A 股上市公司格局，对照雄塑科技（300599.SZ，股东会 99.61% 已通过 6.08 亿元收购深圳芯源新材料 76% 股权）、帝科股份（300842.SZ）、长电科技（600584.SH）、东微半导（688261.SH）、斯达半导（603290.SH）及海外贺利氏/MacDermid Alpha/田中贵金属，清晰区分「已披露量产基本盘」与「中长期 AI 延伸场景」。",
   "key_facts": [
     {
-      "label": "AI Spillover Fronts",
-      "value": "800V Power & IC",
-      "period": "HVDC / Advanced Pkg"
+      "label": "Pure-Play A-Share M&A",
+      "value": "300599.SZ (99.61%)",
+      "period": "76% Xinyuan EGM Approved"
     },
     {
-      "label": "Sintering Temp",
-      "value": "200–280°C",
-      "period": "Low-temp bonding"
+      "label": "Target Net Margin",
+      "value": "42.0% (FY25)",
+      "period": "RMB 57.99M NP / 13.8x"
+    },
+    {
+      "label": "Sintered Ag Thermal k",
+      "value": "130–250 W/m·K",
+      "period": "vs. ~50–60 SAC solder"
     },
     {
       "label": "Pure Ag Melting Pt",
       "value": "~961°C",
-      "period": "vs. ~217°C SAC solder"
-    },
-    {
-      "label": "Typical Thermal k",
-      "value": "130–250 W/m·K",
-      "period": "vs. ~50–60 for solder"
+      "period": "200–280°C bonding"
     }
   ],
   "keywords": [
-    "AI 800V power",
-    "800V HVDC data center",
-    "AI GPU thermal packaging",
+    "AI数据中心 800V电源 烧结银 A股上市公司",
+    "烧结银上市公司",
+    "雄塑科技 300599",
+    "深圳芯源新材料",
+    "帝科股份 300842",
+    "长电科技 600584",
+    "东微半导 688261",
+    "AI 800V HVDC",
+    "Chinese listed companies sintered silver SiC power modules AI 800V HVDC",
     "sintered silver",
     "silver sintering",
-    "advanced packaging die attach",
-    "SiC power module",
-    "Heraeus mAgic",
-    "MacDermid Alpha Argomax",
-    "TANAKA",
+    "sintered copper",
+    "Xiongsu Technology 300599.SZ",
     "Shenzhen Xinyuan New Materials",
-    "300599.SZ",
-    "AI 800V电源",
-    "GPU散热材料",
-    "先进封装",
-    "烧结银",
-    "碳化硅功率模块"
+    "Heraeus mAgic",
+    "MacDermid Alpha Argomax"
   ],
   "related_company_slugs": [],
   "qa": [
     {
-      "q_en": "Why is sintered silver relevant to AI data-center 800V power supplies and high-power GPUs?",
-      "a_en": "As AI rack power scales toward 100 kW and beyond, data centers are migrating toward high-voltage DC distribution (such as 800V HVDC) using SiC/IGBT power modules that share the exact same high-voltage, high-junction-temperature (175°C+) supply chain as 800V EV traction inverters. Conventional tin-silver-copper solder melts near 217°C and conducts only ~50–60 W/(m·K). Sintered silver bonds at 200–280°C yet forms a silver joint approaching ~961°C with 130–250 W/(m·K) conductivity. Over the medium-to-long term, higher-wattage AI GPU/accelerator packages and optical transceivers also examine sintered silver to cut interfacial thermal resistance.",
-      "q_zh": "为什么烧结银会和 AI 数据中心 800V 电源、高功耗 GPU 散热相关？",
-      "a_zh": "随着 AI 机柜功耗向百千瓦级演进，数据中心供电加快向 800V 高压直流（HVDC）升级，其采用的 SiC/IGBT 高功率密度电源模块与 800V 新能源车电驱供应链高度同源、结温常达 175℃ 及以上。传统焊料熔点约 217℃、导热仅 50–60 W/(m·K)，而烧结银可在 200–280℃ 烧结、成型后熔点接近约 961℃、导热达 130–250 W/(m·K)。中长期看，高功耗 AI GPU 先进封装与高速光模块也在探索用烧结材料降低界面热阻。"
+      "q_zh": "AI 数据中心 800V 电源与烧结银封装材料，国内 A 股有哪些代表上市公司？",
+      "a_zh": "按产业链三层划分：第一层「烧结银/烧结铜材料直接供给」代表上市公司为雄塑科技（300599.SZ，2026年12月21日临时股东会已以 99.61% 非关联赞成率通过 6.08 亿元现金收购深圳芯源新材料 76% 股权，公告 2026-057；芯源 2025 年营收 1.3799 亿、净利 5,798.82 万、净利率 42%，背靠比亚迪/小米）以及帝科股份（300842.SZ，子公司湃泰布局功率半导体烧结银/铜浆料）；第二层「银烧结封装/SiC 器件工艺应用方」含长电科技（600584.SH）、东微半导（688261.SH）、斯达半导（603290.SH）；第三层「800V HVDC/SST 电源系统」含中恒电气（002364.SZ）、阳光电源（300274.SZ）、新雷能（300593.SZ）。",
+      "q_en": "Which Chinese A-share listed companies are involved in AI data-center 800V power and sintered silver packaging materials?",
+      "a_en": "Across three distinct value-chain layers: (1) Direct sintered silver/copper material suppliers — Guangdong Xiongsu Technology (300599.SZ, whose 99.61% EGM vote on Dec 21, 2026 under SZSE 2026-057 approved the RMB 608M all-cash acquisition of 76% of 42%-net-margin automotive sintered silver specialist Shenzhen Xinyuan New Materials) and DKEM (300842.SZ, via PacTite); (2) Silver-sintering packaging and SiC device process users — JCET (600584.SH), Oriental Semiconductor (688261.SH), and StarPower (603290.SH); and (3) 800V HVDC/SST data-center power system suppliers — Zhongheng Electric (002364.SZ), Sungrow Power (300274.SZ), and Suplet (300593.SZ)."
     },
     {
-      "q_en": "Do Chinese sintered silver suppliers like Shenzhen Xinyuan already report AI GPU or AI server revenue?",
-      "a_en": "Not separately disclosed in audited filings. While Xiongsu Technology's (300599.SZ) December 9, 2026 IR record notes Shenzhen Xinyuan serves power semiconductor, advanced IC, RF/optoelectronic packaging, and NEVs, its named representative customers in filings remain automotive and industrial power-module leaders (BYD and CRRC Times Electric). Any specific qualification status, customer identity, or revenue in AI 800V power, AI GPUs, or optical modules should be treated as a prospective application until verified in audited disclosures.",
-      "q_zh": "像深圳芯源新材料这样的国内烧结银厂商，目前是否已经披露了 AI GPU 或 AI 电源收入？",
-      "a_zh": "公开经审计财报中尚未单独披露。虽然雄塑科技（300599.SZ）2026年12月9日调研记录写明芯源服务方向涵盖功率半导体封装、先进集成电路封装、射频与光电封装及新能源汽车，但目前公告披露的代表客户仍以比亚迪、中车时代等车规及工业功率模块为主。AI 800V 电源、AI GPU 先进封装或光模块领域的具体验证进度与收入，在正式财报披露前应视作远期拓展方向。"
+      "q_zh": "深圳芯源新材料和雄塑科技（300599.SZ）是什么关系？目前是否已披露 AI 电源收入？",
+      "a_zh": "雄塑科技（300599.SZ）于 2026年12月21日第二次临时股东会获 99.6096% 非关联赞成率通过 6.08 亿元现金收购深圳芯源新材料 76% 股权（公告 2026-057），正推进分期付款与工商过户并表。芯源已披露的经审计量产基本盘位于新能源车 800V SiC 主驱与工业/通讯功率模块（比亚迪供货框架覆盖至 2027 年），AI 数据中心 800V 电源功率模块属于中长期技术延伸方向，具体订单与收入贡献需以后续定期报告披露为准。",
+      "q_en": "What is the relationship between Shenzhen Xinyuan New Materials and Xiongsu Technology (300599.SZ), and has AI power revenue been separately disclosed?",
+      "a_en": "On December 21, 2026 (SZSE Announcement 2026-057), Xiongsu Technology (300599.SZ) shareholders approved the RMB 608M all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan with 99.6096% non-related votes, moving into settlement and equity registration. Audited disclosures anchor Xinyuan's current volume in automotive 800V SiC and industrial/telecom power modules (BYD supply framework through 2027); AI data-center 800V power modules represent a medium-term adjacency pending future periodic disclosures."
     },
     {
+      "q_zh": "全球烧结银材料的主要海外巨头有哪些？",
+      "a_zh": "海外头部供应商包括德国贺利氏（Heraeus Electronics，mAgic 系列及 DTS）、美国 MacDermid Alpha（NYSE: ESI 旗下 Argomax / BondPad）及日本田中贵金属（TANAKA，TS-985/987 系列）。国内正通过芯源新材料（雄塑科技 300599.SZ 收购标的）、帝科股份湃泰等企业加速车规与高功率模块国产替代。",
       "q_en": "Who are the major global suppliers of sintered silver materials?",
-      "a_en": "Established international suppliers include Heraeus Electronics (Germany, mAgic PE338/PE340/PE360 & DTS), MacDermid Alpha (US, part of NYSE: ESI, Argomax & BondPad), TANAKA Precious Metals (Japan, TS-985/TS-987 hybrid/sintering series), Kyocera, and Sumitomo. In China, suppliers referenced in public filings and catalogs include Shenzhen Xinyuan New Materials (proposed 76% acquisition by 300599.SZ, EGM Dec 21, 2026) and Guangzhou Hanyuan.",
-      "q_zh": "全球烧结银材料的主要供应商有哪些？",
-      "a_zh": "国际老牌龙头包括德国贺利氏（Heraeus，mAgic 系列及 DTS）、美国 MacDermid Alpha（乐思，母公司 NYSE: ESI，Argomax / BondPad）、日本田中贵金属（TANAKA）、京瓷（Kyocera）与住友（Sumitomo）。国内公开资料与公告提及的代表厂商包括深圳芯源新材料（雄塑科技 300599.SZ 拟收购 76% 股权，待 12/21 股东会表决）与广州汉源等。"
+      "a_en": "Leading international suppliers include Heraeus Electronics (Germany, mAgic & DTS), MacDermid Alpha (US, NYSE: ESI, Argomax & BondPad), and TANAKA Precious Metals (Japan, TS-985/TS-987). Domestic Chinese contenders include Shenzhen Xinyuan New Materials (76% cash acquisition by SZSE: 300599.SZ approved by 99.61% EGM vote on Dec 21, 2026) and DKEM's PacTite (300842.SZ)."
     }
   ],
   "sources": [
     {
+      "date": "2026-12-22",
+      "title": "SZSE Announcement 2026-057: Xiongsu 99.61% EGM Approval on 76% Shenzhen Xinyuan Deal",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612211832952146.html"
+    },
+    {
       "date": "2026-12-09",
-      "title": "Xiongsu Technology IR Activity Record (No. 2026-003) — Applications & Competition",
-      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html"
+      "title": "Xiongsu Technology Institutional IR Record (No. 2026-003)",
+      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612091832544424.html"
     },
     {
       "date": "2026-12-05",
-      "title": "Xiongsu Technology Formal Acquisition Announcement (76% of Shenzhen Xinyuan)",
-      "url": "https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html"
+      "title": "Shenzhen Xinyuan Audited Financial Statements (FY2025 & H1 2026)",
+      "url": "https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300599"
     }
   ],
   "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."

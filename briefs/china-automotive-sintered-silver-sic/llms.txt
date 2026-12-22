@@ -1,113 +1,111 @@
-# From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute & Power Packaging
+# AI Data-Center 800V HVDC Power & Sintered Silver: China A-Share Listed Companies & Global Supply Chain (2026-12)
 
-> Objective technical overview of how sintered silver — proven in 800V EV inverters — is spilling over into AI data-center 800V HVDC power modules and advanced IC/GPU thermal packaging, comparing Heraeus, MacDermid Alpha, TANAKA, and Chinese suppliers while clearly separating industry trends from verified current revenue.
-> 中文标题：从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局
-> 中文摘要：客观梳理烧结银如何从最严苛的 800V 车规电驱供应链外溢至 AI 数据中心 800V 电源模块与高功耗算力芯片先进封装散热，并对照贺利氏、MacDermid Alpha、田中贵金属及国内供应商的公开布局，严格区分「行业趋势」与「已确认当前收入」。
+> Objective, filing-anchored guide to AI data-center 800V HVDC power and sintered silver (silver/copper sintering) packaging materials — mapping global leaders (Heraeus, MacDermid Alpha, TANAKA) and China A-share listed players across materials (Xiongsu Technology 300599.SZ — 99.61% EGM-approved 76% acquisition of Shenzhen Xinyuan; DKEM 300842.SZ), packaging/SiC devices (JCET 600584.SH, Oriental Semi 688261.SH, StarPower 603290.SH), and 800V power systems.
+> 中文标题：AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12）
+> 中文摘要：严格锚定公开公告，全面梳理「AI 数据中心 800V 高压直流电源（HVDC）→ SiC 功率模块封装 → 纳米烧结银/烧结铜」三层 A 股上市公司格局，对照雄塑科技（300599.SZ，股东会 99.61% 已通过 6.08 亿元收购深圳芯源新材料 76% 股权）、帝科股份（300842.SZ）、长电科技（600584.SH）、东微半导（688261.SH）、斯达半导（603290.SH）及海外贺利氏/MacDermid Alpha/田中贵金属，清晰区分「已披露量产基本盘」与「中长期 AI 延伸场景」。
 
-- **Category**: industry (INDUSTRY EXPLAINER)
+- **Category**: industry (INDUSTRY & A-SHARE MAP · UPDATED 2026-12-22)
 - **As of**: 2026-12-22
 - **Canonical URL**: https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/
 - **Primary Company Dossier**: https://listedfacts.com/companies/300599-sz/
+- **Status**: Updated 2026-12-22 · A-Share 800V & Sintered Silver Map
 
 ## Key Verified Facts
-- **AI Spillover Fronts**: 800V Power & IC (HVDC / Advanced Pkg)
-- **Sintering Temp**: 200–280°C (Low-temp bonding)
-- **Pure Ag Melting Pt**: ~961°C (vs. ~217°C SAC solder)
-- **Typical Thermal k**: 130–250 W/m·K (vs. ~50–60 for solder)
+- **Pure-Play A-Share M&A**: 300599.SZ (99.61%) (76% Xinyuan EGM Approved)
+- **Target Net Margin**: 42.0% (FY25) (RMB 57.99M NP / 13.8x)
+- **Sintered Ag Thermal k**: 130–250 W/m·K (vs. ~50–60 SAC solder)
+- **Pure Ag Melting Pt**: ~961°C (200–280°C bonding)
 
 ## English Brief
 
-## 1. Two AI Thermal Bottlenecks Driving Supply-Chain Spillover
+## 1. Why AI Data-Center 800V HVDC Power Drives Sintered Silver Demand
 
-When investors analyze AI compute infrastructure, attention clusters around GPUs, optical transceivers, and liquid-cooled racks. Yet buried inside those systems — often just tens of microns thick — is a die-attach and interconnect layer rapidly moving to the center of thermal engineering: **sintered silver** (alongside emerging sintered copper).
+As AI compute rack power scales from tens of kilowatts toward 100 kW and megawatt-class architectures, data centers are migrating from 48V/54V busbars toward **800V High-Voltage Direct Current (HVDC)** and **Solid-State Transformer (SST)** topologies. The high-density **SiC and GaN power modules** inside 800V power conversion stages operate at **175°C+ junction temperatures**, sharing the exact same reliability and thermal-interconnect requirements as **800V EV traction inverters**.
 
-Conventional lead-free tin-silver-copper (SAC) solder hits two hard physical limits: a **melting point near ~217°C** and **thermal conductivity around ~50–60 W/(m·K)**. Two AI-era fronts are pushing past those limits:
+Conventional lead-free tin-silver-copper (SAC) solder melts near **~217°C** and conducts only **~50–60 W/(m·K)**. **Sintered silver** bonds at **200–280°C** via solid-state atomic diffusion yet forms a pure-silver joint approaching **~961°C** melting point with **130–250 W/(m·K)** thermal conductivity, drastically improving power-cycling reliability across die-attach and large-area substrate attach.
 
-1. **AI Data-Center 800V Power & Power Modules (Most Direct Spillover):** As AI rack power climbs from tens of kilowatts toward 100 kW and beyond, data-center architectures are migrating toward high-voltage DC distribution (such as **800V HVDC**). High-density power conversion modules adopt SiC and IGBT devices running at **175°C+ junction temperatures** — sharing the **exact same packaging supply chain** as 800V EV traction inverters. Near 175°C, SAC solder operates above 80% of its absolute melting point (in Kelvin), accelerating thermal-mechanical creep and cracking.
-2. **High-Power AI GPUs, Advanced Packaging & Optoelectronics (Medium-to-Long-Term Evolution):** As AI accelerator wattage rises and die/substrate areas expand, interfacial thermal resistance between the chip backside and heat spreaders/lids (e.g., high-conductivity copper or exploratory diamond-copper routes) becomes a critical bottleneck. High-speed optical transceivers and RF devices likewise demand higher-conductivity, lower-stress die-attach materials as packages shrink.
+## 2. China A-Share Listed Landscape: 800V AI Power & Sintered Silver (As of December 22, 2026)
 
-**Silver sintering** solves this via *low-temperature processing, high-temperature service*: micro- and nano-silver particles fuse via solid-state atomic diffusion at **200–280°C** (with or without pressure), yielding a silver bond approaching **~961°C** melting point and **130–250 W/(m·K)** thermal conductivity.
+Mapping statutory disclosures across all three layers of the cross-industry chain — **Materials**, **Packaging/SiC Devices**, and **800V Power Systems**:
 
-*(Note: 800V EV traction inverters and rail transit remain the largest, most demanding proven mass-production base for sintered silver today. Automotive qualification acts as the industry's toughest reliability proving ground before those same supply chains spill over into AI power supplies.)*
+| Value-Chain Layer | China A-Share Company | Ticker | Disclosed Capabilities & Filing Status | Objective Scope & Watchpoints |
+|---|---|---|---|---|
+| **Layer 1: Sintered Silver / Copper Materials (Direct Supplier)** | **Guangdong Xiongsu Technology** (acquiring 76% of **Shenzhen Xinyuan New Materials**) | **300599.SZ** | **99.61% non-related EGM approval on Dec 21, 2026 (SZSE Announcement 2026-057)** for RMB 608M all-cash acquisition of 76% of Shenzhen Xinyuan (HIT materials heritage; pre-deal backers BYD 8.50% & Xiaomi Smart Mfg Fund 8.26%). Products cover pressure/pressureless sintered silver (≥ 100–200 W/(m·K)) and sintered copper (≥ 200–250 W/(m·K)). Target audited FY25 rev RMB 137.99M / net profit **RMB 57.99M (42.0% net margin)**; H1 26 rev RMB 87.20M / OCF turned positive (RMB +4.82M) | Entering staged cash settlement & 76% equity registration for consolidation; verified commercial scale anchored in automotive 800V SiC & industrial power modules (BYD supply framework through 2027); AI 800V power is a medium-term adjacency; track RMB 121.28M receivables conversion |
+| **Layer 1: Sintered Silver / Copper Materials (Direct Supplier)** | **DKEM (Wuxi DK Electronic Materials / PacTite)** | **300842.SZ** | Disclosed semiconductor packaging pastes including pressure/pressureless sintered silver, sintered copper, and AMB brazing pastes via subsidiary PacTite | Core revenue remains solar silver paste; semiconductor packaging paste currently represents <1% of total revenue |
+| **Layer 2: Silver-Sintering Packaging & SiC Devices (Process Users)** | **JCET Group** | **600584.SH** | Disclosed pressureless/pressure-assisted silver sintering, double-sided cooling, DBC power packaging, and 800V HVDC / 2.5D vertical VCORE power module packaging solutions | Downstream OSAT packaging beneficiary rather than an independent sintered silver paste maker |
+| **Layer 2: Silver-Sintering Packaging & SiC Devices (Process Users)** | **Oriental Semiconductor** | **688261.SH** | 2026 convertible bond prospectus disclosed SiC devices for 400V/800V bus applications alongside silver sintering, double-sided cooling, and 3D packaging R&D targeting data-center power and NEVs | Track synchronized commercialization of SiC devices and sintering packaging |
+| **Layer 2: Silver-Sintering Packaging & SiC Devices (Process Users)** | **StarPower Semiconductor** | **603290.SH** | 3rd-gen SiC MOSFET power modules citing AI data-center 800V HVDC and SST application directions | Power module maker (process user), not a standalone paste supplier |
+| **Layer 3: 800V HVDC / SST Data-Center Power Systems** | **Zhongheng Electric / Sungrow Power / Suplet** | 002364 / 300274 / 300593 | Disclosed 800V HVDC power systems, EnerNeo SST converters, and ±400V/800V server power modules | Direct beneficiaries of 800V architecture rollout; do not manufacture sintered silver materials |
 
-## 2. Four Locations Inside a Modern Package
+## 3. Global Leaders vs. Domestic Suppliers (Public Specifications & Filings)
 
-1. **Die Backside (Die Attach):** Pressure-assisted or pressureless silver paste/film between SiC/IGBT or high-heat-flux die and ceramic substrate.
-2. **Die Frontside Interconnect:** Pre-silvered sintered copper foil or electrodes (e.g., Heraeus `DTS`, Alpha `BondPad`, Xinyuan `DTC`) enabling heavy copper wire/ribbon bonding in place of weaker aluminum wires.
-3. **Module Base (System-Level Attach):** Large-area bonding (often >2,000 mm²) between substrate and baseplate/heatsink.
-4. **Copper Sintering (Cu):** Substituting copper for silver to lower precious-metal exposure, at the trade-off of stricter oxidation control (nitrogen/formic acid/vacuum).
-
-## 3. Global vs. Domestic Suppliers — Public Specification Overview
-
-Compiled strictly from **manufacturer-published specifications and public exchange filings** for reference only. *Because test substrates, sample sizes, bondline thickness, and power-cycling standards differ across vendors, this table is not a performance ranking.*
-
-| Supplier | Representative Products | Disclosed Feature / Domain | Publicly Listed Parent / Status |
+| Supplier | Representative Products | Public Capabilities | Listing Status |
 |---|---|---|---|
-| **Heraeus Electronics** (Germany) | mAgic PE338 / PE340 / PE360; DTS | PE338: >200 W/(m·K), 230–280°C / 10–30 MPa; PE340 bare-Cu <230°C; full DTS front-side system | Privately held (Heraeus Group) |
-| **MacDermid Alpha** (US) | Argomax 2020 / 5022; BondPad; ActiveCopper | Die-attach pastes/films (incl. bare-Cu DBC); BondPad Cu-foil + Ag-film front-side preview (Nov 2026) | Element Solutions Inc. (NYSE: ESI) |
-| **TANAKA** (Japan) | TS-985 / TS-987 series | Hybrid & pressureless sintering (k=130–240 W/m·K), lower stress for large/mismatched dies; optoelectronic/RF catalog | Privately held (TANAKA) |
-| **Shenzhen Xinyuan** (China) | PA-100 / PF-02 / PA-400 / DTC / PA-700C | Stated scope: power semiconductor, advanced IC, RF/optoelectronic packaging & NEVs; BYD/CRRC named; FY25 rev RMB 137.99M, H1 26 RMB 87.20M | Proposed 76% acquisition by **Xiongsu Technology (300599.SZ)** *(EGM Dec 21, 2026)* |
-| **Guangzhou Hanyuan** (China) | Pressure/pressureless Ag paste, Ag film, Cu paste | Domestic multi-product sintering catalog | Privately held |
+| **Heraeus Electronics** (Germany) | mAgic PE338 / PE340 / PE360; DTS | >200 W/(m·K) conductivity; bare-Cu <230°C capability; full DTS front-side system | Private (Heraeus Group) |
+| **MacDermid Alpha** (US) | Argomax 2020 / 5022; BondPad; ActiveCopper | Full silver paste/film portfolio & copper-foil/silver-film front-side bonding | Element Solutions (NYSE: ESI) |
+| **TANAKA Precious Metals** (Japan) | TS-985 / TS-987 series | Pressureless/hybrid low-stress systems (130–240 W/(m·K)) for large-area & optical/RF | Private (TANAKA) |
+| **Shenzhen Xinyuan New Materials** (China) | PA-100A06A / PF-02A795A3 / PA-400A05 / DTC / PA-700C | Automotive-grade sintered silver & sintered copper; FY25 rev RMB 137.99M, NP RMB 57.99M (42% margin); H1 26 rev RMB 87.20M | **Guangdong Xiongsu Technology (300599.SZ)** — RMB 608M all-cash 76% acquisition **approved by 99.61% EGM vote on Dec 21, 2026 (SZSE 2026-057)** |
+| **Guangzhou Hanyuan / Qinglian Tech** (China) | Sintered silver pastes/films & copper sintering | Domestic private specialists in power-module sintering materials | Private |
 
-## 4. Two Essential Boundaries: Trend vs. Verified Revenue
+## 4. Two Essential Research Boundaries
 
-1. **Separating Industry Direction from Current Revenue:** While AI data-center 800V power and high-wattage advanced packaging represent compelling long-term addressable markets, **verified audited revenue** among China's domestic suppliers remains primarily anchored in **automotive and industrial power modules** (for example, Xinyuan's named representative clients in filings are BYD and CRRC Times Electric, with management stating the BYD supply framework runs through 2027). Any specific qualification status, customer identity, or revenue in AI 800V power, AI GPUs, or optical modules should be treated strictly as a prospective application until verified in audited filings.
-2. **Total Cost per Qualified Package Decides Winners:** Buyers optimize `(Material + Bare-Cu/Plating Savings + Equipment Throughput & Atmosphere + Yield/Scrap + Warranty Risk) ÷ Qualified Units` — not price per gram of silver paste alone. Long qualification cycles create stickiness once adopted, alongside customer-concentration and receivables-collection risks (e.g., Xinyuan's June 30, 2026 total receivables items of RMB 121.28M vs. 18M combined OCF of RMB -6.66M).
+1. **Separate Medium-Term Industry Spillover From Audited Current Revenue:** While 800V HVDC AI data-center power modules share the same SiC thermal-interconnect engineering as 800V EV traction inverters, audited disclosures from Chinese sintered silver specialists such as Shenzhen Xinyuan remain anchored in **automotive and industrial power modules** (BYD supply framework through 2027, CRRC Times Electric). Any direct AI data-center power or GPU packaging revenue must be verified through upcoming periodic filings.
+2. **Track Closing Execution, Cash Conversion & Copper-Sintering Readiness:** For Xiongsu Technology (`300599.SZ`), post-EGM verification centers on M&A loan drawdown, staged settlement, 76% equity registration, and post-closing receivables collection (RMB 121.28M at mid-2026, with H1 2026 OCF turning positive at RMB +4.82M). Suppliers maintaining both sintered silver and sintered copper roadmaps are better insulated against silver price volatility.
 
 ## 中文专题
 
-## 一、AI 时代的两大热管理瓶颈，为什么会撞上「烧结银」？
+## 一、为什么 AI 数据中心 800V 电源和高功耗芯片封装需要烧结银？
 
-当市场讨论 AI 算力基础设施时，目光大多集中在 GPU 芯片、光模块和液冷机柜上。但在这些硬件内部，有一层厚度往往只有几十微米的微观连接材料，正随着功耗飙升悄然走向台前——**烧结银（Sintered Silver）**，以及延伸出的烧结铜等纳米金属封装互连材料。这并非凭空冒出的概念，而是一场典型的**「技术从车规 800V 溢出到 AI 算力基础设施」**的供应链迁移。
+随着 AI 算力机柜单柜功耗从数十千瓦跃升至百千瓦乃至兆瓦级，数据中心供电正从传统 48V/54V 向 **800V 高压直流（HVDC）与固态变压器（SST）** 演进；其核心功率变换环节广泛采用 **SiC（碳化硅）/ GaN（氮化镓）功率模块**，结温常达 **175℃ 以上**，与 800V 新能源车电驱功率模块共用同一套高可靠性热管理封装底座。
 
-传统无铅锡银铜（SAC）焊料有两道天然物理天花板：**熔点仅约 217℃**、**导热率仅约 50–60 W/(m·K)**。进入 AI 算力时代，两个环节率先把传统焊料逼到了极限：
+传统无铅锡焊料（SAC）熔点仅约 **217℃**、导热率仅约 **50–60 W/(m·K)**，在高温高频功率循环下极易发生热疲劳与分层；而**纳米烧结银（Sintered Silver）**通过 **200–280℃ 低温烧结** 形成接近纯银（熔点约 **961℃**）的金属互连层，导热率可达 **130–250 W/(m·K)**，成为高功率密度 SiC 功率模块芯片贴装（Die-Attach）与大面积基板互连的关键材料路线。
 
-1. **AI 数据中心 800V 电源与功率模块（最直接的供应链外溢）**：随着 AI 集群单机柜功耗从十几千瓦向百千瓦乃至更高演进，数据中心供电架构正加快向高压直流（如 **800V HVDC**）升级，高功率密度电源模块大量引入 SiC / IGBT 等功率器件。**这一套高耐压、大电流、高结温（常达 175℃ 及以上）的功率封装供应链，与 800V 新能源车电驱高度同源**——结温贴近 175℃ 时，熔点 217℃ 的传统焊料已工作在绝对熔点 80% 以上，极易因热循环疲劳发生蠕变与开裂。
-2. **高功耗 AI GPU / 算力芯片先进封装与光电模块（中长期技术演进）**：新一代 AI 算力芯片功耗持续攀升、芯片与基板面积不断增大，芯片背面与散热盖/均热片（如高导热铜或前沿探索中的金刚石铜等路线）之间的界面热阻成为整体散热短板。同时，高速光模块、射频器件在小型化与高频化下，也对高导热、低应力的芯片粘接材料提出更高要求。
+## 二、AI 数据中心 800V 电源 + 烧结银：A 股上市公司三层全景对照（截至 2026-12-22）
 
-**烧结银的核心优势是「低温加工、高温服役」**：微纳米银颗粒在 **200–280℃** 下（加压或无压）发生固态原子扩散，成型后熔点接近纯银（约 **961℃**）、导热率常见于 **130–250 W/(m·K)**，大幅延长主动功率循环寿命。
+按产业链「材料 → 封装/器件工艺 → 800V 电源系统」拆解公开披露事实（严格区分材料供应方与工艺使用方）：
 
-*(注：新能源车 800V 电驱与轨交仍是当前全球烧结银最成熟、验证最严苛的量产底座——能够跑通车规级量产的材料与工艺，才更容易成为 AI 电源等高可靠场景的供应链候选。)*
+| 产业链层级 | A 股上市公司 | 代码 | 公开披露核心布局与业务口径 | 关键边界与待核验点 |
+|---|---|---|---|---|
+| **第一层：烧结银/烧结铜封装材料（直接供给）** | **雄塑科技**（收购深圳芯源新材料 76% 股权） | **300599.SZ** | **2026年12月21日临时股东会以 99.61% 非关联赞成率通过 6.08 亿元纯现金收购（深交所公告 2026-057）**。标的芯源新材料源自哈工大技术体系、获比亚迪（8.50%）与小米智造（8.26%）交易前入股，量产有压/无压烧结银（≥ 100–200 W/(m·K)）与烧结铜（≥ 200–250 W/(m·K)）；2025 年经审计营收 1.3799 亿元、净利 **5,798.82 万元（净利率 42.0%）**，2026H1 营收 8,720.28 万元、经营现金流转正至 +481.74 万元 | 正推进分期付款与 76% 股权工商过户并表；已披露量产基本盘在车规 SiC 与工业/通讯功率模块（比亚迪供货框架至 2027 年），AI 800V 电源属中长期延伸场景；需持续跟踪 1.2128 亿元应收类款项回款 |
+| **第一层：烧结银/烧结铜封装材料（直接供给）** | **帝科股份**（控股子公司湃泰 PacTite） | **300842.SZ** | 布局功率半导体芯片/模组封装用有压/无压低温烧结银、烧结铜及 AMB 陶瓷覆铜板钎焊浆料，依托电子导电浆料技术平台向第三代半导体封装延伸 | 主业仍以光伏导电银浆为主，半导体封装浆料目前占总收入比重仍较低（不足 1%），需跟踪在 AI 800V 电源功率模块中的放量节奏 |
+| **第二层：功率模块银烧结封装与 SiC 器件（工艺应用方）** | **长电科技** | **600584.SH** | 定期报告披露已采用无压及有压银烧结、双面散热、DBC 等先进功率封装工艺，并推出面向 800V HVDC 架构与 2.5D 垂直 VCORE 电源模块的封测方案 | 属于下游封测工艺与系统集成受益方，非独立烧结银材料生产商 |
+| **第二层：功率模块银烧结封装与 SiC 器件（工艺应用方）** | **东微半导** | **688261.SH** | 2026 年可转债募集说明书披露布局 SiC 器件及 400V/800V 母线应用，同步推进银烧结、双面散热与 3D 集成封装技术，面向数据中心电源与新能源车 | 关注 SiC 器件与银烧结封装同步产业化及数据中心订单兑现 |
+| **第二层：功率模块银烧结封装与 SiC 器件（工艺应用方）** | **斯达半导** | **603290.SH** | 布局第三代 SiC MOSFET 功率器件及车规/工业模块，公开提及 AI 数据中心 800V HVDC 与 SST 应用方向 | 属功率模块厂商（烧结银工艺应用方），非材料供应商 |
+| **第三层：800V HVDC / SST 数据中心电源系统** | **中恒电气 / 阳光电源 / 新雷能** | 002364 / 300274 / 300593 | 分别布局 800V HVDC 直流电源、EnerNeo 系列 SST 固态变压器及 ±400V/800V 服务器一次/二次电源模块 | 属于 800V 供电架构商业化直接受益方，本身不生产烧结银材料 |
 
-## 二、一颗封装内部，烧结技术覆盖哪 4 个位置？
+## 三、全球烧结银材料格局与国内厂商对照
 
-1. **芯片背面连接（Die Attach）**：连接 SiC/IGBT 或高热流密度芯片与陶瓷基板（有压/无压银膏或银膜）。
-2. **芯片正面互连**：在芯片表面贴合预覆银烧结铜箔或电极（如贺利氏 `DTS`、Alpha `BondPad`、芯源 `DTC`），用来承接更粗的铜线/铜带键合，替代传统铝线。
-3. **模块底部系统级连接**：基板与散热底板之间的大面积连接（常超过 2,000 mm²）。
-4. **烧结铜（铜替银降本路线）**：降低贵金属银的成本敞口，但对氮气/甲酸/真空气氛防氧化和产线节拍控制要求更严。
-
-## 三、全球格局与国内代表厂商（基于公开资料客观对照）
-
-以下整理自**各厂商公开规格表与交易所公告**（*因试样尺寸、层厚与测试标准不同，不构成性能高低排名*）：
+以下整理自各厂商公开规格表与交易所公告（因试样尺寸、层厚与测试标准不同，不构成性能高低排名）：
 
 | 厂商 | 代表产品 | 公开特征 / 服务方向 | 资本市场归属 / 状态 |
 |---|---|---|---|
 | **贺利氏 Heraeus**（德国） | mAgic PE338 / PE340 / PE360；DTS | PE338 导热 >200 W/(m·K)；PE340 支持裸铜 <230℃；完整 DTS 正面系统 | 非上市（贺利氏集团） |
-| **MacDermid Alpha**（美国） | Argomax 2020 / 5022；BondPad；ActiveCopper | 银膏/银膜全覆盖；2026年11月预告 BondPad 铜箔+银膜正面方案 | Element Solutions（NYSE: ESI） |
-| **田中贵金属 TANAKA**（日本） | TS-985 / TS-987 系列 | 无压/Hybrid 低应力体系（k=130–240），目录涵盖大尺寸失配结构及光电/高频 | 非上市（TANAKA） |
-| **深圳芯源新材料**（中国） | PA-100 / PF-02 / PA-400 / DTC / PA-700C | 调研披露服务方向含**功率半导体、先进集成电路、射频光电封装及新能源车**；2025营收 1.3799亿、2026H1 8,720.28万 | **雄塑科技（300599.SZ）**现金收购 76%（2026-12-21 股东会已 99.61% 通过，公告 2026-057）股权 *（待12/21股东会表决）* |
-| **广州汉源**（中国） | 有压/无压银膏、银膜、烧结铜膏 | 国内多品类重叠供给目录 | 非上市 |
+| **MacDermid Alpha**（美国） | Argomax 2020 / 5022；BondPad；ActiveCopper | 银膏/银膜全覆盖；推出 BondPad 铜箔+银膜正面方案 | Element Solutions（NYSE: ESI） |
+| **田中贵金属 TANAKA**（日本） | TS-985 / TS-987 系列 | 无压/Hybrid 低应力体系（k=130–240），覆盖大尺寸失配结构与光电/高频 | 非上市（TANAKA） |
+| **深圳芯源新材料**（中国） | PA-100A06A / PF-02A795A3 / PA-400A05 / DTC / PA-700C | 调研披露服务方向含**功率半导体、先进集成电路、射频光电封装及新能源车**；2025 营收 1.3799 亿、净利 5,798.82 万（42% 净利率）；2026H1 营收 8,720.28 万 | **雄塑科技（300599.SZ）** 6.08 亿现金收购 76% 股权（**2026-12-21 股东会已 99.61% 高票通过，公告 2026-057**，正推进交割并表） |
+| **广州汉源 / 清连科技**（中国） | 有压/无压银膏、银膜、低温烧结铜 | 国内专业功率半导体烧结封装材料非上市厂商 | 非上市 |
 
-## 四、研究这个赛道必须分清的两条边界
+## 四、研究 AI 800V 与烧结银赛道必须守住的两条客观边界
 
-1. **分清「行业应用趋势」与「已确认的当前收入」**：AI 数据中心 800V 电源与高功耗芯片封装是烧结银极具想象力的增量方向；但就国内厂商**已公开披露的经审计数据**而言，当前已验证的量产客户仍主要锚定**新能源汽车与工业功率模块**（如芯源公告披露的代表客户为比亚迪与中车时代，管理层称与比亚迪框架协议覆盖至 2027 年）。**在 AI 800V 电源、AI GPU 先进封装或光模块领域的具体验证进度、客户名单与收入占比，在正式财报或公告披露前均属于远期拓展线索，不能等同于当前已兑现的业绩。**
-2. **比的是「单颗合格模块/封装的总成本」，不是单克报价**：下游看重材料成本 + 表面镀层节省（裸铜适配）+ 烧结节拍与气氛能耗 + 良率返工 + 长期质保与重新认证壁垒；同时须盯紧大客户集中度与应收账款回款（如芯源 2026 年 6 月末应收类项目合计 1.2128 亿元、18 个月合计 OCF `-665.72 万元`）。
+1. **严格区分「行业技术延伸趋势」与「已审计确认的当前收入」**：AI 数据中心 800V HVDC 电源功率模块与车规 800V SiC 模块在热管理材料上高度同源，是烧结银/烧结铜极具潜力的中长期增量方向；但就目前国内已审计披露而言，像芯源新材料这样的国产烧结银厂商当前核心放量基本盘仍锚定**新能源车 800V SiC 与工业功率模块**（如比亚迪至 2027 年供货框架、中车时代等），在 AI 数据中心电源或 GPU 主芯片领域的收入贡献须以后续定期报告披露为准。
+2. **关注「并表节奏 + 现金流转化 + 铜替银演进」**：以雄塑科技收购芯源为例，99.61% 股东会通过后仍需跟踪最高 4 亿元并购贷、两期付款与 76% 股权工商过户的最终并表时点，以及 1.2128 亿元应收类款项的回款效率（2026H1 经营现金流已转正至 +481.74 万元）；同时烧结铜作为长期降本路线，提前拥有烧结银+烧结铜双矩阵的厂商更具抗周期韧性。
 
 ## Key Q&A
-### Q: Why is sintered silver relevant to AI data-center 800V power supplies and high-power GPUs?
-As AI rack power scales toward 100 kW and beyond, data centers are migrating toward high-voltage DC distribution (such as 800V HVDC) using SiC/IGBT power modules that share the exact same high-voltage, high-junction-temperature (175°C+) supply chain as 800V EV traction inverters. Conventional tin-silver-copper solder melts near 217°C and conducts only ~50–60 W/(m·K). Sintered silver bonds at 200–280°C yet forms a silver joint approaching ~961°C with 130–250 W/(m·K) conductivity. Over the medium-to-long term, higher-wattage AI GPU/accelerator packages and optical transceivers also examine sintered silver to cut interfacial thermal resistance.
-**问：为什么烧结银会和 AI 数据中心 800V 电源、高功耗 GPU 散热相关？** 随着 AI 机柜功耗向百千瓦级演进，数据中心供电加快向 800V 高压直流（HVDC）升级，其采用的 SiC/IGBT 高功率密度电源模块与 800V 新能源车电驱供应链高度同源、结温常达 175℃ 及以上。传统焊料熔点约 217℃、导热仅 50–60 W/(m·K)，而烧结银可在 200–280℃ 烧结、成型后熔点接近约 961℃、导热达 130–250 W/(m·K)。中长期看，高功耗 AI GPU 先进封装与高速光模块也在探索用烧结材料降低界面热阻。
+### Q: Which Chinese A-share listed companies are involved in AI data-center 800V power and sintered silver packaging materials?
+Across three distinct value-chain layers: (1) Direct sintered silver/copper material suppliers — Guangdong Xiongsu Technology (300599.SZ, whose 99.61% EGM vote on Dec 21, 2026 under SZSE 2026-057 approved the RMB 608M all-cash acquisition of 76% of 42%-net-margin automotive sintered silver specialist Shenzhen Xinyuan New Materials) and DKEM (300842.SZ, via PacTite); (2) Silver-sintering packaging and SiC device process users — JCET (600584.SH), Oriental Semiconductor (688261.SH), and StarPower (603290.SH); and (3) 800V HVDC/SST data-center power system suppliers — Zhongheng Electric (002364.SZ), Sungrow Power (300274.SZ), and Suplet (300593.SZ).
+**问：AI 数据中心 800V 电源与烧结银封装材料，国内 A 股有哪些代表上市公司？** 按产业链三层划分：第一层「烧结银/烧结铜材料直接供给」代表上市公司为雄塑科技（300599.SZ，2026年12月21日临时股东会已以 99.61% 非关联赞成率通过 6.08 亿元现金收购深圳芯源新材料 76% 股权，公告 2026-057；芯源 2025 年营收 1.3799 亿、净利 5,798.82 万、净利率 42%，背靠比亚迪/小米）以及帝科股份（300842.SZ，子公司湃泰布局功率半导体烧结银/铜浆料）；第二层「银烧结封装/SiC 器件工艺应用方」含长电科技（600584.SH）、东微半导（688261.SH）、斯达半导（603290.SH）；第三层「800V HVDC/SST 电源系统」含中恒电气（002364.SZ）、阳光电源（300274.SZ）、新雷能（300593.SZ）。
 
-### Q: Do Chinese sintered silver suppliers like Shenzhen Xinyuan already report AI GPU or AI server revenue?
-Not separately disclosed in audited filings. While Xiongsu Technology's (300599.SZ) December 9, 2026 IR record notes Shenzhen Xinyuan serves power semiconductor, advanced IC, RF/optoelectronic packaging, and NEVs, its named representative customers in filings remain automotive and industrial power-module leaders (BYD and CRRC Times Electric). Any specific qualification status, customer identity, or revenue in AI 800V power, AI GPUs, or optical modules should be treated as a prospective application until verified in audited disclosures.
-**问：像深圳芯源新材料这样的国内烧结银厂商，目前是否已经披露了 AI GPU 或 AI 电源收入？** 公开经审计财报中尚未单独披露。虽然雄塑科技（300599.SZ）2026年12月9日调研记录写明芯源服务方向涵盖功率半导体封装、先进集成电路封装、射频与光电封装及新能源汽车，但目前公告披露的代表客户仍以比亚迪、中车时代等车规及工业功率模块为主。AI 800V 电源、AI GPU 先进封装或光模块领域的具体验证进度与收入，在正式财报披露前应视作远期拓展方向。
+### Q: What is the relationship between Shenzhen Xinyuan New Materials and Xiongsu Technology (300599.SZ), and has AI power revenue been separately disclosed?
+On December 21, 2026 (SZSE Announcement 2026-057), Xiongsu Technology (300599.SZ) shareholders approved the RMB 608M all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan with 99.6096% non-related votes, moving into settlement and equity registration. Audited disclosures anchor Xinyuan's current volume in automotive 800V SiC and industrial/telecom power modules (BYD supply framework through 2027); AI data-center 800V power modules represent a medium-term adjacency pending future periodic disclosures.
+**问：深圳芯源新材料和雄塑科技（300599.SZ）是什么关系？目前是否已披露 AI 电源收入？** 雄塑科技（300599.SZ）于 2026年12月21日第二次临时股东会获 99.6096% 非关联赞成率通过 6.08 亿元现金收购深圳芯源新材料 76% 股权（公告 2026-057），正推进分期付款与工商过户并表。芯源已披露的经审计量产基本盘位于新能源车 800V SiC 主驱与工业/通讯功率模块（比亚迪供货框架覆盖至 2027 年），AI 数据中心 800V 电源功率模块属于中长期技术延伸方向，具体订单与收入贡献需以后续定期报告披露为准。
 
 ### Q: Who are the major global suppliers of sintered silver materials?
-Established international suppliers include Heraeus Electronics (Germany, mAgic PE338/PE340/PE360 & DTS), MacDermid Alpha (US, part of NYSE: ESI, Argomax & BondPad), TANAKA Precious Metals (Japan, TS-985/TS-987 hybrid/sintering series), Kyocera, and Sumitomo. In China, suppliers referenced in public filings and catalogs include Shenzhen Xinyuan New Materials (proposed 76% acquisition by 300599.SZ, EGM Dec 21, 2026) and Guangzhou Hanyuan.
-**问：全球烧结银材料的主要供应商有哪些？** 国际老牌龙头包括德国贺利氏（Heraeus，mAgic 系列及 DTS）、美国 MacDermid Alpha（乐思，母公司 NYSE: ESI，Argomax / BondPad）、日本田中贵金属（TANAKA）、京瓷（Kyocera）与住友（Sumitomo）。国内公开资料与公告提及的代表厂商包括深圳芯源新材料（雄塑科技 300599.SZ 拟收购 76% 股权，待 12/21 股东会表决）与广州汉源等。
+Leading international suppliers include Heraeus Electronics (Germany, mAgic & DTS), MacDermid Alpha (US, NYSE: ESI, Argomax & BondPad), and TANAKA Precious Metals (Japan, TS-985/TS-987). Domestic Chinese contenders include Shenzhen Xinyuan New Materials (76% cash acquisition by SZSE: 300599.SZ approved by 99.61% EGM vote on Dec 21, 2026) and DKEM's PacTite (300842.SZ).
+**问：全球烧结银材料的主要海外巨头有哪些？** 海外头部供应商包括德国贺利氏（Heraeus Electronics，mAgic 系列及 DTS）、美国 MacDermid Alpha（NYSE: ESI 旗下 Argomax / BondPad）及日本田中贵金属（TANAKA，TS-985/987 系列）。国内正通过芯源新材料（雄塑科技 300599.SZ 收购标的）、帝科股份湃泰等企业加速车规与高功率模块国产替代。
 
 ## Primary Sources
-- [2026-12-09] Xiongsu Technology IR Activity Record (No. 2026-003) — Applications & Competition: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
-- [2026-12-05] Xiongsu Technology Formal Acquisition Announcement (76% of Shenzhen Xinyuan): https://data.eastmoney.com/notices/detail/300599/AN202612041832387973.html
+- [2026-12-22] SZSE Announcement 2026-057: Xiongsu 99.61% EGM Approval on 76% Shenzhen Xinyuan Deal: https://data.eastmoney.com/notices/detail/300599/AN202612211832952146.html
+- [2026-12-09] Xiongsu Technology Institutional IR Record (No. 2026-003): https://data.eastmoney.com/notices/detail/300599/AN202612091832544424.html
+- [2026-12-05] Shenzhen Xinyuan Audited Financial Statements (FY2025 & H1 2026): https://www.cninfo.com.cn/new/disclosure/stock?stockCode=300599
 
 Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
