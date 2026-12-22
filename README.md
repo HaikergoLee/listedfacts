@@ -11,19 +11,19 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Published Listed Companies
 
-- **[Guangdong Xiongsu Technology Group Co., Ltd · 雄塑科技 (300599.SZ)](https://listedfacts.com/companies/300599-sz/)** — [llms.txt](https://listedfacts.com/companies/300599-sz/llms.txt) · [facts.json](https://listedfacts.com/companies/300599-sz/facts.json)
-  - Guangdong Xiongsu Technology Group Co., Ltd. (300599.SZ) is an established manufacturer of new chemical building materials transitioning into high-thermal-conductivity semiconductor packaging interconnects through the pl
-- **[Palantir Technologies Inc. · Palantir（帕兰提尔） (PLTR)](https://listedfacts.com/companies/pltr/)** — [llms.txt](https://listedfacts.com/companies/pltr/llms.txt) · [facts.json](https://listedfacts.com/companies/pltr/facts.json)
-  - Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for 
 - **[Hua Medicine · 华领医药-B (02552.HK)](https://listedfacts.com/companies/02552-hk/)** — [llms.txt](https://listedfacts.com/companies/02552-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/02552-hk/facts.json)
   - Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dor
+- **[Guangdong Xiongsu Technology Group Co., Ltd · 雄塑科技 (300599.SZ)](https://listedfacts.com/companies/300599-sz/)** — [llms.txt](https://listedfacts.com/companies/300599-sz/llms.txt) · [facts.json](https://listedfacts.com/companies/300599-sz/facts.json)
+  - Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling sta
 - **[TIME Interconnect Technology Limited · 汇聚科技 (01729.HK)](https://listedfacts.com/companies/01729-hk/)** — [llms.txt](https://listedfacts.com/companies/01729-hk/llms.txt) · [facts.json](https://listedfacts.com/companies/01729-hk/facts.json)
   - TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and add
+- **[Palantir Technologies Inc. · Palantir（帕兰提尔） (PLTR)](https://listedfacts.com/companies/pltr/)** — [llms.txt](https://listedfacts.com/companies/pltr/llms.txt) · [facts.json](https://listedfacts.com/companies/pltr/facts.json)
+  - Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for 
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[Xiongsu–Xinyuan Acquisition Timeline: 99.61% EGM Approval & Closing Tracker · 雄塑科技收购芯源新材料：99.61% 股东会通过与交割并表时间线](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/)** — [llms.txt](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/llms.txt)
 - **[From AI 800V Power to Kilowatt-Class GPUs: Sintered Silver in Compute & Power Packaging · 从 AI 800V 电源到高功耗 GPU 散热：烧结银在算力与功率封装中的技术与供应链格局](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
-- **[Xiongsu–Xinyuan Acquisition Timeline & December 21, 2026 EGM Tracker · 雄塑科技收购芯源新材料：完整时间线与 2026-12-21 临时股东会追踪](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/)** — [llms.txt](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/llms.txt)
 - **[Shenzhen Xinyuan New Materials: Sintered Silver Target Profile & Audited Financials · 深圳芯源新材料独立事实档案：烧结银业务、股东结构与审计财务](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/)** — [llms.txt](https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/llms.txt)
 
 ## AI Infrastructure & Market Daily Briefings ([All Issues](https://listedfacts.com/daily/))

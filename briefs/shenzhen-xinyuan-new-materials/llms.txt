@@ -5,7 +5,7 @@
 > 中文摘要：深圳芯源新材料（2022年成立）独立公开事实档案，汇总其烧结银/烧结铜产品矩阵、比亚迪与中车时代披露客户、交易前股权结构（含比亚迪8.50%、小米智造8.26%）及2025–2026H1经审计财务与现金流。
 
 - **Category**: target (TARGET PROFILE)
-- **As of**: 2026-12-17
+- **As of**: 2026-12-22
 - **Canonical URL**: https://listedfacts.com/briefs/shenzhen-xinyuan-new-materials/
 - **Primary Company Dossier**: https://listedfacts.com/companies/300599-sz/
 - **Status**: Proposed 76% Acquisition · EGM Dec 21, 2026
@@ -19,6 +19,8 @@
 - **Receivables Items**: RMB 121.28M (Jun 30, 2026)
 
 ## English Brief
+
+> **Latest Milestone (2026-12-22):** Xiongsu Technology (`300599.SZ`) shareholders approved the RMB 608M cash acquisition of a 76% stake in Shenzhen Xinyuan with **99.61%** non-related votes (SZSE Announcement 2026-057), advancing directly into staged settlement and consolidation.
 
 ## 1. Company Identity & Technical Background
 
@@ -63,6 +65,8 @@ Prior to the proposed 76% acquisition, founding team members and strategic indus
 - **Earnings Commitment (2026–2028):** ≥ RMB 58M (2026), ≥ RMB 122M cumulative (2026–2027), ≥ RMB 192M cumulative (2026–2028), capped at after-tax net proceeds received by committing parties.
 
 ## 中文专题
+
+> **最新进展（2026-12-22）**：雄塑科技（300599.SZ）2026 年第二次临时股东会已以 **99.61%** 非关联赞成率通过 6.08 亿元现金收购芯源新材料 76% 股权议案（深交所公告 2026-057），正式进入付款与工商过户并表倒计时。
 
 ## 一、公司身份与技术渊源
 
