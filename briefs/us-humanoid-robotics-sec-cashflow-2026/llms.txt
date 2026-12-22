@@ -28,7 +28,7 @@ Many outdated robotics stock lists still classify several key software and 3D pe
 - **Amazon (NASDAQ: AMZN) Acquired Fauna Robotics (Mar 2026):** Amazon folded lightweight bipedal developer platform Fauna Robotics (Sprout) into its Personal Robotics Group, marking direct hardware ownership beyond cloud training infrastructure.
 - **Qualcomm (NASDAQ: QCOM) Launched Dragonwing IQ10 (2026):** Designed for full-size humanoid and AMR edge inference (supporting up to 80B-parameter models on-device), Dragonwing IQ10 positions QCOM (**21.3x EV/LTM FCF**, 20.1% FCF margin) as a lower-power alternative edge silicon supplier.
 
-![2026 US Humanoid Robotics: Three Key M&As and Four Cash-Flow Valuation Tiers](assets/chart1-ma-tiers.png)
+![2026 US Humanoid Robotics: Three Key M&As and Four Cash-Flow Valuation Tiers](assets/chart1-ma-tiers-en.png)
 
 ## 2. SEC EDGAR 10-K / 10-Q Cash-Flow & Valuation Audit (As of 2026-12-21 Close)
 
@@ -49,7 +49,7 @@ To separate durable cash-generating platforms from option-priced narratives and 
 | **AMPX** | SiCore high-energy silicon-anode cells | 1.28 | 1.22 | 0.13 (+112.9%) | 25.0% | -62 (-49.1%) | -71 | -50.8% | N/M |
 | **ENVX** | Silicon-anode battery (26Q3 restructuring) | 0.26 | 0.38 | 0.04 (+34.6%) | 22.3% | -129 (-330.9%) | -174 | -47.1% | N/M |
 
-![US Physical AI & Robotics Core Equities: SEC Cash-Flow Quality vs EV/FCF Matrix](assets/chart2-sec-cashflow-matrix.png)
+![US Physical AI & Robotics Core Equities: SEC Cash-Flow Quality vs EV/FCF Matrix](assets/chart2-sec-cashflow-matrix-en.png)
 
 ## 3. Three Structural Cash-Flow Divergences Highlighted by Filings
 
