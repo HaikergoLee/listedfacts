@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://listedfacts.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://listedfacts.com/" />
   <id>https://listedfacts.com/</id>
-  <updated>2026-12-22T07:56:07Z</updated>
+  <updated>2026-12-23T00:46:06Z</updated>
   <entry>
     <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
@@ -40,10 +40,18 @@
     <author><name>Palantir Technologies Inc.</name></author>
   </entry>
   <entry>
+    <title>AI Infrastructure &amp; Market Daily (2026-12-23): Trump Weighs S.6088 &amp; ASML/CSIA Responses, SK Hynix San Jose Testbed, Yuanjie RMB 2.46B Laser Order &amp; HKEX Index · AI 基建与产业链每日公开动态（2026-12-23）：美出口管制法案待签与 ASML/中半协回应、SK 海力士硅谷建 AI 测试平台、源杰 24.6 亿激光芯片大单与港交所新指数 — ListedFacts Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/daily/2026-12-23/" />
+    <id>https://listedfacts.com/daily/2026-12-23/</id>
+    <updated>2026-12-23T00:36:37Z</updated>
+    <summary type="text">Wednesday bilingual disclosure briefing covering U.S. President Trump&#x27;s open stance on S.6088 alongside Dec 22 statements from ASML, MOFCOM, and CSIA; SK hynix&#x27;s 1–5 MW San Jose custom-HBM testbed and Ibiden&#x27;s 2035 substrate capacity outlook; HCLTech&#x27;s AMD AI Factory Hub; Yuanjie&#x27;s (688498.SH) RMB 2.46B laser chip order, Yunnan Germanium&#x27;s (002428.SZ) RMB 3.625B InP wafer plan, Xinjuhong&#x27;s (920316.BJ) IPO pricing, HKEX&#x27;s Advanced Manufacturing Index, TIME Interconnect&#x27;s (01729.HK) share filing, </summary>
+    <author><name>ListedFacts</name></author>
+  </entry>
+  <entry>
     <title>US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&amp;As &amp; Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层 — ListedFacts Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/" />
     <id>https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/</id>
-    <updated>2026-12-22T07:54:17Z</updated>
+    <updated>2026-12-22T07:58:41Z</updated>
     <summary type="text">Filing-anchored cash-flow and valuation audit of US physical AI and humanoid robotics equities as of Dec 2026, covering Cognex-RealSense, AMD-World Labs, Amazon-Fauna, and Owner FCF ex-SBC. | 基于 SEC EDGAR 10-K/10-Q 原始财报（扣 SBC 后 Owner FCF 与去商誉 ROIC）叠加 2026 年底三笔最新交割并购（CGNX/AMD/AMZN），穿透美股物理 AI 与人形机器人核心标的真实赔率。</summary>
     <author><name>ListedFacts</name></author>
   </entry>

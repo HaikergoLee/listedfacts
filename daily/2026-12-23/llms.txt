@@ -1,0 +1,94 @@
+# AI Infrastructure & Market Daily (2026-12-23): Trump Weighs S.6088 & ASML/CSIA Responses, SK Hynix San Jose Testbed, Yuanjie RMB 2.46B Laser Order & HKEX Index
+
+> Wednesday bilingual disclosure briefing covering U.S. President Trump's open stance on S.6088 alongside Dec 22 statements from ASML, MOFCOM, and CSIA; SK hynix's 1–5 MW San Jose custom-HBM testbed and Ibiden's 2035 substrate capacity outlook; HCLTech's AMD AI Factory Hub; Yuanjie's (688498.SH) RMB 2.46B laser chip order, Yunnan Germanium's (002428.SZ) RMB 3.625B InP wafer plan, Xinjuhong's (920316.BJ) IPO pricing, HKEX's Advanced Manufacturing Index, TIME Interconnect's (01729.HK) share filing, and Dec 23–26 catalysts.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-23）：美出口管制法案待签与 ASML/中半协回应、SK 海力士硅谷建 AI 测试平台、源杰 24.6 亿激光芯片大单与港交所新指数
+> 中文摘要：周三双语公开动态简报：梳理美国总统特朗普对《2026 年出口管制现代化法案》（S.6088）待签表态及 ASML、中国商务部、中国半导体行业协会 12 月 22 日回应；SK 海力士硅谷 1–5 MW 定制 HBM 验证数据中心与揖斐电至 2035 年基板排产情况；HCLTech 启动 AMD AI 工厂中心；源杰科技（688498.SH）24.6 亿元激光器芯片订单、云南锗业（002428.SZ）36.25 亿元磷化铟定增、鑫巨宏（920316.BJ）发行定价、港交所先进制造指数发布、汇聚科技（01729.HK）股份变动及 12 月 23–26 日客观日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-23
+- **Coverage Window**: 2026-12-22 Close – 2026-12-23 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-23/
+- **Status**: AI DAILY · 2026-12-23
+
+## Key Verified Facts
+- **US Export Bill (S.6088)**: Awaits White House (Trump Open / ASML & CSIA Dec 22 Responses)
+- **SK hynix AI Testbed**: 1–5 MW San Jose Lab (Custom HBM / HBM4E PoC (USD 49.5M Site))
+- **Yuanjie (688498.SH)**: RMB 2.46B Order (High-Power Laser Chips (Dec 22 Filing))
+- **Yunnan Germ. (002428.SZ)**: <= RMB 3.625B Plan (RMB 2.725B for 1M InP Wafers/Yr)
+- **Xinjuhong (920316.BJ)**: RMB 74.35 / Share (BSE Optical IPO Subscribes Dec 23)
+- **TIME Interconnect (01729.HK)**: 32,000 New Shares (HKD 1.506/sh Scheme Issue (Dec 22))
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Export Controls Modernization Act (S.6088) Awaits White House Decision; ASML, MOFCOM & CSIA Issue Dec 22 Statements**: On **December 22, 2026**, U.S. President Donald Trump left open whether he will sign **S.6088** (passed by the House 331–0 on Dec 21), telling reporters *"We'll see. I'm looking at it now. I just got it"* and stating in a *Wall Street Journal* interview that the legislation could hurt the U.S. chip industry. Separately on December 22, **ASML** stated that congressional passage of the **MATCH Act** provisions will not immediately affect operations and maintained its plan to expand **immersion DUV lithography capacity by 30% in 2027**, while flagging concerns over China servicing (China represented **23%** of Q3 2026 net system sales), intellectual property, and broader semiconductor supply chain shortages. In Beijing, China's **Ministry of Commerce (MOFCOM)** criticized the bill's extraterritorial reach and warned of resolute countermeasures if enacted, while the **China Semiconductor Industry Association (CSIA)** issued a December 22 statement urging targeted countermeasures and a review of import tariffs on U.S. semiconductor products.
+
+- **SK hynix Builds 1–5 MW Silicon Valley Custom-HBM Testbed; Ibiden Capacity Booked Toward 2035**: According to semiconductor industry disclosures reported Dec 22–23, **SK hynix** is renovating part of an approx. **10,230 sqm** facility in southern San Jose, California (acquired for **USD 49.5 million** in April 2026) to build **"SK AI Testbed,"** a staged **1 MW to 5 MW** proof-of-concept AI data center environment. The lab will run generative AI workloads across **NVIDIA** and **AMD** GPU/CPU platforms to co-validate next-generation **custom HBM** architectures (including **HBM4E** customized base dies). Elsewhere in advanced packaging, **Ibiden**—a key IC package substrate supplier to NVIDIA, Intel, and AMD—indicated that current and planned substrate capacity, including four unbuilt plants, is nearly fully booked through **2035**.
+
+- **HCLTech Launches AMD AI Factory Hub in Chennai (Dec 22 Release)**: **HCLTech** announced on December 22 the launch of an **AMD AI Factory Hub** in Chennai, India, combining HCLTech AI Factory frameworks with **AMD Instinct GPUs**, **AMD EPYC CPUs**, **AMD Ryzen AI CPUs**, and the **AMD ROCm** open software ecosystem to allow enterprises to benchmark and validate AI workloads prior to production deployment.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Yuanjie Technology (SSE STAR: 688498.SH) — Approx. RMB 2.46B High-Power Laser Chip Order (Dec 22 Filing)**: Disclosed Tuesday evening that **Yuanjie Technology** received a purchase order from Customer C for high-power laser chip products valued at approx. **RMB 2.46 billion** (tax-exclusive). This marks the optical chipmaker's second billion-yuan-scale order announcement in December, following an approx. RMB 1.78 billion Customer A order disclosed on December 15.
+
+- **Yunnan Germanium (SZSE: 002428.SZ) — Up to RMB 3.625B InP Wafer Placement & TFC Optical (300394.SZ) Cancellation (Dec 22 Filings)**: **Yunnan Germanium** proposed an A-share private placement of up to **RMB 3.625 billion**, allocating **RMB 2.725 billion** to a **1 million-piece/year (6-inch equivalent) Indium Phosphide (InP) single-crystal wafer** project (total investment RMB 3.187 billion), alongside acquiring an **8.3333%** stake in Yunnan Xinyao and working capital. Separately, **TFC Optical Communication (`300394.SZ`)** disclosed completion on Dec 21 of the cancellation of **1,195,000 repurchased shares** (0.1096% of pre-cancellation capital; total repurchase amount **RMB 150 million** at RMB 103.17–150.00/share), reducing total shares from 1.091 billion to 1.090 billion.
+
+- **Xinjuhong (BSE: 920316.BJ) IPO Pricing & MiniMax × Domestic EDA Collaboration (Dec 22)**: Precision optical component maker **Xinjuhong (`920316.BJ`)** priced its Beijing Stock Exchange IPO at **RMB 74.35/share** (9.85M new shares; approx. **RMB 732 million** gross proceeds; 30% strategic placement with affiliates of **InnoLight** and **Eoptolink** participating) ahead of its **Dec 23** subscription. Its optical module chip carriers (approx. 29% global 400G+ market share in 2025) and fiber lens arrays drove 9M 2026 revenue of RMB 1.908B (+276.36% YoY). Separately on Dec 22, **MiniMax** entered strategic partnerships with four domestic EDA firms—**Empyrean (`301269.SZ`)**, **Primarius (`688206.SH`)**, **Hongxin Micro**, and **Xpeedic**—plus the National IC Design Automation Innovation Center on AI chip-design agents, analog/digital simulation flows, and packaging.
+
+- **HKEX Launches Advanced Manufacturing Index & Watchlist Status (`01729.HK`) (Dec 22)**: **HKEX** launched the **HKEX Advanced Manufacturing Index** on December 22, tracking the 40 largest Stock Connect-eligible H-shares with A+H dual listings across semiconductors, telecom equipment, industrial machinery, and autos, alongside a licensing deal with **Fullgoal Fund Management** for an onshore ETF. Among ListedFacts tracked companies, **TIME Interconnect (`01729.HK`)** filed a statutory disclosure dated **December 22** reporting the issuance of **32,000 new ordinary shares** at **HKD 1.506/share** (`0.001%` of pre-event issued shares ex-treasury) to non-director participants under its July 24, 2023 share scheme, bringing issued shares ex-treasury to **2.240 billion** (treasury shares: 6.099 million). **Hua Medicine (`02552.HK`)** and **Palantir (`PLTR`)** logged no new material statutory filings on Dec 22.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 23–26, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Wed, Dec 23 (CST / BSE) | Xinjuhong (`920316.BJ`) | Beijing Stock Exchange IPO online and offline subscription day (RMB 74.35/share) |
+| Wed, Dec 23 (08:30 ET) | U.S. BEA / Census / DOL | Q3 2026 GDP (3rd est.), Nov Personal Income & Outlays (PCE), Nov Durable Goods Orders, Initial Jobless Claims |
+| Thu, Dec 24 (CST / HKEX) | Xihua (`06155.HK`) & Xintianxia (`06678.HK`) | HK IPO public subscription close; HKEX half-day session (closes 12:00 HKT); Southbound Connect closed afternoon Dec 24–Dec 25 |
+| Thu, Dec 24 (13:00 ET) | NYSE & Nasdaq | U.S. equity markets early close at 13:00 ET (U.S. bond market 14:00 ET) for Christmas Eve |
+| Fri, Dec 25 – Sat, Dec 26 | Global Exchanges | NYSE, Nasdaq & HKEX closed Dec 25 for Christmas Day (HKEX closed Dec 26); A-shares open normally on Fri, Dec 25 |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美《2026 年出口管制现代化法案》（S.6088）待白宫裁定；ASML、商务部及中半协同日发声（12 月 22 日）**：美东时间 **12 月 22 日**，美国总统特朗普对是否签署国会参众两院已通过的 **S.6088 法案** 保持开放态度，向记者表示“拭目以待，刚收到法案正在研究”，并在接受《华尔街日报》采访时称该法案可能损害美国芯片产业。同日，光刻机巨头 **ASML** 发布声明称美国国会通过 **MATCH 法案** 条款不会立即影响公司运营，仍维持 **2027 年浸润式 DUV 产能提升 30%** 的计划，但同时担忧其在华售后服务（2026 年 Q3 中国区占其净系统销售额 **23%**）、知识产权及全球半导体供应链短缺加剧的风险。国内方面，**中国商务部**于 12 月 22 日批评审议通过该法案系泛化“国家安全”与长臂管辖，如美方一意孤行必将坚决反制；**中国半导体行业协会**亦发表声明，恳请政府采取有力反制、对胁迫合作的境外机构实施精准制裁并重新审定美产半导体产品进口关税。
+
+- **SK 海力士在硅谷建设 1–5 MW 定制 HBM 验证数据中心；揖斐电基板产能排至 2035 年（12 月 22 日–23 日）**：据韩媒 12 月 22 日–23 日披露，**SK 海力士**正改造其于 2026 年 4 月以 **4,950 万美元** 购入的加州圣何塞南部约 **10,230 平方米** 物业，分阶段建设名为 **“SK AI Testbed”** 的 **1 至 5 MW** 概念验证型 AI 数据中心环境，计划搭载 **NVIDIA** 与 **AMD** 等多客户 GPU/CPU 平台运行生成式 AI 负载，提前协同验证下一代定制 HBM（含 **HBM4E** 定制基础裸片）的推理与带宽性能。此外，英伟达、英特尔及 AMD 核心 IC 封装基板供应商 **揖斐电（Ibiden）** 透露，涵盖 4 座在建/规划新厂在内的产能至 **2035 年** 已接近全部订满。
+
+- **HCLTech 于印度钦奈启动 AMD AI 工厂中心（12 月 22 日公告）**：**HCLTech** 于 12 月 22 日宣布在钦奈启用 **AMD AI Factory Hub**，整合 HCLTech AI Factory 工程框架与 **AMD Instinct GPU**、**AMD EPYC CPU**、**AMD Ryzen AI CPU** 及 **AMD ROCm** 开源软件生态，面向企业级客户提供量产部署前的 AI 负载验证环境。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **源杰科技（SSE 科创板: 688498.SH）收到约 24.6 亿元大功率激光器芯片订单（12 月 22 日晚间公告）**：公告披露，公司近日收到 C 客户关于大功率激光器芯片产品的采购订单，不含税金额约 **24.6 亿元**；这是继 12 月 15 日披露 A 客户约 17.8 亿元大功率激光器芯片订单后，本月内披露的第二笔十亿级大单。
+
+- **云南锗业（SZSE: 002428.SZ）拟定增不超 36.25 亿元投向磷化铟单晶片与天孚通信（300394.SZ）注销回购股份（12 月 22 日公告）**：**云南锗业**公告拟定增募资不超 **36.25 亿元**，其中 **27.25 亿元** 投入总投资 31.87 亿元的 **年产 100 万片（6 英寸当量）磷化铟单晶片** 建设项目，并用于收购云南鑫耀 **8.3333%** 股权及补流；**天孚通信**公告已于 12 月 21 日完成注销此前回购的 **119.5 万股** 股份（占注销前总股本 0.1096%，回购金额 **1.5 亿元**，成交价 103.17–150.00 元/股），总股本由 10.91 亿股减至 10.90 亿股。
+
+- **鑫巨宏（BSE: 920316.BJ）确定 74.35 元/股发行价及 MiniMax 携手四家国产 EDA 企业（12 月 22 日）**：高速光模块精密光器件厂商 **鑫巨宏** 公布北交所发行价为 **74.35 元/股**（拟发行 985 万股、募资总额约 **7.32 亿元**，战略配售占比 30%，**中际旭创**、**新易盛** 相关主体参与战配），12 月 23 日开启申购；公司 2025 年全球 400G 及以上光模块芯片基座份额约 29%，2026 年前三季度营收 19.08 亿元（同比 +276.36%）。同日，**MiniMax** 宣布与 **华大九天（301269.SZ）**、**概伦电子（688206.SH）**、**鸿芯微纳**、**芯和半导体** 及 EDA 国创中心达成战略合作，推进芯片设计智能体及模拟/数字/封装全流程智能化。
+
+- **港交所推出先进制造指数及已建档公司动态（12 月 22 日）**：**香港交易所** 12 月 22 日正式推出 **香港交易所先进制造指数**，追踪 40 家符合港股通资格且 A+H 两地上市的 H 股先进制造龙头（涵盖半导体、通讯设备、工业机械及汽车等），并与 **富国基金** 签署协议在内地开发追踪 ETF。ListedFacts 已建档公司中，**汇聚科技（01729.HK）** 于 **12 月 22 日** 披露翌日披露报表/股份发行公告，因根据 2023 年 7 月 24 日股份计划向参与人（董事除外）授出奖励/期权而发行 **3.2 万股** 普通股新股，每股发行价 **1.506 港元**（占事件前不含库存股已发行股份 0.001%），变动后不含库存股已发行股份为 **22.40 亿股**（库存股 609.9 万股）。**华领医药-B（02552.HK）** 与 **Palantir（PLTR）** 12 月 22 日无新增重大法定披露。
+
+## 三、未来 24–72 小时客观事件日历（12 月 23 日至 26 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 23 日（周三）CST / 北交所 | 鑫巨宏（920316.BJ） | 北交所网上、网下新股申购日（发行价 74.35 元/股） |
+| 12 月 23 日（周三）08:30 ET | 美国 BEA / 普查局 / 劳工部 | 美国 Q3 GDP 终值、11 月个人收支与 PCE 物价指数、11 月耐用品订单、周初请失业金 |
+| 12 月 24 日（周四）CST / 港股 | 曦华科技（06155.HK）/ 芯天下（06678.HK）/ 港交所 | 两只芯片新股港股公开发售截止；港股半日市（12:00 HKT 收市）；港股通 12 月 24 日下午至 25 日关闭 |
+| 12 月 24 日（周四）13:00 ET | 纽交所与纳斯达克 | 平安夜美股提前至 13:00 ET 收市（美债市场 14:00 ET 收市） |
+| 12 月 25 日 – 26 日 | 全球主要交易所 | 圣诞节休市：美股 12 月 25 日休市，港股 12 月 25 日–26 日休市；A 股 12 月 25 日（周五）正常开市 |
+
+## Primary Sources
+- [2026-12-23] The Straits Times — Trump leaves veto open for chip export curb Bill (S.6088): https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill
+- [2026-12-22] Securities Times (STCN) — ASML Statement on MATCH Act & MOFCOM Response: https://www.stcn.com/article/detail/4391654.html
+- [2026-12-22] iFeng / NBD — China Semiconductor Industry Association (CSIA) Dec 22 Statement: https://news.ifeng.com/c/8z4T5bAo16F
+- [2026-12-23] The Herald Business — SK hynix to build 1–5 MW AI testbed in Silicon Valley for custom HBM: https://mbiz.heraldcorp.com/article/10977856
+- [2026-12-22] PR Newswire — HCLTech launches AMD AI Factory Hub in Chennai: https://www.prnewswire.com/in/news-releases/hcltech-launches-amd-ai-factory-hub-302973597.html
+- [2026-12-22] CLS — Yuanjie (688498.SH) RMB 2.46B Order, Yunnan Germanium (002428.SZ) & TFC (300394.SZ) Filings: https://m.cls.cn/detail/2569352
+- [2026-12-22] CLS Evening Summary — Ibiden 2035 Substrate Capacity & Dec 22 Policy/Market Wrap: https://www.cls.cn/detail/2569429
+- [2026-12-22] Sina Tech — Xinjuhong (920316.BJ) BSE IPO Pricing at RMB 74.35/share: https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkezkpv4943739.shtml
+- [2026-12-22] China News — MiniMax Strategic EDA Partnership with Empyrean, Primarius & Domestic EDA Peers: https://www.chinanews.com.cn/cj/2026/12-22/10752919.shtml
+- [2026-12-22] HKEX News Release — HKEX Launches Advanced Manufacturing Index: https://www.hkex.com.hk/News/News-Release/2026/261222news?sc_lang=en
+- [2026-12-22] Sina HK / Sohu — TIME Interconnect (01729.HK) Dec 22 Share Issuance Filing: https://m.sohu.com/a/1118328590_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

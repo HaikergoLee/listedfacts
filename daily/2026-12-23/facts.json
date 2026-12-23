@@ -1,0 +1,120 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-23",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-23/",
+  "as_of": "2026-12-23",
+  "coverage_window": "2026-12-22 Close – 2026-12-23 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-23",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-23): Trump Weighs S.6088 & ASML/CSIA Responses, SK Hynix San Jose Testbed, Yuanjie RMB 2.46B Laser Order & HKEX Index",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-23）：美出口管制法案待签与 ASML/中半协回应、SK 海力士硅谷建 AI 测试平台、源杰 24.6 亿激光芯片大单与港交所新指数",
+  "summary_en": "Wednesday bilingual disclosure briefing covering U.S. President Trump's open stance on S.6088 alongside Dec 22 statements from ASML, MOFCOM, and CSIA; SK hynix's 1–5 MW San Jose custom-HBM testbed and Ibiden's 2035 substrate capacity outlook; HCLTech's AMD AI Factory Hub; Yuanjie's (688498.SH) RMB 2.46B laser chip order, Yunnan Germanium's (002428.SZ) RMB 3.625B InP wafer plan, Xinjuhong's (920316.BJ) IPO pricing, HKEX's Advanced Manufacturing Index, TIME Interconnect's (01729.HK) share filing, and Dec 23–26 catalysts.",
+  "summary_zh": "周三双语公开动态简报：梳理美国总统特朗普对《2026 年出口管制现代化法案》（S.6088）待签表态及 ASML、中国商务部、中国半导体行业协会 12 月 22 日回应；SK 海力士硅谷 1–5 MW 定制 HBM 验证数据中心与揖斐电至 2035 年基板排产情况；HCLTech 启动 AMD AI 工厂中心；源杰科技（688498.SH）24.6 亿元激光器芯片订单、云南锗业（002428.SZ）36.25 亿元磷化铟定增、鑫巨宏（920316.BJ）发行定价、港交所先进制造指数发布、汇聚科技（01729.HK）股份变动及 12 月 23–26 日客观日历。",
+  "key_facts": [
+    {
+      "label": "US Export Bill (S.6088)",
+      "value": "Awaits White House",
+      "period": "Trump Open / ASML & CSIA Dec 22 Responses"
+    },
+    {
+      "label": "SK hynix AI Testbed",
+      "value": "1–5 MW San Jose Lab",
+      "period": "Custom HBM / HBM4E PoC (USD 49.5M Site)"
+    },
+    {
+      "label": "Yuanjie (688498.SH)",
+      "value": "RMB 2.46B Order",
+      "period": "High-Power Laser Chips (Dec 22 Filing)"
+    },
+    {
+      "label": "Yunnan Germ. (002428.SZ)",
+      "value": "<= RMB 3.625B Plan",
+      "period": "RMB 2.725B for 1M InP Wafers/Yr"
+    },
+    {
+      "label": "Xinjuhong (920316.BJ)",
+      "value": "RMB 74.35 / Share",
+      "period": "BSE Optical IPO Subscribes Dec 23"
+    },
+    {
+      "label": "TIME Interconnect (01729.HK)",
+      "value": "32,000 New Shares",
+      "period": "HKD 1.506/sh Scheme Issue (Dec 22)"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Export Controls S.6088",
+    "ASML DUV Capacity",
+    "SK hynix Custom HBM",
+    "Yuanjie 688498.SH",
+    "Yunnan Germanium 002428.SZ",
+    "HKEX Advanced Manufacturing Index",
+    "TIME Interconnect 01729.HK"
+  ],
+  "related_company_slugs": [
+    "01729-hk"
+  ],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-23",
+      "title": "The Straits Times — Trump leaves veto open for chip export curb Bill (S.6088)",
+      "url": "https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Securities Times (STCN) — ASML Statement on MATCH Act & MOFCOM Response",
+      "url": "https://www.stcn.com/article/detail/4391654.html"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "iFeng / NBD — China Semiconductor Industry Association (CSIA) Dec 22 Statement",
+      "url": "https://news.ifeng.com/c/8z4T5bAo16F"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The Herald Business — SK hynix to build 1–5 MW AI testbed in Silicon Valley for custom HBM",
+      "url": "https://mbiz.heraldcorp.com/article/10977856"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "PR Newswire — HCLTech launches AMD AI Factory Hub in Chennai",
+      "url": "https://www.prnewswire.com/in/news-releases/hcltech-launches-amd-ai-factory-hub-302973597.html"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "CLS — Yuanjie (688498.SH) RMB 2.46B Order, Yunnan Germanium (002428.SZ) & TFC (300394.SZ) Filings",
+      "url": "https://m.cls.cn/detail/2569352"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "CLS Evening Summary — Ibiden 2035 Substrate Capacity & Dec 22 Policy/Market Wrap",
+      "url": "https://www.cls.cn/detail/2569429"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Sina Tech — Xinjuhong (920316.BJ) BSE IPO Pricing at RMB 74.35/share",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkezkpv4943739.shtml"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "China News — MiniMax Strategic EDA Partnership with Empyrean, Primarius & Domestic EDA Peers",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752919.shtml"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "HKEX News Release — HKEX Launches Advanced Manufacturing Index",
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/261222news?sc_lang=en"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Sina HK / Sohu — TIME Interconnect (01729.HK) Dec 22 Share Issuance Filing",
+      "url": "https://m.sohu.com/a/1118328590_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}
