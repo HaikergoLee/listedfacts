@@ -29,10 +29,11 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## AI Infrastructure & Market Daily Briefings ([All Issues](https://listedfacts.com/daily/))
 
+- **[AI Infrastructure & Market Daily (2026-12-24): US-China Truce Extended to July 2027, AWS B200 Price Hike, Injoinic RMB 648M Optical Chip Deal & CIG Buyout · AI 基建与产业链每日公开动态（2026-12-24）：中美贸易休战延至 2027 年 7 月、AWS B200 调价、英集芯 6.48 亿并购光芯片与剑桥科技全资控股](https://listedfacts.com/daily/2026-12-24/)** — [llms.txt](https://listedfacts.com/daily/2026-12-24/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-23): Trump Weighs S.6088 & ASML/CSIA Responses, SK Hynix San Jose Testbed, Yuanjie RMB 2.46B Laser Order & HKEX Index · AI 基建与产业链每日公开动态（2026-12-23）：美出口管制法案待签与 ASML/中半协回应、SK 海力士硅谷建 AI 测试平台、源杰 24.6 亿激光芯片大单与港交所新指数](https://listedfacts.com/daily/2026-12-23/)** — [llms.txt](https://listedfacts.com/daily/2026-12-23/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-22): US House Export Controls Package (331–0), BXDC USD 5B AWS JV 8-K, Bitdeer 620 MW Texas & Dahua RMB 3.694B AI Order · AI 基建与产业链每日公开动态（2026-12-22）：美众院全票通过出口管制法案、BXDC 50 亿美元 AWS 算力合资 8-K、大华 36.94 亿元 AI 超节点中标与景旺可转债](https://listedfacts.com/daily/2026-12-22/)** — [llms.txt](https://listedfacts.com/daily/2026-12-22/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-21): US BIS 47-Entity Export Rule & Neocloud Compliance, Wolfspeed-Micron USD 600M Deal, Xiechuang RMB 8B Approval & Xihua HK IPO · AI 基建与产业链每日公开动态（2026-12-21）：美 BIS 新增 47 家实体清单与云算力合规收紧、Wolfspeed-美光 6 亿美元合作、协创数据定增过会与曦华科技招股](https://listedfacts.com/daily/2026-12-21/)** — [llms.txt](https://listedfacts.com/daily/2026-12-21/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-20): Nasdaq-100 Rebalance (ANT In / CRWV & MCHP Out), Micron Q1 FY27 Record Revenue, Horizon Journey 7P & Xiongsu EGM · AI 基建与产业链每日公开动态（2026-12-20）：纳指 100 调样生效前瞻、美光 FY27Q1 业绩、地平线征程 7P 与雄塑 12/21 股东会](https://listedfacts.com/daily/2026-12-20/)** — [llms.txt](https://listedfacts.com/daily/2026-12-20/llms.txt)
 
 ---
-*Updated 2026-12-23 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
+*Updated 2026-12-24 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*

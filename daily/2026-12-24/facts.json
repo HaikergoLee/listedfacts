@@ -1,0 +1,143 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-24",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-24/",
+  "as_of": "2026-12-24",
+  "coverage_window": "2026-12-23 Close – 2026-12-24 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-24",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-24): US-China Truce Extended to July 2027, AWS B200 Price Hike, Injoinic RMB 648M Optical Chip Deal & CIG Buyout",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-24）：中美贸易休战延至 2027 年 7 月、AWS B200 调价、英集芯 6.48 亿并购光芯片与剑桥科技全资控股",
+  "summary_en": "Thursday bilingual disclosure briefing covering the six-month U.S.–China trade truce extension to July 10, 2027; AWS's Jan 7 EC2 P6-B200 Capacity Block price update ($15.629/hr), BEA Q3 2026 GDP (4.3%), SAIMEMORY's Cadence Z-Angle Memory pact, New Era's 15-year powered land lease, and NYT/Nasdaq reporting on SpaceX–NVIDIA; A-share filings from Injoinic (688209.SH), CIG (603083.SH/06166.HK), Jingce (300567.SZ), Zhejiang Nature (605080.SH), Hwatsing (688120.SH), and InnoLight (300308.SZ); HKEX AHT extension plans; and Dec 24–27 holiday schedules.",
+  "summary_zh": "周四双语公开动态简报：梳理中美双边贸易休战协议（釜山协议）延长六个月至 2027 年 7 月 10 日；AWS 公布 P6-B200 容量块 1 月 7 日调价至每加速器小时 15.629 美元、美 Q3 GDP 终值 4.3%、软银旗下 SAIMEMORY 采用 Cadence 开发 ZAM 高带宽内存、New Era 签署 15 年带电土地租约及外媒报道 SpaceX–英伟达硬件采购；A 股英集芯（688209.SH）6.48 亿元控股亿芯源切入光通信芯片、剑桥科技（603083.SH/06166.HK）1.78 亿元全资控股浙江剑桥、精测电子（300567.SZ）引入小米智造增资、浙江自然（605080.SH）磷化铟备案、华海清科（688120.SH）ETF 举牌、中际旭创（300308.SZ）回购及港交所夜盘延长规划与 12 月 24–27 日休市日历。",
+  "key_facts": [
+    {
+      "label": "US-China Trade Truce",
+      "value": "Extended to Jul 10, 2027",
+      "period": "6-Month Busan Agreement Extension (Dec 23)"
+    },
+    {
+      "label": "AWS EC2 P6-B200 Rate",
+      "value": "USD 15.629 / GPU-hr",
+      "period": "Capacity Blocks Effective Jan 7, 2027"
+    },
+    {
+      "label": "US Q3 2026 Real GDP",
+      "value": "4.3% Annualized",
+      "period": "BEA 3rd Estimate (Core PCE 2.6%, Dec 23)"
+    },
+    {
+      "label": "Injoinic (688209.SH)",
+      "value": "RMB 648M for 65%",
+      "period": "Xiamen Yixinyuan Optical IC Deal (Dec 23)"
+    },
+    {
+      "label": "CIG (603083.SH / 06166.HK)",
+      "value": "RMB 178M for 33.33%",
+      "period": "100% Ownership of Zhejiang Cambridge (Dec 23)"
+    },
+    {
+      "label": "Jingce (300567.SZ) Sub",
+      "value": "RMB 250M Increase",
+      "period": "Xiaomi Zhizao 8% / CETC 4% in Wuhan Jinghong"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "US-China Trade Truce",
+    "AWS P6-B200 Pricing",
+    "Injoinic 688209.SH",
+    "CIG 603083.SH",
+    "Jingce 300567.SZ",
+    "Zhejiang Nature InP",
+    "HKEX After-Hours Trading"
+  ],
+  "related_company_slugs": [],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-23",
+      "title": "The Guardian — US and China extend bilateral trade truce by six months to July 2027",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "AWS — Amazon EC2 Capacity Blocks for ML Pricing (P6-B200 Jan 7, 2027 Update)",
+      "url": "https://aws.amazon.com/ec2/capacityblocks/pricing/"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "U.S. BEA — Gross Domestic Product, 3rd Quarter 2026 (Third Estimate)",
+      "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "U.S. BEA — Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/data/income-saving/personal-income"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "SAIMEMORY Corp. — Selects Cadence Semiconductor Design Platform for Z-Angle Memory",
+      "url": "https://www.saimemory.co.jp/en/news/notices/20261223_01/"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "GlobeNewswire — New Era Energy & Digital Signs 15-Year Triple-Net Powered Land Lease",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Nasdaq — Stock Market Today Dec 23: NVIDIA Rises on Reports of $250B SpaceX Chip Order",
+      "url": "https://www.nasdaq.com/articles/stock-market-today-dec-23-nvidia-rises-reports-250-billion-spacex-chip-order"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Securities Times (STCN) — Injoinic (688209.SH) RMB 648M Controlling Acquisition of Xiamen Yixinyuan",
+      "url": "https://www.stcn.com/article/detail/4393485.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "CLS — CIG (603083.SH / 06166.HK) RMB 178M Auction Win for 33.33% Zhejiang Cambridge",
+      "url": "https://www.cls.cn/detail/2570898"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "NBD — Jingce Electronic (300567.SZ) Wuhan Jinghong RMB 250M Capital Increase with Xiaomi & CETC",
+      "url": "https://www.nbd.com.cn/articles/2026-12-23/4685628.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "China.com — Zhejiang Nature (605080.SH) Shanghai Semiconductor InP/GaSb Project Filing",
+      "url": "https://hea.china.com/articles/20261223/202612232003331.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "STAR Market Daily — STAR Semiconductor ETF Raises Stakes in Hwatsing (688120.SH) & Peers",
+      "url": "https://www.chinastarmarket.cn/detail/2570740"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Moomoo / HKEX Filing Summary — Zhongji InnoLight (300308.SZ) Dec 23 Share Repurchase",
+      "url": "https://www.moomoo.com/ja/news/post/1008392023/on-december-23-zhongji-innolight-03308-repurchased-132700-a-shares"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Finet HK — HKEX Plans Derivatives After-Hours Trading Extension to 04:15 HKT from March 2027",
+      "url": "https://www.finet.com.cn/news/6b2b931c23082955d1d1a6e7.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "NBD — HKEX OTC Clear USD/CNH CCS Clearing Volume Hits Record USD 124.7B in 2026",
+      "url": "https://www.nbd.com.cn/articles/2026-12-23/4685795.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "HKEX Circular — Trading Arrangements for Christmas & Holiday Calendar",
+      "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/cc_SEHK_CT_075_2025.pdf"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

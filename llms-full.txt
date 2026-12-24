@@ -1,12 +1,12 @@
 # ListedFacts — Complete AI Corpus (llms-full.txt)
 
-> Updated: 2026-12-23 | Companies: 4 | Source: Public Exchange Disclosures
+> Updated: 2026-12-24 | Companies: 4 | Source: Public Exchange Disclosures
 
 ---
 
 # Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
 
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-23
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-24
 > Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related shareholders overwhelmingly approved the acquisition with 99.6096% of valid votes (99.6018% among minority voters), advancing the all-cash deal directly into staged settlement and financial consolidation.
 > 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。
 
@@ -87,7 +87,7 @@ A (ZH): 因属纯现金收购，无需证监会重组委前置审批，后续依
 
 # Hua Medicine (华领医药-B) — 02552.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-23
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-24
 > Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets; core patent exclusivity has been extended by 5 years to April 2034 (note: FY2025 headline profit included a one-off RMB 1,243.5 million non-cash contract liability release following termination of the Bayer agreement).
 > 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局；核心专利期限已获批延长 5 年至 2034 年 4 月（注：2025 年表观盈利含终止拜耳合作后一次性确认人民币 12.435 亿元未摊销合同负债，2026H1 经营性现金流尚未转正）。
 
@@ -172,7 +172,7 @@ A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导
 
 # TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-23
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-24
 > Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
 > 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
 
@@ -260,7 +260,7 @@ A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%�
 
 # Palantir Technologies Inc. (Palantir（帕兰提尔）) — PLTR
 
-> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-23
+> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-24
 > Positioning (EN): Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.
 > 定位 (ZH): Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。
 
@@ -790,6 +790,108 @@ No. In Xiongsu's December 9, 2026 IR record, management stated Xinyuan's sintere
 - [2026-12-05] 雄塑科技：深圳芯源新材料2025年度及2026年1-6月审计报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387985.html
 - [2026-12-05] 雄塑科技：深圳芯源新材料股东全部权益价值资产评估报告: https://data.eastmoney.com/notices/detail/300599/AN202612041832387970.html
 - [2026-12-09] 雄塑科技：2026年12月9日投资者关系活动记录表（编号 2026-003）: https://data.eastmoney.com/notices/detail/300599/AN202612091832533711.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
+
+---
+
+# AI Infrastructure & Market Daily (2026-12-24): US-China Truce Extended to July 2027, AWS B200 Price Hike, Injoinic RMB 648M Optical Chip Deal & CIG Buyout
+
+> Thursday bilingual disclosure briefing covering the six-month U.S.–China trade truce extension to July 10, 2027; AWS's Jan 7 EC2 P6-B200 Capacity Block price update ($15.629/hr), BEA Q3 2026 GDP (4.3%), SAIMEMORY's Cadence Z-Angle Memory pact, New Era's 15-year powered land lease, and NYT/Nasdaq reporting on SpaceX–NVIDIA; A-share filings from Injoinic (688209.SH), CIG (603083.SH/06166.HK), Jingce (300567.SZ), Zhejiang Nature (605080.SH), Hwatsing (688120.SH), and InnoLight (300308.SZ); HKEX AHT extension plans; and Dec 24–27 holiday schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-24）：中美贸易休战延至 2027 年 7 月、AWS B200 调价、英集芯 6.48 亿并购光芯片与剑桥科技全资控股
+> 中文摘要：周四双语公开动态简报：梳理中美双边贸易休战协议（釜山协议）延长六个月至 2027 年 7 月 10 日；AWS 公布 P6-B200 容量块 1 月 7 日调价至每加速器小时 15.629 美元、美 Q3 GDP 终值 4.3%、软银旗下 SAIMEMORY 采用 Cadence 开发 ZAM 高带宽内存、New Era 签署 15 年带电土地租约及外媒报道 SpaceX–英伟达硬件采购；A 股英集芯（688209.SH）6.48 亿元控股亿芯源切入光通信芯片、剑桥科技（603083.SH/06166.HK）1.78 亿元全资控股浙江剑桥、精测电子（300567.SZ）引入小米智造增资、浙江自然（605080.SH）磷化铟备案、华海清科（688120.SH）ETF 举牌、中际旭创（300308.SZ）回购及港交所夜盘延长规划与 12 月 24–27 日休市日历。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-24
+- **Coverage Window**: 2026-12-23 Close – 2026-12-24 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-24/
+- **Status**: AI DAILY · 2026-12-24
+
+## Key Verified Facts
+- **US-China Trade Truce**: Extended to Jul 10, 2027 (6-Month Busan Agreement Extension (Dec 23))
+- **AWS EC2 P6-B200 Rate**: USD 15.629 / GPU-hr (Capacity Blocks Effective Jan 7, 2027)
+- **US Q3 2026 Real GDP**: 4.3% Annualized (BEA 3rd Estimate (Core PCE 2.6%, Dec 23))
+- **Injoinic (688209.SH)**: RMB 648M for 65% (Xiamen Yixinyuan Optical IC Deal (Dec 23))
+- **CIG (603083.SH / 06166.HK)**: RMB 178M for 33.33% (100% Ownership of Zhejiang Cambridge (Dec 23))
+- **Jingce (300567.SZ) Sub**: RMB 250M Increase (Xiaomi Zhizao 8% / CETC 4% in Wuhan Jinghong)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S.–China Trade Truce Extended Six Months to July 10, 2027 (Dec 23 Announcement)**: On **December 23, 2026**, U.S. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced a six-month extension of the U.S.–China bilateral trade truce (the **Busan Agreement**), moving its expiration from January 2027 to **July 10, 2027**. The framework maintains lower bilateral tariff levels and eases restrictions on critical inputs including Chinese rare earth elements, even as separate U.S. semiconductor export legislation (**S.6088**) remains pending White House review.
+
+- **AWS P6-B200 Capacity Block Rate Update & BEA Q3 GDP / Nov Outlays (Dec 23)**: According to **AWS** EC2 Capacity Blocks for ML pricing disclosures, the hourly rate per accelerator for **P6-B200** (NVIDIA Blackwell B200) reservations will increase to **$15.629** effective **January 7, 2027** (up approx. 10% from the $14.208 rate set in October 2026) across available regions excluding Asia Pacific (Mumbai and Hyderabad); On-Demand and Savings Plans pricing are separate. On the macro front, the **U.S. Bureau of Economic Analysis (BEA)** released its third estimate of **Q3 2026 real GDP** on Dec 23 at **4.3%** annualized (unrevised from the second estimate, up from 2.2% in Q2, with upward revisions to business equipment investment and exports), while Q3 **PCE** and **Core PCE** price indices were revised up 0.1 pp to **2.2%** and **2.6%**, respectively. November 2026 personal income rose **0.3%** MoM (+$94.3 billion) and PCE rose **0.4%** MoM (+$89.2 billion).
+
+- **Next-Gen Memory, Powered Land & Hardware Procurement Updates (Dec 23)**: SoftBank subsidiary **SAIMEMORY Corp.** announced on Dec 23 that it selected **Cadence**'s semiconductor design platform to develop **Z-Angle Memory (ZAM)**, a high-capacity, high-bandwidth memory architecture aimed at data center AI model training and inference. Separately, **New Era Energy & Digital** disclosed via GlobeNewswire on Dec 23 a **15-year** triple-net powered land lease agreement with a leading AI company supporting modular, phased data center deployment with self-generated power. In market reporting on Dec 23, *The New York Times* and Nasdaq reported that **SpaceX** is slated to purchase approx. **$250 billion** in AI hardware from **NVIDIA** in 2027 (supported in part by a ~$51.3 billion equipment-leasing facility signed earlier in December); NVIDIA (**NVDA**, +4.36%), Broadcom (**AVGO**, +2.75%), and AMD (**AMD**, +2.52%) closed higher in Dec 23 U.S. trading.
+
+## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
+
+- **Injoinic (`688209.SH`) — RMB 648M Controlling Acquisition of Optical Chipmaker Yixinyuan (Dec 23 Evening Filing)**: **Injoinic** disclosed on Dec 23 a package transaction totaling approx. **RMB 648 million** (RMB 647.9988 million) via share transfer agreements (RMB 588 million), public exchange bidding (RMB 59.9999 million), and a targeted capital reserve conversion to acquire **65.00%** (or 63.55% minimum depending on the state-owned public tranche) of **Xiamen Yixinyuan Semiconductor**. Yixinyuan develops high-speed optical communication chips (TIAs, integrated transceivers), LiDAR transceiver ICs, and MCUs deployed in data center optical modules, PON, and 5G networks for customers including Hisense, Accelink, and Eoptolink. Injoinic plans to apply for up to **RMB 454 million** in bank M&A loans; performance-commitment parties pledged cumulative adjusted net profit of at least **RMB 222 million** across 2027–2030.
+
+- **Cambridge Industries Group / CIG (`603083.SH` / `06166.HK`) — RMB 178M Optical Module Subsidiary Buyout (Dec 23 Filing)**: **CIG** disclosed on Dec 23 that it won a public auction at the Zhejiang Equity Exchange Jiaxing branch for **RMB 178 million** (approx. RMB 177.94 million) to acquire the remaining **33.33%** stake in **Zhejiang Cambridge Communication Equipment**, converting the high-speed optical module (800G/1.6T) and ICT access subsidiary into a **100% wholly-owned unit**.
+
+- **Jingce Electronic (`300567.SZ`) — RMB 250M Semiconductor Test Funding & Zhejiang Nature (`605080.SH`) — InP/GaSb Filing (Dec 23)**: **Jingce Electronic** announced that semiconductor ATE/CP/FT test-equipment subsidiary **Wuhan Jinghong** will raise **RMB 250 million** (adding RMB 37.5 million in registered capital to RMB 187.5 million at RMB 6.6667 per RMB 1 registered capital), subscribed by **Jingce** (RMB 100 million; post-deal stake 56%), **Beijing Xiaomi Zhizao Equity Investment Fund** (RMB 100 million; **8%** stake), and **CETC (Suzhou) AI Industry Fund** (RMB 50 million; **4%** stake). Separately, **Zhejiang Nature (`605080.SH`)** disclosed that its wholly-owned subsidiary completed registration as **Shanghai Daziran Semiconductor Technology** and received Songjiang NDRC filing approval for a **RMB 210 million**, two-phase **200,000-wafer/year** substrate project (**150,000 InP** and **50,000 GaSb** wafers) targeting 800G/1.6T optical module laser substrates.
+
+- **STAR Semiconductor ETF Filings (`688120.SH`), InnoLight (`300308.SZ`) Buyback & HKEX Market/IPO Updates (Dec 23)**: Multiple STAR-board semiconductor equipment and materials firms—including **Hwatsing (`688120.SH`)**, where **ChinaAMC STAR Semiconductor ETF** raised its stake from **5.00% to 6.13%**, plus Kingsemi, Anji, and Aisen—filed Dec 23 equity-change notices as the ETF reached **RMB 71.6 billion** AUM on Dec 22. **Zhongji InnoLight (`300308.SZ`)** disclosed repurchasing **132,700 A-shares** on Dec 23 for approx. **RMB 50.00 million** (RMB 49.9989 million at RMB 375.92–378.08/share) for treasury. **Minglida (`301268.SZ`)** issued an unusual-trading clarification noting that robotics and liquid-cooling products account for an extremely low proportion of revenue. In Hong Kong, **HKEX** announced plans on Dec 23 to extend derivatives **After-Hours Trading (AHT)** to **04:15 HKT** as early as **March 15, 2027** (and potentially **05:15 HKT** in Nov 2027), while **OTC Clear** reported record 2026 USD/CNH CCS clearing volume of **USD 124.7 billion** through Dec 21. In HK IPOs, **Xihua Technology (`06155.HK`)** (priced at HKD 38.88/share) reached approx. 1,122x margin subscription as of Dec 23 morning ahead of today's Dec 24 noon close alongside **Xintianxia (`06678.HK`)**. ListedFacts watchlist companies (`01729.HK`, `300599.SZ`, `02552.HK`, `PLTR`) logged no new material statutory filings on Dec 23.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 24–27, 2026)
+
+| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
+|---|---|---|
+| Thu, Dec 24 (12:00 HKT / HKEX) | Xihua (`06155.HK`) & Xintianxia (`06678.HK`) / HKEX | HK IPO public offer closes at noon; HKEX half-day trading closes 12:00 HKT (non-settlement day); Southbound Connect closed afternoon Dec 24–Dec 25 |
+| Thu, Dec 24 (CST / A-Shares) | SSE / SZSE / BSE | Full normal A-share trading session on Christmas Eve |
+| Thu, Dec 24 (13:00 ET / US) | NYSE & Nasdaq | U.S. equity markets early close at 13:00 ET (U.S. bond market closes 14:00 ET) for Christmas Eve |
+| Fri, Dec 25 (Global) | NYSE, Nasdaq, HKEX & BSE | U.S. and Hong Kong markets closed for Christmas Day; A-shares open normally; Xinjuhong (`920316.BJ`) BSE IPO subscription refund day (allotment results due Mon, Dec 28) |
+| Sat, Dec 26 – Sun, Dec 27 | Global Exchanges | Weekend; HKEX Boxing Day (Dec 26). Normal HKEX & Southbound Connect trading resume Mon, Dec 28 (Xihua & Xintianxia scheduled to list Dec 30) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **中美双边贸易休战协议（釜山协议）延长六个月至 2027 年 7 月 10 日（12 月 23 日公告）**：美东时间 **12 月 23 日**，美国财政部长斯科特·贝森特与美国贸易代表贾米森·格里尔宣布，中美双方同意将原定于 2027 年 1 月到期的双边贸易休战协议延长六个月至 **2027 年 7 月 10 日**，延续较低双边关税并维持中方稀土等关键物项出口限制的缓和安排；与此同时，美方国会涉先进芯片出口法案 **S.6088** 仍待白宫最终签批。
+
+- **AWS 调整 P6-B200 容量块定价与美 Q3 GDP / 11 月收支数据发布（12 月 23 日）**：据 **AWS** EC2 机器学习容量块（Capacity Blocks for ML）官方定价更新，自 **2027 年 1 月 7 日** 起，**P6-B200**（NVIDIA Blackwell B200）实例按小时预订费率将调整为 **每加速器小时 15.629 美元**（较 2026 年 10 月设定的 14.208 美元上调约 10%，适用于除孟买和海得拉巴之外的可用区；按需及 Savings Plans 定价另计）。宏观数据方面，**美国商务部经济分析局（BEA）** 于 12 月 23 日公布 2026 年 Q3 实际 GDP 终值折合年率增长 **4.3%**（与修正值持平，高于 Q2 的 2.2%，商业设备投资与出口分项上修），Q3 PCE 与核心 PCE 物价指数分别上修 0.1 个百分点至 **2.2%** 与 **2.6%**；同期公布的 11 月个人收入环比增长 **0.3%**（+943 亿美元），个人消费支出（PCE）环比增长 **0.4%**（+892 亿美元）。
+
+- **新型内存架构、带电数据中心用地与硬件采购动态（12 月 23 日）**：软银旗下 **SAIMEMORY Corp.** 于 12 月 23 日宣布选用 **Cadence** 半导体设计平台研发面向数据中心 AI 训练与推理的高容量高带宽内存架构 **Z-Angle Memory（ZAM）**。同日，**New Era Energy & Digital** 通过 GlobeNewswire 披露与一家头部 AI 企业签署为期 **15 年** 的三净（triple-net）带电土地租赁协议，用于分阶段模块化部署自发电数据中心。此外，据《纽约时报》及 Nasdaq 12 月 23 日报道，**SpaceX** 计划于 2027 年向 **英伟达（NVIDIA）** 采购约 **2,500 亿美元** AI 硬件（部分依托 12 月早些时候签署的约 513 亿美元设备租赁融资）；12 月 23 日美股收盘，英伟达（**NVDA**）涨 4.36%，博通（**AVGO**）涨 2.75%，AMD 涨 2.52%。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **英集芯（688209.SH）拟斥资约 6.48 亿元控股高速光通信芯片厂商亿芯源（12 月 23 日晚间公告）**：公告披露，公司拟通过协议转让（5.88 亿元）、公开进场竞拍（5,999.99 万元）及定向转增一揽子交易，以合计 **6.48 亿元**（64,799.88 万元）对价取得厦门亿芯源半导体科技有限公司 **65.00%** 股权（若部分国资股未全数竞得则最低为 63.55%，仍实现并表控股），并拟申请不超 **4.54 亿元** 银行并购贷款。亿芯源主营高速光通信芯片（TIA 跨阻放大器、收发合一芯片）、激光雷达收发芯片及 MCU，下游客户覆盖海信、光迅科技、新易盛等光模块厂商；业绩承诺方承诺 2027–2030 年累计扣非前后孰低净利润不低于 **2.22 亿元**。
+
+- **剑桥科技（603083.SH / 06166.HK）1.78 亿元竞得浙江剑桥余下 33.33% 股权实现全资控股（12 月 23 日公告）**：公司公告于浙江产权交易所嘉兴分中心以 **1.78 亿元**（约 17,793.7 万元）公开竞得嘉善中新产投所持浙江剑桥通信设备有限公司全部 **33.33%** 股权并签署转让协议，交易后浙江剑桥由控股变为 **100% 全资子公司**，继续强化 800G/1.6T 高速光模块及宽带接入终端制造协同。
+
+- **精测电子（300567.SZ）半导体测试子公司引入小米智造增资及浙江自然（605080.SH）磷化铟备案落地（12 月 23 日）**：**精测电子**公告，控股子公司武汉精鸿拟以每 1 元注册资本 6.6667 元的价格增资 **2.5 亿元**（新增注册资本 3,750 万元至 1.875 亿元），其中精测电子出资 1 亿元（投后持股降至 56%）、**北京小米智造股权投资基金**出资 1 亿元（持股 **8%**）、**中电科（苏州）人工智能产业基金**出资 5,000 万元（持股 **4%**），加码半导体 ATE/CP/FT 测试设备。同日，**浙江自然（605080.SH）** 公告全资子公司已完成工商更名为“上海大自然半导体科技有限公司”并取得松江区发改委备案，拟总投资 **2.1 亿元** 分两期建设年产 **20 万片** 衬底项目（含 **15 万片磷化铟**、**5 万片锑化镓**），切入 800G/1.6T 光模块激光器核心基底材料。
+
+- **科创半导体 ETF 增持潮、中际旭创（300308.SZ）回购及港交所夜盘延长规划（12 月 23 日）**：因科创半导体 ETF 华夏规模截至 12 月 22 日突破 **716 亿元**，**华海清科（688120.SH）**（ETF 持股比例由 **5.00%** 升至 **6.13%**）、芯源微、安集科技、艾森股份等 12 月 23 日晚间密集披露权益变动。**中际旭创（300308.SZ）** 披露于 12 月 23 日以 **4,999.89 万元** 回购 **13.27 万股** A 股库存股（成交价 375.92–378.08 元/股）；**铭利达（301268.SZ）** 发布异动澄清，指出机器人及液冷业务收入占比极低。港股方面，**港交所** 12 月 23 日公告拟最快于 **2027 年 3 月 15 日** 将衍生品收市后交易（AHT）由凌晨 3:00 延至 **4:15**（2027 年 11 月或延至 5:15），**场外结算公司（OTC Clear）** 2026 年至 12 月 21 日美元兑离岸人民币 CCS 清算量达 **1,247 亿美元** 创新高。新股 **曦华科技（06155.HK）**（发行价 38.88 港元）截至 12 月 23 日上午公开融资申购约 1,122 倍，与 **芯天下（06678.HK）** 同于今日（12 月 24 日）中午截飞。ListedFacts 已建档公司（`01729.HK`、`300599.SZ`、`02552.HK`、`PLTR`）12 月 23 日均无新增重大法定披露。
+
+## 三、未来 24–72 小时客观事件日历（12 月 24 日至 27 日）
+
+| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
+|---|---|---|
+| 12 月 24 日（周四）12:00 HKT / 港股 | 曦华科技（06155.HK）/ 芯天下（06678.HK）/ 港交所 | 两只芯片新股港股公开发售中午截飞；港股平安夜半日市（12:00 HKT 收市，非交收日）；南向港股通 24 日下午至 25 日暂停 |
+| 12 月 24 日（周四）CST / A 股 | 上交所 / 深交所 / 北交所 | A 股正常全天交易 |
+| 12 月 24 日（周四）13:00 ET / 美股 | 纽交所与纳斯达克 | 平安夜美股提前至 13:00 ET 收市（美债市场 14:00 ET 收市） |
+| 12 月 25 日（周五）全球 | 纽交所、纳斯达克、港交所 / 北交所 | 美股与港股圣诞节全天休市；A 股正常开市；鑫巨宏（920316.BJ）北交所新股申购资金退款日（发行结果定于 12 月 28 日公告） |
+| 12 月 26 日 – 27 日 | 全球主要交易所 | 周末休市（12 月 26 日为香港节礼日）；12 月 28 日（周一）港股及港股通恢复正常交易，曦华科技与芯天下预计 12 月 30 日挂牌 |
+
+## Primary Sources
+- [2026-12-23] The Guardian — US and China extend bilateral trade truce by six months to July 2027: https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce
+- [2026-12-23] AWS — Amazon EC2 Capacity Blocks for ML Pricing (P6-B200 Jan 7, 2027 Update): https://aws.amazon.com/ec2/capacityblocks/pricing/
+- [2026-12-23] U.S. BEA — Gross Domestic Product, 3rd Quarter 2026 (Third Estimate): https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf
+- [2026-12-23] U.S. BEA — Personal Income and Outlays, November 2026: https://www.bea.gov/data/income-saving/personal-income
+- [2026-12-23] SAIMEMORY Corp. — Selects Cadence Semiconductor Design Platform for Z-Angle Memory: https://www.saimemory.co.jp/en/news/notices/20261223_01/
+- [2026-12-23] GlobeNewswire — New Era Energy & Digital Signs 15-Year Triple-Net Powered Land Lease: https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html
+- [2026-12-23] Nasdaq — Stock Market Today Dec 23: NVIDIA Rises on Reports of $250B SpaceX Chip Order: https://www.nasdaq.com/articles/stock-market-today-dec-23-nvidia-rises-reports-250-billion-spacex-chip-order
+- [2026-12-23] Securities Times (STCN) — Injoinic (688209.SH) RMB 648M Controlling Acquisition of Xiamen Yixinyuan: https://www.stcn.com/article/detail/4393485.html
+- [2026-12-23] CLS — CIG (603083.SH / 06166.HK) RMB 178M Auction Win for 33.33% Zhejiang Cambridge: https://www.cls.cn/detail/2570898
+- [2026-12-23] NBD — Jingce Electronic (300567.SZ) Wuhan Jinghong RMB 250M Capital Increase with Xiaomi & CETC: https://www.nbd.com.cn/articles/2026-12-23/4685628.html
+- [2026-12-23] China.com — Zhejiang Nature (605080.SH) Shanghai Semiconductor InP/GaSb Project Filing: https://hea.china.com/articles/20261223/202612232003331.html
+- [2026-12-23] STAR Market Daily — STAR Semiconductor ETF Raises Stakes in Hwatsing (688120.SH) & Peers: https://www.chinastarmarket.cn/detail/2570740
+- [2026-12-23] Moomoo / HKEX Filing Summary — Zhongji InnoLight (300308.SZ) Dec 23 Share Repurchase: https://www.moomoo.com/ja/news/post/1008392023/on-december-23-zhongji-innolight-03308-repurchased-132700-a-shares
+- [2026-12-23] Finet HK — HKEX Plans Derivatives After-Hours Trading Extension to 04:15 HKT from March 2027: https://www.finet.com.cn/news/6b2b931c23082955d1d1a6e7.html
+- [2026-12-23] NBD — HKEX OTC Clear USD/CNH CCS Clearing Volume Hits Record USD 124.7B in 2026: https://www.nbd.com.cn/articles/2026-12-23/4685795.html
+- [2026-12-23] HKEX Circular — Trading Arrangements for Christmas & Holiday Calendar: https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/cc_SEHK_CT_075_2025.pdf
 
 Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
 
