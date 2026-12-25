@@ -1,0 +1,130 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-25",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-25/",
+  "as_of": "2026-12-25",
+  "coverage_window": "2026-12-24 Close – 2026-12-25 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-25",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-25): Trump to Sign S.6088, SK Hynix USD 10B AI Fund, SEMCO Glass Substrate Pass & Xihe STAR IPO",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-25）：特朗普拟签 S.6088 法案、SK 海力士百亿美元基金、三星电机玻璃基板过测与羲禾科技科创板上市",
+  "summary_en": "Friday bilingual disclosure briefing covering U.S. President Trump's Dec 24 confirmation that he will sign export-control bill S.6088 and China MFA's response; SK Hynix's KRW 13.4T (~USD 10B) AI & semiconductor fund disclosure; Samsung Electro-Mechanics' glass-core FC-BGA substrate passing Broadcom/TSMC finished-package reliability tests; shortened Dec 24 U.S. trading; A-share disclosures from Xihe Technology (688815.SH STAR debut), Kema Technology (301611.SZ quartz M&A resumption), Xingyun Technology (300209.SZ RMB 352M server contract), and Xiongsu Technology (300599.SZ); PBOC-CSRC talks; and Dec 25–30 market schedules.",
+  "summary_zh": "周五双语公开动态简报：梳理美国总统特朗普 12 月 24 日表态将签署芯片出口管制法案 S.6088 及中国外交部回应；SK 海力士（000660.KS）公告 2027 年向外部 AI 与半导体基金出资约 13.4 万亿韩元（约 100 亿美元）；三星电机玻璃芯 FC-BGA 基板通过博通/台积电成品封装可靠性测试；平安夜美股提前收市行情；A 股硅光芯片厂商羲禾科技（688815.SH）今日科创板上市、珂玛科技（301611.SZ）拟收购半导体石英资产今日复牌、行云科技（300209.SZ）3.52 亿元算力服务器合同及雄塑科技（300599.SZ）子公司变更公告；央行证监会会谈及 12 月 25–30 日交易所日程。",
+  "key_facts": [
+    {
+      "label": "US Export Bill (S.6088)",
+      "value": "Trump Intends to Sign",
+      "period": "Dec 24 NBC Interview / China MFA Warning"
+    },
+    {
+      "label": "SK Hynix (000660.KS)",
+      "value": "KRW 13.4T (~USD 10B)",
+      "period": "2027 Quarterly Cash into External AI Fund"
+    },
+    {
+      "label": "SEMCO Glass Substrate",
+      "value": "Broadcom Test Passed",
+      "period": "Finished-Package Level via TSMC (Dec 24)"
+    },
+    {
+      "label": "Xihe Tech (688815.SH)",
+      "value": "RMB 2.887B STAR IPO",
+      "period": "Lists Dec 25 at RMB 88.70/sh (Silicon Photonics)"
+    },
+    {
+      "label": "Kema Tech (301611.SZ)",
+      "value": "66.69% Quartz M&A",
+      "period": "Resumes Trading Dec 25 (Shenyang Jingrun)"
+    },
+    {
+      "label": "Xingyun Tech (300209.SZ)",
+      "value": "RMB 352M AI Servers",
+      "period": "Delivered / RMB 70.42M Prepayment (Dec 24)"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "S.6088 Export Controls",
+    "SK Hynix AI Fund",
+    "Glass Substrate FC-BGA",
+    "Xihe Technology 688815.SH",
+    "Kema Technology 301611.SZ",
+    "Xingyun Technology 300209.SZ",
+    "Xiongsu 300599.SZ"
+  ],
+  "related_company_slugs": [
+    "300599-sz"
+  ],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-24",
+      "title": "Anadolu Agency / ANews — Trump to sign bill restricting AI chip exports to China",
+      "url": "https://www.anews.com.tr/world/2026/12/24/trump-to-sign-bill-restricting-ai-chip-exports-to-china"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Ministry of Foreign Affairs of China — Spokesperson Guo Jiakun Regular Press Conference (Dec 24, 2026)",
+      "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261224_12085866.shtml"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Anadolu Agency — SK Hynix to invest $10B in AI, semiconductor sectors in 2027",
+      "url": "https://www.aa.com.tr/en/economy/sk-hynix-to-invest-10b-in-ai-semiconductor-sectors-in-2027/4169415"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Coinpaper — SK Hynix Plans KRW 13.4T (~$10B) Investment in New AI and Semiconductor Fund",
+      "url": "https://coinpaper.com/41237/sk-hynix-plans-10-billion-investment-in-new-ai-and-semiconductor-fund"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "THE ELEC — Broadcom Validates Samsung Electro-Mechanics' Glass Substrate (Packaged by TSMC)",
+      "url": "https://www.thelec.net/news/articleView.html?idxno=16764"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Xinhua — U.S. stocks advance in shortened Christmas Eve session (Dec 24, 2026)",
+      "url": "https://english.news.cn/northamerica/20261225/cb015efbc345439e9036130b918afef8/c.html"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CNR Finance — Silicon Photonics Chipmaker Xihe Technology (688815.SH) Lists Dec 25 at RMB 88.70/sh",
+      "url": "https://finance.cnr.cn/gundong/20261224/t20261224_527914175.shtml"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Sina Finance — Xihe Technology (688815.SH) STAR Market IPO & Strategic Placement Breakdown",
+      "url": "https://cj.sina.com.cn/articles/view/7651844612/1c815e204020023rm5"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Eastmoney — Kema Technology (301611.SZ) Plans Semiconductor Quartz Acquisition, Resumes Trading Dec 25",
+      "url": "https://finance.eastmoney.com/a/202612253963919522.html"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Eastmoney — Xingyun Technology (300209.SZ) Discloses RMB 352M AI Compute Server Sales Contract",
+      "url": "https://finance.eastmoney.com/a/202612243963681377.html"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CFi.CN — Xiongsu Technology (300599.SZ) Announcement 2026-058 on Guangxi Subsidiary Business Scope",
+      "url": "https://www.cfi.net.cn/p20261224001067.html"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "NetEase / Wind — PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing Hold Talks (Dec 24)",
+      "url": "https://c.m.163.com/news/a/LEVOLG7V05198RSU.html"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "ETNet / Ebrun — Youibot Robotics (03671.HK) IPO Details Ahead of Dec 30 HKEX Debut",
+      "url": "https://www.etnet.com.hk/www/sc/stocks/ci_ipo_detail.php?code=03671"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

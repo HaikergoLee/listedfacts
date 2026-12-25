@@ -1,0 +1,94 @@
+# AI Infrastructure & Market Daily (2026-12-25): Trump to Sign S.6088, SK Hynix USD 10B AI Fund, SEMCO Glass Substrate Pass & Xihe STAR IPO
+
+> Friday bilingual disclosure briefing covering U.S. President Trump's Dec 24 confirmation that he will sign export-control bill S.6088 and China MFA's response; SK Hynix's KRW 13.4T (~USD 10B) AI & semiconductor fund disclosure; Samsung Electro-Mechanics' glass-core FC-BGA substrate passing Broadcom/TSMC finished-package reliability tests; shortened Dec 24 U.S. trading; A-share disclosures from Xihe Technology (688815.SH STAR debut), Kema Technology (301611.SZ quartz M&A resumption), Xingyun Technology (300209.SZ RMB 352M server contract), and Xiongsu Technology (300599.SZ); PBOC-CSRC talks; and Dec 25–30 market schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-25）：特朗普拟签 S.6088 法案、SK 海力士百亿美元基金、三星电机玻璃基板过测与羲禾科技科创板上市
+> 中文摘要：周五双语公开动态简报：梳理美国总统特朗普 12 月 24 日表态将签署芯片出口管制法案 S.6088 及中国外交部回应；SK 海力士（000660.KS）公告 2027 年向外部 AI 与半导体基金出资约 13.4 万亿韩元（约 100 亿美元）；三星电机玻璃芯 FC-BGA 基板通过博通/台积电成品封装可靠性测试；平安夜美股提前收市行情；A 股硅光芯片厂商羲禾科技（688815.SH）今日科创板上市、珂玛科技（301611.SZ）拟收购半导体石英资产今日复牌、行云科技（300209.SZ）3.52 亿元算力服务器合同及雄塑科技（300599.SZ）子公司变更公告；央行证监会会谈及 12 月 25–30 日交易所日程。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-25
+- **Coverage Window**: 2026-12-24 Close – 2026-12-25 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-25/
+- **Status**: AI DAILY · 2026-12-25
+
+## Key Verified Facts
+- **US Export Bill (S.6088)**: Trump Intends to Sign (Dec 24 NBC Interview / China MFA Warning)
+- **SK Hynix (000660.KS)**: KRW 13.4T (~USD 10B) (2027 Quarterly Cash into External AI Fund)
+- **SEMCO Glass Substrate**: Broadcom Test Passed (Finished-Package Level via TSMC (Dec 24))
+- **Xihe Tech (688815.SH)**: RMB 2.887B STAR IPO (Lists Dec 25 at RMB 88.70/sh (Silicon Photonics))
+- **Kema Tech (301611.SZ)**: 66.69% Quartz M&A (Resumes Trading Dec 25 (Shenyang Jingrun))
+- **Xingyun Tech (300209.SZ)**: RMB 352M AI Servers (Delivered / RMB 70.42M Prepayment (Dec 24))
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Trump Confirms Intent to Sign Export Controls Bill S.6088; China MFA Responds (Dec 24)**: In a December 24 phone interview with NBC News from Florida, U.S. President Donald Trump stated he would sign the bipartisan **Export Controls Modernization Act of 2026 (S.6088)** rather than veto it ("I think it's a bill that can cause lots of problems but I'm going to sign it"), noting he expects to sign it soon after formal transmission. The legislation consolidates stricter export licensing for advanced AI chips, semiconductor manufacturing equipment, and remote cloud access. On December 24, Chinese Foreign Ministry spokesperson Guo Jiakun stated at a regular press briefing that the bill departs from bilateral leadership consensus and trade consultations, harms global semiconductor supply-chain stability, and warned that China will take resolute countermeasures if implemented.
+
+- **SK Hynix (`000660.KS`) Discloses KRW 13.4T (~USD 10B) AI & Semiconductor Fund Commitment (Dec 24 Filing)**: According to a December 24 regulatory disclosure (approved by its board on December 23), **SK Hynix** plans to contribute approximately **KRW 13.4 trillion** (~USD 10 billion) in cash via quarterly installments from **January through December 2027** to an externally managed AI and semiconductor investment fund. An external professional asset manager will independently select portfolio investments across AI infrastructure, data centers, robotics, and autonomous driving. SK Hynix noted that the fund is separate from its January 2026 U.S. AI initiative and does not alter its shareholder return policy.
+
+- **Samsung Electro-Mechanics Glass-Core FC-BGA Substrate Clears Broadcom / TSMC Test (Dec 24)**: According to *THE ELEC* on December 24, **Samsung Electro-Mechanics (SEMCO)** passed an initial reliability evaluation by **Broadcom** for a **glass-core flip-chip ball grid array (FC-BGA)** substrate in a fully assembled package containing AI chips and passive components, packaged and tested by **TSMC**. Industry sources noted it is the first glass substrate to clear a major customer's finished-package reliability evaluation, addressing thermal warpage and glass-core cracking challenges as AI processor and HBM package footprints expand.
+
+- **U.S. Christmas Eve Shortened Session Close (Dec 24)**: U.S. equity markets closed early at 13:00 ET on December 24. The **Nasdaq Composite** gained **0.63%** (+158.19 points) to **25,187.15**, the **S&P 500** rose **0.71%** (+52.49 points) to **7,430.93**, and the **Dow Jones Industrial Average** advanced **0.86%** (+432.69 points) to **50,539.15**. Within AI and semiconductor names, **NVIDIA (NVDA)** edged up **0.72%** and **Anthropic** gained **2.71%**, while **Marvell Technology** declined **2.4%**. U.S. equity and bond markets are closed today (December 25) for Christmas Day.
+
+## 2. HKEX & A-Share AI Infrastructure & Supply Chain Disclosures
+
+- **Xihe Technology (`688815.SH`) Debuts on SSE STAR Market Today — Silicon Photonics IPO (Dec 25)**: **Shanghai Xihe Technology Co., Ltd. (`688815.SH`)**, an independent third-party designer of silicon photonics integrated circuits for 400G, 800G, 1.6T, and 3.2T/6.4T optical transceivers and optical engines, lists on the Shanghai Stock Exchange STAR Market today (December 25). Issued at **RMB 88.70/share** (69.31x diluted P/E; approx. **RMB 11.548 billion** post-IPO valuation on 130.1897 million shares), the 32.5474 million-share offering raised **RMB 2.887 billion** gross (**RMB 2.695 billion** net). Strategic investors taking 5.3017 million shares (RMB 470.26 million, mostly 24-month lockup) included optical and hardware supply-chain firms **Eoptolink, CIG, Qingdao Hisense Broadband, Luxshare Precision, Ruijie Networks, and Huilv Ecological**. Initial unrestricted tradable shares total 25.5711 million (19.64%). Its listing notice projects unaudited 2026 revenue of **RMB 1.625 billion–1.986 billion** (+252.61% to +330.97% YoY).
+
+- **Kema Technology (`301611.SZ`) Resumes Trading on 66.69% Semiconductor Quartz Acquisition Plan (Dec 24 Evening / Dec 25)**: Following a 10-trading-day suspension, advanced ceramic components manufacturer **Kema Technology (`301611.SZ`)** disclosed a transaction plan on December 24 evening to acquire **66.69%** of **Shenyang Jingrun Semiconductor Material Co., Ltd.** via shares, convertible bonds, and cash, alongside supporting fundraising. Shenyang Jingrun supplies 12-inch wafer-fab quartz components for vertical furnaces and epitaxy equipment (unaudited 2025 revenue RMB 150 million, net profit RMB 51.34 million; Jan–Jul 2026 revenue RMB 119 million, net profit RMB 29.03 million). The transaction does not constitute a major asset restructuring or change in control; Kema's shares and convertible bonds resume trading today (December 25).
+
+- **Xingyun Technology (`300209.SZ`) — RMB 352M AI Compute Server Contract & Xiongsu (`300599.SZ`) Filing (Dec 24 Evening)**: **Xingyun Technology (`300209.SZ`)** disclosed on December 24 evening a **RMB 352 million** (tax-inclusive) server sales contract with an undisclosed customer ("VJ Customer" under confidentiality exemption). All servers have been delivered and **RMB 70.42 million** (20% prepayment) received, with the remaining 80% payable within 60 calendar days after acceptance (following an earlier Dec 16 RMB 470 million contract). Separately, ListedFacts tracked issuer **Guangdong Xiongsu Technology (`300599.SZ`)** disclosed (Ann. No. 2026-058) that wholly-owned subsidiary **Guangxi Xiongsu Technology Development** completed registration changes on Dec 23 in Nanning, adding new-materials R&D, plastic manufacturing, import/export trade, and hardware/pipe fittings with no adverse operational impact. Elsewhere, PBOC Governor **Pan Gongsheng** and CSRC Chairman **Wu Qing** met on December 24 to discuss capital-market liquidity tools and optimizing Central Huijin's stabilization role. **HKEX** and Southbound Stock Connect are closed Dec 25–26; **Youibot Robotics (`03671.HK`)** completed its Dec 21–24 HK IPO offer (HKD 16.20/share, up to approx. HKD 563 million gross) ahead of its scheduled Dec 30 listing.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 25–30, 2026)
+
+| Date (UTC+8 / Market) | Entity / Exchange | Scheduled Public Milestone |
+|---|---|---|
+| Fri, Dec 25 (CST / Global) | SSE / SZSE / BSE / NYSE / Nasdaq / HKEX | A-shares open normally: **Xihe Technology (`688815.SH`)** STAR debut; **Kema Technology (`301611.SZ`)** trading resumption; **Xinjuhong (`920316.BJ`)** BSE refund day. U.S. & HKEX closed for Christmas Day |
+| Sat, Dec 26 – Sun, Dec 27 | Global Exchanges | Weekend; HKEX closed Dec 26 for Boxing Day |
+| Mon, Dec 28 (Global / HKEX / BSE) | NYSE, Nasdaq, HKEX, Stock Connect & BSE | U.S., HKEX, and Northbound/Southbound Stock Connect resume full trading; **Xinjuhong (`920316.BJ`)** BSE allotment results due; QDII & HK-Connect funds resume normal subscriptions |
+| Wed, Dec 30 (HKEX) | Xihua (`06155.HK`), Xintianxia (`06678.HK`), Youibot (`03671.HK`) | Scheduled Hong Kong Main Board listings for semiconductor and 18C industrial mobile robotics IPOs |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国总统特朗普表态将签署芯片出口管制法案 S.6088，中国外交部严正回应（12 月 24 日）**：美东时间 **12 月 24 日**，美国总统特朗普在佛罗里达接受 NBC News 电话采访时表示，尽管认为国会全票通过的《2026 年出口管制现代化法案》（**S.6088**）“可能引发很多问题”，但自己**不会行使否决权**，并将在法案送达后尽快签署。该法案整合并收紧了先进 AI 芯片、半导体制造设备及海外远程云算力访问的出口许可约束。同日，中国外交部发言人郭嘉昆在例行记者会上指出，有关法案严重背离两国元首共识与双方经贸磋商安排，一旦落地将严重冲击全球半导体产供链稳定与国际 AI 合作，并警告若美方一意孤行，**中方必将坚决反制**。
+
+- **SK 海力士（000660.KS）公告 2027 年向外部 AI 与半导体基金出资约 13.4 万亿韩元（12 月 24 日监管披露）**：据 **12 月 24 日** 发布的监管公告（董事会已于 12 月 23 日批准），**SK 海力士**计划于 **2027 年 1 月至 12 月** 期间，按季度以现金分期出资约 **13.4 万亿韩元**（约合 **100 亿美元**），设立并投入由外部专业资产管理机构独立筛选标的的 AI 与半导体投资基金，重点投向 AI 基础设施、数据中心、机器人及自动驾驶等领域。公司明确该出资独立于 2026 年 1 月宣布的美国 AI 实体项目，不影响既定股东回报政策。
+
+- **三星电机玻璃芯 FC-BGA 基板通过博通/台积电成品封装可靠性测试（12 月 24 日）**：据韩国媒体 *THE ELEC* 12 月 24 日报道，**三星电机（SEMCO）** 用于半导体封装的**玻璃芯 FC-BGA 基板**已通过 **博通（Broadcom）** 的初步可靠性评估，该测试将 AI 芯片与无源器件实际贴装于基板并由 **台积电（TSMC）** 完成封装与测试。业内人士指出，这是行业内首次有玻璃基板在主要客户的**成品封装层级**通过可靠性验证，在应对大尺寸 AI 芯片与 HBM 合封导致的有机基板热翘曲及玻璃微裂纹（SeWaRe）方面取得关键进展。
+
+- **平安夜美股提前收市行情与休市安排（12 月 24 日）**：美东时间 12 月 24 日美股提前于 **13:00 ET** 收市，**纳斯达克综合指数**收涨 **0.63%**（+158.19 点）报 **25,187.15 点**，**标普 500 指数**收涨 **0.71%**（+52.49 点）报 **7,430.93 点**，**道琼斯工业平均指数**收涨 **0.86%**（+432.69 点）报 **50,539.15 点**。个股方面，**英伟达（NVDA）** 涨 **0.72%**，**Anthropic** 涨 **2.71%**，**迈威尔科技（Marvell）** 跌 **2.4%**。12 月 25 日美股与美债市场因圣诞节全天休市。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **羲禾科技（688815.SH）今日登陆上交所科创板，产业链资本参与战略配售（12 月 25 日）**：独立第三方硅光集成芯片设计企业 **上海羲禾科技股份有限公司（688815.SH）** 于今日（12 月 25 日）正式在科创板挂牌上市。公司主营 400G/800G/1.6T 及更高速率光模块与光引擎用硅光集成芯片，本次发行价 **88.70 元/股**（对应摊薄市盈率 69.31 倍，发行后总股本 1.3019 亿股、总市值约 **115.48 亿元**），公开发行 3,254.74 万股，募集资金总额 **28.87 亿元**、净额 **26.95 亿元**。战略配售合计 **530.17 万股**（4.70 亿元），获配产业方涵盖 **新易盛、剑桥科技、青岛海信宽带、立讯精密、锐捷网络、汇绿生态** 等（限售期 24 个月）；上市初期无限售流通股为 2,557.11 万股（占总股本 19.64%）。上市公告书预计 2026 年度未经审计营业收入为 **16.25 亿元至 19.86 亿元**（同比增长 252.61%–330.97%）。
+
+- **珂玛科技（301611.SZ）拟收购沈阳晶润半导体 66.69% 股权，今日起复牌（12 月 24 日晚间/25 日）**：停牌 10 个交易日后，先进陶瓷半导体零部件厂商 **珂玛科技（301611.SZ）** 12 月 24 日晚间披露预案，拟通过发行股份、可转债及支付现金方式收购 **沈阳晶润半导体材料有限公司 66.69% 股权** 并募集配套资金，公司股票及可转债于今日（12 月 25 日）开市起复牌。沈阳晶润专注于 12 英寸半导体制造设备核心石英零部件（立式炉、外延设备等），2025 年未经审计营收 1.50 亿元、归母净利润 5,134.36 万元，2026 年 1–7 月营收 1.19 亿元、归母净利润 2,902.87 万元；本次交易预计不构成重大资产重组亦不改变实控人。
+
+- **行云科技（300209.SZ）3.52 亿元算力服务器交付落地与雄塑科技（300599.SZ）子公司变更公告（12 月 24 日晚间）**：**行云科技（300209.SZ）** 12 月 24 日晚间披露与豁免披露名称的“VJ 客户”签署《服务器销售合同》，含税总金额 **3.52 亿元**，合同项下算力服务器已全部交付完成，公司已收到 20% 预付款 **7,042 万元**，剩余 80% 尾款将在签收后 60 个自然日内分批支付（此前公司于 12 月 16 日披露约 4.7 亿元同类合同）。此外，ListedFacts 已建档公司 **雄塑科技（300599.SZ）** 披露《2026-058》号公告，全资子公司广西雄塑科技发展有限公司于 12 月 23 日完成经营范围工商变更并换发营业执照，新增新材料技术研发、塑料制品制造、货物与技术进出口及五金/水暖管道零件制造等一般项目，取消道路货物运输许可项目，对正常经营无不利影响。宏观方面，**央行行长潘功胜与证监会主席吴清** 12 月 24 日举行会谈，讨论用好支持资本市场两项工具并优化中央汇金类“平准基金”功能。港股方面，港交所及南向港股通 12 月 25–26 日休市；移动操作机器人企业 **优艾智合（03671.HK）** 已于 12 月 24 日结束招股（发售价 16.20 港元，拟募资最多约 5.63 亿港元），预计 12 月 30 日挂牌。
+
+## 三、未来 24–72 小时客观事件日历（12 月 25 日至 30 日）
+
+| 日期与市场 | 主体 / 交易所 | 预定公开节点 |
+|---|---|---|
+| 12 月 25 日（周五）CST / 全球 | 上交所 / 深交所 / 北交所 / 美股 / 港股 | A 股正常开市：**羲禾科技（688815.SH）** 科创板上市；**珂玛科技（301611.SZ）** 复牌；**鑫巨宏（920316.BJ）** 申购资金退款日。美股与港股（含南向通）圣诞节休市 |
+| 12 月 26 日 – 27 日 | 全球主要交易所 | 周末休市（12 月 26 日为香港节礼日假期） |
+| 12 月 28 日（周一）全球 / 港股 / 北交所 | 纽交所、纳斯达克、港交所、沪深港通与北交所 | 美股、港股及南北向港股通全面恢复正常交易；**鑫巨宏（920316.BJ）** 预计公告北交所发行结果；多只跨境 QDII 及港股通基金恢复申赎 |
+| 12 月 30 日（周三）港股 | 曦华科技（06155.HK）、芯天下（06678.HK）、优艾智合（03671.HK） | 三只半导体及 18C 工业移动操作机器人新股预定于港交所主板挂牌上市 |
+
+## Primary Sources
+- [2026-12-24] Anadolu Agency / ANews — Trump to sign bill restricting AI chip exports to China: https://www.anews.com.tr/world/2026/12/24/trump-to-sign-bill-restricting-ai-chip-exports-to-china
+- [2026-12-24] Ministry of Foreign Affairs of China — Spokesperson Guo Jiakun Regular Press Conference (Dec 24, 2026): https://www.mfa.gov.cn/fyrbt_673021/202612/t20261224_12085866.shtml
+- [2026-12-24] Anadolu Agency — SK Hynix to invest $10B in AI, semiconductor sectors in 2027: https://www.aa.com.tr/en/economy/sk-hynix-to-invest-10b-in-ai-semiconductor-sectors-in-2027/4169415
+- [2026-12-24] Coinpaper — SK Hynix Plans KRW 13.4T (~$10B) Investment in New AI and Semiconductor Fund: https://coinpaper.com/41237/sk-hynix-plans-10-billion-investment-in-new-ai-and-semiconductor-fund
+- [2026-12-24] THE ELEC — Broadcom Validates Samsung Electro-Mechanics' Glass Substrate (Packaged by TSMC): https://www.thelec.net/news/articleView.html?idxno=16764
+- [2026-12-25] Xinhua — U.S. stocks advance in shortened Christmas Eve session (Dec 24, 2026): https://english.news.cn/northamerica/20261225/cb015efbc345439e9036130b918afef8/c.html
+- [2026-12-24] CNR Finance — Silicon Photonics Chipmaker Xihe Technology (688815.SH) Lists Dec 25 at RMB 88.70/sh: https://finance.cnr.cn/gundong/20261224/t20261224_527914175.shtml
+- [2026-12-23] Sina Finance — Xihe Technology (688815.SH) STAR Market IPO & Strategic Placement Breakdown: https://cj.sina.com.cn/articles/view/7651844612/1c815e204020023rm5
+- [2026-12-25] Eastmoney — Kema Technology (301611.SZ) Plans Semiconductor Quartz Acquisition, Resumes Trading Dec 25: https://finance.eastmoney.com/a/202612253963919522.html
+- [2026-12-25] Eastmoney — Xingyun Technology (300209.SZ) Discloses RMB 352M AI Compute Server Sales Contract: https://finance.eastmoney.com/a/202612243963681377.html
+- [2026-12-24] CFi.CN — Xiongsu Technology (300599.SZ) Announcement 2026-058 on Guangxi Subsidiary Business Scope: https://www.cfi.net.cn/p20261224001067.html
+- [2026-12-25] NetEase / Wind — PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing Hold Talks (Dec 24): https://c.m.163.com/news/a/LEVOLG7V05198RSU.html
+- [2026-12-24] ETNet / Ebrun — Youibot Robotics (03671.HK) IPO Details Ahead of Dec 30 HKEX Debut: https://www.etnet.com.hk/www/sc/stocks/ci_ipo_detail.php?code=03671
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
