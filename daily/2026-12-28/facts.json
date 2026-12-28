@@ -1,0 +1,143 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-28",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-28/",
+  "as_of": "2026-12-28",
+  "coverage_window": "2026-12-25 08:30 CST – 2026-12-28 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-28",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-28): Trump Lets S.6088 Advance Unsigned, SK Hynix HBM4E Mass Production, SB Energy IPO Pause & Horizon-BYD Deal",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-28）：美出口管制法案不签字自动生效、SK 海力士量产 HBM4E、SB Energy 暂缓上市与地平线-比亚迪合作",
+  "summary_en": "Monday bilingual disclosure briefing covering U.S. President Trump's Dec 27 statement allowing S.6088 to become law without his signature; SK hynix's Dec 27 launch of 8-High 32GB HBM4E mass production; SoftBank's pause of SB Energy's U.S. IPO (stalling NVIDIA's contingent USD 1.5B placement); Dec 25 A-share buybacks by ChangXin Technology (688825.SH), Nexchip (688249.SH), and Victory Giant (300476.SZ / 02476.HK); Horizon Robotics' (09660.HK) 5-year BYD strategic pact and ~HKD 780M equity/warrant deal; MIIT 2027 cluster policy & MOFCOM 301 update; and Dec 28–31 event schedules.",
+  "summary_zh": "周一双语公开动态简报：梳理美国总统特朗普 12 月 27 日表态不签署 S.6088 法案但放行其不签字自动生效；SK 海力士 12 月 27 日官方宣布完成 8 层堆叠 32GB HBM4E 开发并启动量产；软银集团暂缓数据中心子公司 SB Energy 赴美 IPO 并连带搁置英伟达附条件 15 亿美元私募认购；长鑫科技（688825.SH）首次回购 5 亿元及晶合集成（688249.SH）、胜宏科技（300476.SZ / 02476.HK）回购披露；地平线（09660.HK）与比亚迪签署五年战略合作及至多约 7.8 亿港元股份认购与认股权证方案；工信部 2027 年超大规模智算集群部署与商务部 301 调查表态；以及 12 月 28–31 日市场与新股日程。",
+  "key_facts": [
+    {
+      "label": "US Export Bill (S.6088)",
+      "value": "Unsigned Auto-Enactment",
+      "period": "Dec 27 Trump Statement / Effective Jan 1"
+    },
+    {
+      "label": "SK hynix HBM4E",
+      "value": "8-High 32GB Mass Prod.",
+      "period": ">16Gbps/pin, >20% Power Eff. (Dec 27)"
+    },
+    {
+      "label": "SoftBank SB Energy IPO",
+      "value": "Paused (USD 176B CapEx)",
+      "period": "Stalls NVIDIA USD 1.5B Placement (Dec 26-27)"
+    },
+    {
+      "label": "ChangXin Tech (688825.SH)",
+      "value": "RMB 500M Initial Buyback",
+      "period": "13.52M Shares at RMB 36.53-37.41 (Dec 25)"
+    },
+    {
+      "label": "Horizon (09660.HK) x BYD",
+      "value": "Up to ~HKD 780M Deal",
+      "period": "5-Yr Embodied AI Pact & Equity/Warrants (Dec 27)"
+    },
+    {
+      "label": "MIIT 2027 Policy & Dec 29",
+      "value": "Hyperscale Clusters / 6G",
+      "period": "Legged-Robot Controls & MDC 2026 Dec 29"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "S.6088 Export Controls",
+    "SK hynix HBM4E",
+    "SB Energy IPO Pause",
+    "ChangXin 688825.SH",
+    "Horizon Robotics 09660.HK",
+    "Victory Giant 300476.SZ",
+    "Moore Threads MDC 2026"
+  ],
+  "related_company_slugs": [],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-27",
+      "title": "MACCUS — Trump refuses to sign AI chip export bill (S.6088) three days after saying he would",
+      "url": "https://maccus.fr/en/trump-ai-chip-bill/"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "SK hynix Newsroom — SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "PR Newswire — SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Mint — SoftBank hits pause on SB Energy IPO as $500B AI plan runs into funding hurdle",
+      "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "TMCnet — IPO Pause Puts SoftBank's $500 Billion Ohio AI Plan to the Test",
+      "url": "https://insight.tmcnet.com/insight/ipo-pause-puts-softbanks-500-billion-ohio-ai-plan-to-the-test-61b7d8"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Eastmoney / NBD — ChangXin Technology (688825.SH) Executes Initial RMB 500M Share Buyback",
+      "url": "https://emwap.eastmoney.com/a/202612263964924030.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sina Finance — Nexchip (688249.SH) Repurchases 1 Million A-Shares on Dec 25",
+      "url": "https://finance.sina.com.cn/stock/aigc/hkgg/2026-12-28/doc-inkfrrkr5335575.shtml"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Eastmoney / 21jingji — Victory Giant (300476.SZ / 02476.HK) Repurchases 135,800 Shares on Dec 25",
+      "url": "https://wap.eastmoney.com/a/202612273965257521.html"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "NBD — BYD Plans Up to ~USD 100M Additional Investment & 5-Year Strategic Pact with Horizon Robotics (09660.HK)",
+      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688444.html"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Eastmoney — Xihe Technology (688815.SH) Gains 197% on Dec 25 STAR Market Debut",
+      "url": "https://finance.eastmoney.com/a/202612263965108595.html"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "STCN — MIIT National Work Conference Deploys 2027 Hyperscale AI Clusters, 6G & Embodied AI Tasks",
+      "url": "https://www.stcn.com/article/detail/4397033.html"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "CCTV — MOFCOM Says Two U.S. Trade Barrier Investigations Completed on Schedule",
+      "url": "https://news.cctv.com/2026/12/27/ARTIXkiRRvWn5r5q4EWHqPtR261227.shtml"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Dayoo / Guangzhou Daily — Moore Threads 2026 MUSA Developer Conference (Dec 29-30)",
+      "url": "https://news.dayoo.com/finance/202612/23/171077_55036501.htm"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Eastmoney — Eoptolink (300502.SZ) to Hold 2026 4th EGM on Dec 28",
+      "url": "https://finance.eastmoney.com/a/202612273965216061.html"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "STCN / Ifeng — Final Three 2026 A-Share IPO Subscriptions (Dec 29-31)",
+      "url": "https://www.stcn.com/article/detail/4397611.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "ETNet — HKEX IPO Calendar (Dec 29-30 Hard-Tech & Robotics Listings)",
+      "url": "https://www.etnet.com.hk/www/tc/stocks/ipo-calendar.php"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

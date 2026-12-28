@@ -1,0 +1,97 @@
+# AI Infrastructure & Market Daily (2026-12-28): Trump Lets S.6088 Advance Unsigned, SK Hynix HBM4E Mass Production, SB Energy IPO Pause & Horizon-BYD Deal
+
+> Monday bilingual disclosure briefing covering U.S. President Trump's Dec 27 statement allowing S.6088 to become law without his signature; SK hynix's Dec 27 launch of 8-High 32GB HBM4E mass production; SoftBank's pause of SB Energy's U.S. IPO (stalling NVIDIA's contingent USD 1.5B placement); Dec 25 A-share buybacks by ChangXin Technology (688825.SH), Nexchip (688249.SH), and Victory Giant (300476.SZ / 02476.HK); Horizon Robotics' (09660.HK) 5-year BYD strategic pact and ~HKD 780M equity/warrant deal; MIIT 2027 cluster policy & MOFCOM 301 update; and Dec 28–31 event schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-28）：美出口管制法案不签字自动生效、SK 海力士量产 HBM4E、SB Energy 暂缓上市与地平线-比亚迪合作
+> 中文摘要：周一双语公开动态简报：梳理美国总统特朗普 12 月 27 日表态不签署 S.6088 法案但放行其不签字自动生效；SK 海力士 12 月 27 日官方宣布完成 8 层堆叠 32GB HBM4E 开发并启动量产；软银集团暂缓数据中心子公司 SB Energy 赴美 IPO 并连带搁置英伟达附条件 15 亿美元私募认购；长鑫科技（688825.SH）首次回购 5 亿元及晶合集成（688249.SH）、胜宏科技（300476.SZ / 02476.HK）回购披露；地平线（09660.HK）与比亚迪签署五年战略合作及至多约 7.8 亿港元股份认购与认股权证方案；工信部 2027 年超大规模智算集群部署与商务部 301 调查表态；以及 12 月 28–31 日市场与新股日程。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-28
+- **Coverage Window**: 2026-12-25 08:30 CST – 2026-12-28 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-28/
+- **Status**: AI DAILY · 2026-12-28
+
+## Key Verified Facts
+- **US Export Bill (S.6088)**: Unsigned Auto-Enactment (Dec 27 Trump Statement / Effective Jan 1)
+- **SK hynix HBM4E**: 8-High 32GB Mass Prod. (>16Gbps/pin, >20% Power Eff. (Dec 27))
+- **SoftBank SB Energy IPO**: Paused (USD 176B CapEx) (Stalls NVIDIA USD 1.5B Placement (Dec 26-27))
+- **ChangXin Tech (688825.SH)**: RMB 500M Initial Buyback (13.52M Shares at RMB 36.53-37.41 (Dec 25))
+- **Horizon (09660.HK) x BYD**: Up to ~HKD 780M Deal (5-Yr Embodied AI Pact & Equity/Warrants (Dec 27))
+- **MIIT 2027 Policy & Dec 29**: Hyperscale Clusters / 6G (Legged-Robot Controls & MDC 2026 Dec 29)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Trump Declines to Sign S.6088, Letting AI Chip Export Bill Advance Unsigned (Dec 27)**: On December 27, U.S. President Donald Trump stated on Truth Social that he will **not sign** the **Export Controls Modernization Act of 2026 (`S.6088`)**—reversing his December 24 remarks to NBC News—describing the legislation as "misguided" and "so bad and dangerous for our Country, and its National Security." However, rather than issuing a veto, Trump stated he will allow the bill to move forward without his signature. Having been transmitted on December 21 while Congress is in recess, the bill is scheduled under the U.S. Constitution's 10-day rule (excluding Sundays) to take effect automatically without a presidential signature on **January 1, 2027**, codifying stricter licensing and denial rules for advanced AI chips and semiconductor manufacturing equipment.
+
+- **SK hynix Begins Early Mass Production of `8-High 32GB HBM4E` (Dec 27 Official Release)**: In an official newsroom release on December 27, **SK hynix** announced it has completed development and commenced early mass production of its next-generation **HBM4E** memory in an **8-High 32GB** configuration, vertically stacking eight 32Gb DRAM dies built on its sixth-generation 10nm-class (`1c`) process alongside a 12nm base die and Advanced MR-MUF packaging. Rated at speeds exceeding **16Gbps per pin** and over **20% higher power efficiency** than HBM4, the 8-High rollout was pulled forward ahead of schedule—complementing 12-High 48GB samples initiated in June 2026—to supply production-grade qualification units aligned with shifting AI accelerator architectures.
+
+- **SoftBank Pauses SB Energy U.S. IPO Amid USD 176B Backlog CapEx; NVIDIA USD 1.5B Placement Stalled (Dec 26–27)**: Over the December 26–27 weekend, **SoftBank Group** put the planned U.S. initial public offering of its data center development unit **SB Energy** (Nasdaq ticker application: `SBE`) on hold amid investor valuation pushback and higher debt costs. Per SB Energy's November 19 amended SEC registration statement, projects tied to its contracted backlog require approximately **USD 176 billion** in capital expenditures from September 30, 2026, including its planned 8 GW, 17-building **PORTS-Pike Technology Campus** in Piketon, Ohio (part of a broader USD 500 billion AI infrastructure framework linked to a 20-year OpenAI lease, targeting up to 90% debt financing and initial phase operations in 2028). Per disclosures, pausing the IPO halts **NVIDIA's** contingent **USD 1.5 billion** private placement of Class N shares (alongside an earlier USD 1.5 billion prepaid forward contract and a conditional post-service residual value guaranty capped at **USD 105 billion** that provides no upfront construction cash).
+
+- **Holiday Trading Context**: U.S. and Hong Kong equity markets were closed for Christmas Day on December 25 (and Boxing Day on December 26 in Hong Kong) and resume full trading today, Monday, December 28.
+
+## 2. HKEX & A-Share AI Infrastructure & Supply Chain Disclosures
+
+- **ChangXin Technology (`688825.SH`) Executes RMB 500M Initial Buyback; Nexchip (`688249.SH`) & Victory Giant (`300476.SZ` / `02476.HK`) Disclose Repurchases (Dec 25–27)**: Memory chipmaker **ChangXin Technology (`688825.SH`)** disclosed after market close on December 25 that it completed its first open-market A-share repurchase under its **RMB 2.5 billion–5.0 billion** program (price cap RMB 63.78/share, approved at its Dec 9 EGM), buying **13,520,360 shares** (~0.02% of 67.884 billion total shares) at **RMB 36.53–37.41/share** for **RMB 500 million** (excluding transaction fees). Separately, foundry **Nexchip Semiconductor (`688249.SH`)** disclosed repurchasing **1,000,000 A-shares** (0.0517% of non-treasury issued shares) on December 25 at **RMB 23.85–24.57/share** for **RMB 24.2727 million** as treasury stock, while AI PCB supplier **Victory Giant Technology (`300476.SZ` / `02476.HK`)** reported via HKEX Next Day Disclosure Return on December 27 that it repurchased **135,800 A-shares** on December 25 at **RMB 108.86–112.68/share** for **RMB 14.9957 million** to be held as treasury shares.
+
+- **Horizon Robotics (`09660.HK`) Signs 5-Year BYD Strategic Agreement & Up to ~HKD 780M Equity/Warrant Deal (Dec 27 HKEX Filing)**: On December 27, **Horizon Robotics (`09660.HK`)** announced a five-year comprehensive strategic cooperation framework agreement signed on December 25 with **BYD**, deepening collaboration across intelligent driving, smart cockpits, automotive semiconductors, global supply-chain coordination, and **embodied AI**. Concurrently, Horizon Robotics agreed to issue approx. **113.4 million Class B ordinary shares** at **HKD 3.439/share** (a ~5.0% discount to the Dec 24 close of HKD 3.620; gross approx. **HKD 390 million**, net approx. **HKD 385 million**, subject to a one-year lockup) and approx. **92.857 million unlisted three-year warrants** at zero cash consideration with an initial exercise price of **HKD 4.20/share** to a BYD wholly-owned affiliate, representing up to approx. **HKD 780 million (~USD 100 million)** in potential proceeds upon full warrant exercise.
+
+- **Dec 25 A-Share Close & China Industry/Trade Policy Updates (Dec 25–27)**: During Friday's A-share session (Dec 25), the SSE Composite closed at **3,557.74** (-0.73%) and the STAR 50 index at **1,234.62** (-2.25%). Newly listed silicon photonics designer **Xihe Technology (`688815.SH`)** debuted at RMB 322.00 (+263.02%) and closed at **RMB 263.50** (+197.07%; market cap approx. **RMB 34.3 billion**), while **Kema Technology (`301611.SZ`)** closed at **RMB 64.18** (-18.16%) upon trading resumption. On policy, the **National Industry and Information Technology Work Conference (Dec 25–26)** set 2027 priorities to advance **6G innovation**, build **hyperscale intelligent computing clusters**, and launch national "challenge-and-bid" (`揭榜挂帅`) programs for **humanoid robots and embodied AI**. On December 27, a **MOFCOM** spokesperson stated that two trade-barrier investigations regarding the United States have been completed on schedule, with final conclusions to be released in due course. Among ListedFacts tracked issuers (`300599.SZ`, `01729.HK`, `02552.HK`, `PLTR`), no new material filings were released over December 25–27.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 28–31, 2026)
+
+| Date (UTC+8 / Market) | Entity / Exchange | Scheduled Public Milestone |
+|---|---|---|
+| Mon, Dec 28 (Global / HKEX / SZSE) | NYSE, Nasdaq, HKEX, Stock Connect, `300502.SZ`, `03257.HK`, `06678.HK` | U.S., HKEX, and Northbound/Southbound Stock Connect resume full trading; **Eoptolink (`300502.SZ`)** holds 2026 4th EGM; **Jingshi (`03257.HK`)** & **Xintianxia (`06678.HK`)** HKEX IPO pricing |
+| Tue, Dec 29 (Beijing / HKEX / BSE / MOFCOM) | Moore Threads (`MDC 2026`), MOFCOM/GAC, `09875.HK`, `03917.HK`, `920313.BJ` | **Moore Threads 2026 MUSA Developer Conference** opens in Beijing (09:30 CST CEO keynote); **MOFCOM/GAC Notice 2026 No. 63** export controls on specified legged-robot items take effect; **Yaoxinwei (`09875.HK`)** & **Kunlun New Energy (`03917.HK`)** HKEX debut; **Jiumu Chemical (`920313.BJ`)** BSE IPO subscription |
+| Wed, Dec 30 (HKEX / SSE / Beijing) | `06155.HK`, `06678.HK`, `03257.HK`, `03671.HK`, `732295.SH` | Four hard-tech & robotics IPOs scheduled to list on HKEX Main Board (**Xihua Tech**, **Xintianxia**, **Jingshi**, **Youibot**); **Baolun (`732295.SH`)** SSE subscription; Day 2 of Moore Threads `MDC 2026` |
+| Thu, Dec 31 (SZSE ChiNext) | `301685.SZ` | **Langgao Technology (`301685.SZ`)** ChiNext IPO subscription (high-speed PMSM motors including data-center cooling compressor applications) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美国总统特朗普表态不签署出口管制法案 S.6088，允许其不签字自动生效（12 月 27 日）**：美东时间 **12 月 27 日**，美国总统特朗普在社交平台 Truth Social 发文称，自己**不会签署**《2026 年出口管制现代化法案》（**S.6088**）——推翻了其 12 月 24 日对 NBC News 作出的拟签署表态——并批评该法案“方向错误”且“对国家与国家安全极度危险”。不过，特朗普同时表示不会予以否决，而是**允许法案在不签字的情况下继续推进**。由于该法案已于 12 月 21 日送交白宫且国会处于休会期，依据美国宪法“10 天（不含周日）不签即自动生效”机制，S.6088 预计将于 **2027 年 1 月 1 日** 自动成为法律，把针对先进 AI 芯片及半导体制造设备的严格出口许可与拒批要求法典化。
+
+- **SK 海力士官方宣布完成 HBM4E 开发并提前启动 8 层 32GB 量产（12 月 27 日）**：**SK 海力士** 12 月 27 日通过官方新闻室公告，已完成下一代面向 AI 的超高性能 DRAM **HBM4E** 开发并正式启动早期量产，首批主打 **8 层堆叠（8-High）32GB** 规格（垂直堆叠 8 颗基于第六代 10nm 级 `1c` 工艺的 32Gb DRAM 裸片，搭配 12nm 基础裸片与 Advanced MR-MUF 封装）。产品单引脚速率超过 **16Gbps**，能效较上一代 HBM4 提升 **20% 以上**。公司在 2026 年 6 月启动 12 层 48GB 送样的同时顺应 AI 加速器架构对 8 层产品的需求前置，提前拉动 8 层量产以向全球大客户提供量产级认证样品。
+
+- **软银集团暂缓 SB Energy 赴美 IPO，英伟达 15 亿美元附条件认购同步搁置（12 月 26–27 日）**：据周末多家外媒披露，面对估值分歧与债务融资成本攀升，**软银集团**已决定暂缓旗下数据中心开发子公司 **SB Energy**（曾于 2026 年 9 月向 SEC 提交招股书，拟以代码 `SBE` 在纳斯达克上市）的赴美 IPO 进程。据 SB Energy 于 11 月 19 日向 SEC 提交的修订版文件，自 2026 年 9 月 30 日起其已签约积压订单相关资本开支需求约 **1,760 亿美元**，核心项目包括俄亥俄州派克顿（Piketon）规划 8 GW、17 栋建筑的 **PORTS-Pike 科技园区**（系 5,000 亿美元规模 AI 基建框架及 OpenAI 20 年期租约的关键载体，原拟采用最高 90% 债务融资并目标 2028 年投运一期）。根据文件条款，IPO 暂缓导致 **英伟达** 原定以 IPO 交割为前提的 **15 亿美元** N 类股私募认购同步搁置（此外英伟达另有 15 亿美元预付远期合约及上限 **1,050 亿美元** 的履约后剩余价值有条件担保，后者仅在建筑投运后针对租户违约触发，不提供前期建设现金）。
+
+- **海外休市与复市提示**：美股与港股分别于 12 月 25 日（圣诞节）及 12 月 26–27 日（香港节礼日及周末）休市，并将于今日（12 月 28 日周一）全面恢复正常交易。
+
+## 二、港股与 A 股 AI 硬件及产业链公开披露
+
+- **长鑫科技（688825.SH）首次回购落地 5 亿元，晶合集成与胜宏科技同步披露回购（12 月 25–27 日）**：存储芯片企业 **长鑫科技（688825.SH）** 12 月 25 日盘后公告，当日通过上交所集中竞价系统实施首次 A 股回购，累计买入 **1,352.04 万股**（占总股本 678.84 亿股的 0.02%），成交价区间 **36.53–37.41 元/股**，支付资金总额 **5 亿元**（不含交易费用）；该动作系公司 12 月 9 日股东会通过的 **25 亿元至 50 亿元** 回购方案（回购价上限 63.78 元/股）的首次落地。此外，晶圆代工企业 **晶合集成（688249.SH）** 公告 12 月 25 日回购 **100 万股** A 股（占剔除库存股后总股本的 0.0517%），成交价 23.85–24.57 元/股、耗资 **2,427.27 万元**；AI PCB 厂商 **胜宏科技（300476.SZ / 02476.HK）** 12 月 27 日披露港交所翌日披露报表，12 月 25 日回购 **13.58 万股** A 股，成交价 108.86–112.68 元/股、总代价 **1,499.57 万元**，所回购股份均拟持作库存股。
+
+- **地平线机器人-W（09660.HK）与比亚迪签署五年战略合作及至多约 7.8 亿港元增资方案（12 月 27 日港交所公告）**：**地平线（09660.HK）** 12 月 27 日发布公告，确认于 12 月 25 日与 **比亚迪** 签署五年期全方位战略合作框架协议，双方将在智能驾驶、智能座舱、前沿车规级半导体及供应链全球化协同基础上，将合作拓展至 **具身智能** 等新兴领域。资本层面，地平线拟按 **3.439 港元/股**（较 12 月 24 日收市价 3.620 港元折让约 5.0%）向比亚迪全资附属关联方发行约 **1.134 亿股** B 类普通股（认购总额约 **3.9 亿港元**、净额约 **3.85 亿港元**，设一年禁售期），并零现金代价向其发行约 **9,285.71 万份** 三年期非上市认股权证（初始行使价 **4.20 港元/股**）；若悉数行使，潜在投资总额将达约 **7.8 亿港元**（约 **1 亿美元**）。
+
+- **A 股 12 月 25 日收盘追踪与产业政策/贸易调查表态（12 月 25–27 日）**：12 月 25 日 A 股正常开市，上证指数收报 **3,557.74 点**（-0.73%），科创 50 报 **1,234.62 点**（-2.25%）。硅光芯片新股 **羲禾科技（688815.SH）** 科创板上市首日开盘 322.00 元（+263.02%）、收报 **263.50 元**（+197.07%，总市值约 **343 亿元**）；复牌股 **珂玛科技（301611.SZ）** 首日收报 **64.18 元**（-18.16%）。政策层面，**12 月 25–26 日全国工业和信息化工作会议**明确 2027 年将积极推进 **6G 创新发展**、建设 **超大规模智算集群**，并开展 **人形机器人与具身智能**、生物制造、氢能装备、原子级制造等未来产业“揭榜挂帅”。12 月 27 日，**商务部**新闻发言人就对美两起贸易壁垒调查答记者问表示，两案调查已如期完成，最终结论将适时公布。ListedFacts 已建档公司（`300599.SZ`、`01729.HK`、`02552.HK`、`PLTR`）在 12 月 25–27 日期间未见新增重大法定披露。
+
+## 三、未来 24–72 小时客观事件日历（12 月 28 日至 31 日）
+
+| 日期与市场 | 主体 / 交易所 | 预定公开节点 |
+|---|---|---|
+| 12 月 28 日（周一）全球 / 港股 / 深交所 | 纽交所、纳斯达克、港交所、沪深港通、`300502.SZ`、`03257.HK`、`06678.HK` | 美股、港股及南北向港股通节后恢复正常交易；**新易盛（300502.SZ）** 召开 2026 年第四次临时股东大会（审议董事会换届等议案）；**精实测控（03257.HK）**、**芯天下（06678.HK）** 港股 IPO 定价日 |
+| 12 月 29 日（周二）北京 / 港股 / 北交所 / 商务部 | 摩尔线程、`09875.HK`、`03917.HK`、`920313.BJ`、商务部/海关总署 | **摩尔线程 2026 MUSA 开发者大会（MDC 2026）** 在北京开幕（09:30 主旨演讲）；**商务部、海关总署 2026 年第 63 号公告**对部分腿式机器人相关物项实施出口管制正式生效；**瑶芯微（09875.HK）**、**昆仑新能源材料（03917.HK）** 港交所上市；**九目化学（920313.BJ）** 北交所申购 |
+| 12 月 30 日（周三）港股 / 上交所 / 北京 | `06155.HK`、`06678.HK`、`03257.HK`、`03671.HK`、`732295.SH` | **曦华科技（06155.HK）**、**芯天下（06678.HK）**、**精实测控（03257.HK）**、**优艾智合（03671.HK）** 四只硬科技/机器人新股同日港交所主板挂牌；**保伦股份（732295.SH）** 上交所主板申购；摩尔线程 MDC 2026 次日议程 |
+| 12 月 31 日（周四）深交所创业板 | `301685.SZ` | **朗高科技（301685.SZ）** 创业板申购（主营高性能永磁同步电机，含算力中心温控高速制冷压缩机电机应用） |
+
+## Primary Sources
+- [2026-12-27] MACCUS — Trump refuses to sign AI chip export bill (S.6088) three days after saying he would: https://maccus.fr/en/trump-ai-chip-bill/
+- [2026-12-27] SK hynix Newsroom — SK hynix Completes Development and Begins Mass Production of HBM4E: https://news.skhynix.com/en/mass-production-hbm4e/
+- [2026-12-27] PR Newswire — SK hynix Completes Development and Begins Mass Production of HBM4E: https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html
+- [2026-12-26] Mint — SoftBank hits pause on SB Energy IPO as $500B AI plan runs into funding hurdle: https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html
+- [2026-12-26] TMCnet — IPO Pause Puts SoftBank's $500 Billion Ohio AI Plan to the Test: https://insight.tmcnet.com/insight/ipo-pause-puts-softbanks-500-billion-ohio-ai-plan-to-the-test-61b7d8
+- [2026-12-26] Eastmoney / NBD — ChangXin Technology (688825.SH) Executes Initial RMB 500M Share Buyback: https://emwap.eastmoney.com/a/202612263964924030.html
+- [2026-12-28] Sina Finance — Nexchip (688249.SH) Repurchases 1 Million A-Shares on Dec 25: https://finance.sina.com.cn/stock/aigc/hkgg/2026-12-28/doc-inkfrrkr5335575.shtml
+- [2026-12-27] Eastmoney / 21jingji — Victory Giant (300476.SZ / 02476.HK) Repurchases 135,800 Shares on Dec 25: https://wap.eastmoney.com/a/202612273965257521.html
+- [2026-12-27] NBD — BYD Plans Up to ~USD 100M Additional Investment & 5-Year Strategic Pact with Horizon Robotics (09660.HK): https://www.nbd.com.cn/articles/2026-12-27/4688444.html
+- [2026-12-26] Eastmoney — Xihe Technology (688815.SH) Gains 197% on Dec 25 STAR Market Debut: https://finance.eastmoney.com/a/202612263965108595.html
+- [2026-12-26] STCN — MIIT National Work Conference Deploys 2027 Hyperscale AI Clusters, 6G & Embodied AI Tasks: https://www.stcn.com/article/detail/4397033.html
+- [2026-12-27] CCTV — MOFCOM Says Two U.S. Trade Barrier Investigations Completed on Schedule: https://news.cctv.com/2026/12/27/ARTIXkiRRvWn5r5q4EWHqPtR261227.shtml
+- [2026-12-23] Dayoo / Guangzhou Daily — Moore Threads 2026 MUSA Developer Conference (Dec 29-30): https://news.dayoo.com/finance/202612/23/171077_55036501.htm
+- [2026-12-27] Eastmoney — Eoptolink (300502.SZ) to Hold 2026 4th EGM on Dec 28: https://finance.eastmoney.com/a/202612273965216061.html
+- [2026-12-27] STCN / Ifeng — Final Three 2026 A-Share IPO Subscriptions (Dec 29-31): https://www.stcn.com/article/detail/4397611.html
+- [2026-12-28] ETNet — HKEX IPO Calendar (Dec 29-30 Hard-Tech & Robotics Listings): https://www.etnet.com.hk/www/tc/stocks/ipo-calendar.php
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
