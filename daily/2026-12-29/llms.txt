@@ -1,0 +1,102 @@
+# AI Infrastructure & Market Daily (2026-12-29): SOX Reverses +0.84%, OSS PCIe 6.0 Order, Moore Threads MTT S6000 & HKEX IPO Splits
+
+> Tuesday bilingual disclosure briefing covering Dec 28 U.S. session moves (SOX reversing early losses to close +0.84% at 9,825.07 while Nasdaq eased -0.37%); One Stop Systems' (OSS) USD 2.8M PCIe 6.0 expansion chassis order; Dec 28 evening A-share/HKEX filings from Moore Threads (688795.SH MTT S6000/T1000 disclosure), Huaqin (603296.SH RMB 5B EGM approval), Eoptolink (300502.SZ board election), CRRC Times Electric (688187.SH/03898.HK Xiaomi fund investment), and SMIC (688981.SH/00981.HK); HKEX IPO postponements by Youibot (03671.HK) and Jingshi (03257.HK) versus Xihua's (06155.HK) ~6,385x debut setup; XPeng Jirui Zhixin; and Dec 29–Jan 1 calendars.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-29）：费城半导体逆转收涨 0.84%、摩尔线程拟发 MTT S6000、华勤 50 亿定增过会与港股新股分化
+> 中文摘要：周二双语公开动态简报：梳理美东 12 月 28 日行情（费城半导体指数盘中逆转收涨 0.84% 报 9,825.07 点，纳指收跌 0.37%）；One Stop Systems（OSS）获 280 万美元 PCIe 6.0 扩展机箱订单；12 月 28 日晚间 A 股与港股公告，包括摩尔线程（688795.SH）披露拟发 MTT S6000/T1000 等新品、华勤技术（603296.SH）股东会通过 50 亿元定增方案（25 亿元投向超大规模 AI 集群算力基建）、新易盛（300502.SZ）董事会换届、时代电气子公司引入小米智造 3 亿元增资、中芯国际股本披露；港股年末新股分化（优艾智合 03671.HK、精实测控 03257.HK 公告延期上市并退款，曦华科技 06155.HK 携约 6,385 倍超购按计划 30 日挂牌）；小鹏极睿智芯亮相；以及 12 月 29 日至 1 月 1 日市场与新股节点。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-29
+- **Coverage Window**: 2026-12-28 08:30 CST – 2026-12-29 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-29/
+- **Status**: AI DAILY · 2026-12-29
+
+## Key Verified Facts
+- **US Market Close (Dec 28)**: SOX +0.84% (9,825.07) (S&P 500 -0.16% / Nasdaq -0.37%)
+- **OSS (NASDAQ: OSS)**: USD 2.8M PCIe 6.0 Order (100 Pre-Prod Chassis, Tier-1 R&D (Dec 28))
+- **Moore Threads (688795.SH)**: MTT S6000 / T1000 Filing (100k-Card Cluster Tech, No Sales Yet (Dec 28))
+- **Huaqin (603296.SH) EGM**: RMB 5.0B Placement Passed (RMB 2.5B for Hyperscale AI Clusters (Dec 28))
+- **HKEX Tech IPO Split**: 03671.HK & 03257.HK Delayed (06155.HK (~6,385x) On Track for Dec 30)
+- **HKEX Close (Dec 28)**: HSTECH -3.48% (3,495.72) (HSI -1.38% (22,383.55) / SSE -0.11%)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **Philadelphia Semiconductor Index Reverses +0.84% as U.S. Markets Digest Chip-Control & Geopolitical Headlines (Dec 28 Close)**: On Monday, December 28, U.S. equities opened lower amid weekend confirmation that the *Export Controls Modernization Act of 2026* (`S.6088`) is set to take effect without signature on January 1, alongside U.S. airstrike headlines in Cuba, before recouping most intraday losses. The **Philadelphia Semiconductor Index (`SOX`)** reversed an early drop to close **up 0.84% at 9,825.07**, while the **S&P 500** slipped **-0.16% to 7,418.97** and the **Nasdaq Composite** dipped **-0.37% to 25,093.78**. Among major AI compute and software names, **Broadcom (`AVGO`)** rose ~1.44% (~USD 396.79), **NVIDIA (`NVDA`)** edged +0.01% to **USD 141.85**, **TSMC (`TSM`)** closed nearly flat (-0.02%), **Palantir (`PLTR`)** eased ~0.64% (~USD 207.41), and **Micron (`MU`)** declined ~1.81%.
+
+- **One Stop Systems (`NASDAQ: OSS`) Announces USD 2.8M PCIe 6.0 Expansion Chassis Order (Dec 28 Release)**: Rugged and high-performance compute hardware provider **One Stop Systems** announced initial orders totaling **USD 2.8 million** for **100 next-generation PCIe 6.0 expansion chassis** (pre-production units) from the internal R&D organization of a Tier 1 global computing platform provider. The order builds on an October 2026 qualification milestone for OSS Gen5 systems and targets next-generation AI accelerated compute, power, and interconnect latency requirements.
+
+- **Other U.S. Semiconductor & Compute-Power Disclosures (Dec 28)**: **Algorhythm Holdings (`NASDAQ: RIME`)** reported a multi-year joint-venture engineering consulting contract valued at **USD 48 million–60 million** tied to a USD 50B+ U.S. semiconductor fabrication facility buildout, while **AZIO AI Holdings (`NASDAQ: AZIO`)** disclosed a non-binding **USD 10 million** stock letter of intent for a 5% equity stake in TexOil Holdings aimed at behind-the-meter natural-gas-to-compute power generation.
+
+## 2. HKEX & A-Share AI Infrastructure & Supply Chain Disclosures
+
+- **Moore Threads (`688795.SH`) Discloses MTT S6000 & T1000 AI GPUs Ahead of MDC 2026 (Dec 28 Evening Filing)**: Ahead of its December 29–30 MUSA Developer Conference, **Moore Threads (`688795.SH`)** issued a voluntary disclosure outlining plans to unveil MUSA-architecture **MTT S6000** flagship cloud training/inference GPUs (supporting a **100,000-card intelligent computing cluster** technical architecture for 10-trillion-parameter training), **MTT T1000** data-center inference GPUs for LLM "token factories" and video generation, plus **MTT S180** and **MTT X500** cards. The filing emphasized that the new products remain in customer technical integration and demand-communication stages and have **not yet generated sales revenue**.
+
+- **Huaqin Technology (`603296.SH`) EGM Approves RMB 5B Placement; Eoptolink (`300502.SZ`) Completes Board Transition (Dec 28 Filings)**: Server and ODM supplier **Huaqin Technology (`603296.SH`)** held its 2026 2nd Extraordinary General Meeting on December 28, passing resolutions for a proposed private placement of up to **RMB 5.0 billion** (including **RMB 2.5 billion** dedicated to hyperscale AI cluster supernodes, AI servers, and switches, subject to SSE review and CSRC registration). Optical transceiver leader **Eoptolink (`300502.SZ`)** completed its 4th EGM on December 28, electing its sixth Board of Directors and appointing senior executives.
+
+- **HKEX Year-End Tech IPO Split: Youibot (`03671.HK`) & Jingshi (`03257.HK`) Postpone Listings While Xihua (`06155.HK`) Proceeds (Dec 28 Filings)**: Late on December 28, robotics developer **Youibot (`03671.HK`)** and precision-testing equipment supplier **Jingshi (`03257.HK`)** both announced decisions to **postpone their global offerings and December 30 Main Board listings** citing current market conditions, cancelling underwriting agreements and share allotments with full interest-free application refunds (Jingshi refunds scheduled for Dec 30). Conversely, edge-AI chip designer **Xihua Technology (`06155.HK`)**—priced at **HKD 38.88/share** after drawing roughly **6,385x** retail oversubscription—and **Xintianxia (`06678.HK`)** remain on schedule for December 30 HKEX debuts, while power/audio IC maker **Yaoxinwei (`09875.HK`)** and **Kunlun New Energy (`03917.HK`)** debut on HKEX today (Dec 29).
+
+- **Ecosystem Filings: CRRC Times Electric (`688187.SH`/`03898.HK`), SMIC (`688981.SH`/`00981.HK`), Tinci (`002709.SZ`) & XPeng Jirui Zhixin (Dec 28)**: **CRRC Times Electric** announced an equity capital increase for subsidiary CRRC Electric Drive (raising registered capital from RMB 1.0 billion to RMB 1.55 billion), introducing **Xiaomi Zhizao Equity Investment Fund** with a **RMB 300 million** investment for a **9.6774%** stake. **SMIC** filed an HKEX Next Day Disclosure Return reflecting minor equity-plan share issuances (~6.015B total issued shares). **Tinci Materials (`002709.SZ`)** signed a 2027–2029 procurement framework with CATL for an estimated **2.25 million tonnes** of electrolyte. **XPeng** unveiled external chip commercialization unit **Jirui Zhixin** (built around its **750 TOPS Turing AI chip**) with a tripartite L4 physical-AI domain controller pact, while Zhangjiakou Shangyi signed a **RMB 5.878 billion** green-power AI cluster project (37.5 MW IT load, ~15,000 P) with Lenovo hardware-circularity cooperation.
+
+- **Dec 28 Market Close & ListedFacts Tracked Issuers**: On December 28, China's SSE Composite edged **-0.11% (3,553.67)**, SZSE Component **-0.34% (10,274.88)**, and ChiNext **+0.23% (2,194.40)** on RMB 1.14 trillion turnover; Hong Kong's **Hang Seng Index fell -1.38% (22,383.55)** and the **Hang Seng Tech Index dropped -3.48% (3,495.72)** as semiconductor and AI names pulled back. ListedFacts tracked issuers (`300599.SZ`, `01729.HK`, `02552.HK`, `PLTR`) released no new material statutory filings over the past 24 hours.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 29, 2026 – Jan 1, 2027)
+
+| Date (UTC+8 / Market) | Entity / Exchange | Scheduled Public Milestone |
+|---|---|---|
+| Tue, Dec 29 (Beijing / HKEX / BSE / MOFCOM) | Moore Threads (`MDC 2026`), `09875.HK`, `03917.HK`, `920313.BJ`, MOFCOM/GAC | **Moore Threads 2026 MUSA Developer Conference** opens in Beijing (`MTT S6000`/`T1000` unveilings); **MOFCOM/GAC Notice 2026 No. 63** legged-robot export controls take effect; **Yaoxinwei (`09875.HK`)** & **Kunlun New Energy (`03917.HK`)** HKEX debut; **Jiumu Chemical (`920313.BJ`)** BSE IPO subscription |
+| Wed, Dec 30 (HKEX / SSE / Beijing) | `06155.HK`, `06678.HK`, `03257.HK`, `03671.HK`, `732295.SH` | **Xihua Tech (`06155.HK`)** & **Xintianxia (`06678.HK`)** HKEX Main Board debuts (following Dec 28 IPO postponements of `03257.HK` & `03671.HK`; `03257.HK` refund processing Dec 30); **Baolun (`732295.SH`)** SSE IPO subscription; Day 2 of Moore Threads `MDC 2026` |
+| Thu, Dec 31 (SZSE / HKEX / U.S.) | `301685.SZ`, HKEX, NYSE, Nasdaq, SSE, SZSE | **Langgao Technology (`301685.SZ`)** ChiNext IPO subscription (high-speed PMSM motors including data-center cooling applications); **HKEX half-day trading** (New Year's Eve morning session ending 12:00 HKT); **NYSE, Nasdaq & SSE/SZSE** normal full trading sessions |
+| Fri, Jan 1, 2027 (Global Holiday / U.S. Law) | NYSE, Nasdaq, HKEX, SSE, SZSE, U.S. `S.6088` | **New Year's Day Holiday** — major U.S., Hong Kong, and Mainland China equity markets closed; U.S. **Export Controls Modernization Act of 2026 (`S.6088`)** scheduled to take effect automatically without presidential signature |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **费城半导体指数逆转收涨 0.84%，美股消化芯片出口法案与地缘消息（美东 12 月 28 日收盘）**：12 月 28 日周一美股早盘受周末美国总统确认放行《2026 年出口管制现代化法案》（`S.6088`）于 1 月 1 日不签字自动生效及地缘事件扰动低开，随后跌幅明显收窄。**费城半导体指数（SOX）** 盘中由跌转升，最终收涨 **0.84%** 报 **9,825.07 点**；**标普 500 指数** 收跌 **0.16%** 报 **7,418.97 点**；**纳斯达克综合指数** 收跌 **0.37%** 报 **25,093.78 点**。重点算力标的方面，**博通（AVGO）** 涨约 1.44%（约 396.79 美元），**英伟达（NVDA）** 微涨 0.01% 收报 **141.85 美元**，**台积电（TSM）** 近乎平盘（-0.02%），**Palantir（PLTR）** 小幅回落约 0.64%（约 207.41 美元），**美光科技（MU）** 收跌约 1.81%。
+
+- **One Stop Systems（NASDAQ: OSS）披露获 280 万美元 PCIe 6.0 扩展机箱初始订单（12 月 28 日公告）**：高性能与加固计算硬件厂商 **OSS** 宣布，从一家全球一级计算平台厂商的内部研发部门获得总额 **280 万美元** 的初始订单，交付 **100 套下一代 PCIe 6.0 扩展机箱**（预生产单元）。该订单延续双方 2026 年 10 月达成的 Gen5 平台认证合作，面向 AI 加速计算集群中的高带宽、低延迟与高功耗系统架构验证。
+
+- **其他海外半导体与算力基建披露（12 月 28 日）**：**Algorhythm Holdings（NASDAQ: RIME）** 披露其合资企业签署一项价值 **4,800 万至 6,000 万美元** 的多年期工程技术咨询合同，服务于美国西部总投资逾 500 亿美元的半导体晶圆厂建设项目；**AZIO AI Holdings（NASDAQ: AZIO）** 公告签署无约束力意向书，拟以约 **1,000 万美元** 股票对价收购 TexOil Holdings 5% 股权，探索井口天然气直供电（Gas-to-Compute）AI 数据中心供电模式。
+
+## 二、港股与 A 股 AI 硬件及产业链晚间披露
+
+- **摩尔线程（688795.SH）披露拟在 MDC 2026 发布 MTT S6000 与 T1000 等新品，提示尚未形成销售收入（12 月 28 日晚间公告）**：在 12 月 29–30 日 MUSA 开发者大会前夕，**摩尔线程** 发布自愿性披露公告，拟推出基于自主 MUSA 统一架构的旗舰级训练/推理 GPU **MTT S6000**（配套从智算卡、超节点到可支撑十万亿参数训练的 **十万卡级智算集群** 技术方案）、面向大模型“词元生产工厂”的数据中心推理 GPU **MTT T1000**，以及 **MTT S180**、**MTT X500** 显卡。公司明确提示，上述新产品目前正处于与重点客户技术对接及需求沟通阶段，**尚未形成销售收入**。
+
+- **华勤技术（603296.SH）股东会通过 50 亿元定增方案，新易盛（300502.SZ）完成董事会换届（12 月 28 日公告）**：AI 服务器及智能硬件 ODM 厂商 **华勤技术** 12 月 28 日召开 2026 年第二次临时股东会，审议通过总额不超过 **50 亿元** 的定增方案，其中 **25 亿元** 拟投入“大规模 AI 集群高性能算力基础设施研发及产业化项目”（聚焦超节点、AI 服务器、交换机等算力硬件，尚需上交所审核及证监会注册）。光模块龙头 **新易盛（300502.SZ）** 同日完成第四次临时股东会及第六届董事会第一次会议，选举产生新一届董事会并聘任高管团队。
+
+- **港股年末硬科技新股显著分化：优艾智合（03671.HK）与精实测控（03257.HK）同日公告延期上市（12 月 28 日晚间港交所公告）**：原定 12 月 30 日挂牌的机器人企业 **优艾智合（03671.HK）** 与精密测控设备商 **精实测控（03257.HK）** 于 12 月 28 日同步公告，经考量现行市况后决定**延迟全球发售及香港上市计划**，不予签订国际包销协议并取消股份配发，所有申请股款将不计息全额退还（其中精实测控定于 12 月 30 日启动退款）。相比之下，端侧 AI 芯片企业 **曦华科技（06155.HK）**（发行价 **38.88 港元/股**、公开发售获约 **6,385 倍** 超额认购）与 **芯天下（06678.HK）** 维持 12 月 30 日主板上市安排；**瑶芯微（09875.HK）** 与 **昆仑新材（03917.HK）** 则于今日（12 月 29 日）正式挂牌港交所。
+
+- **产业链协同与晶圆/能源基建披露（12 月 28 日）**：**时代电气（688187.SH / 03898.HK）** 公告控股子公司中车电驱实施增资扩股（注册资本由 10 亿元增至 15.5 亿元），引入 **北京小米智造股权投资基金** 以货币出资 **3 亿元** 认购新增注册资本（增资后持股 **9.6774%**）；**中芯国际（688981.SH / 00981.HK）** 披露港股翌日披露报表，因股份计划发行新股使已发行股份总数微增至约 60.15 亿股；**天赐材料（002709.SZ）** 公告与宁德时代签署 2027–2029 年采购合作协议，预计供应 **225 万吨** 电解液；**小鹏集团** 正式官宣芯片商业化独立主体 **极睿智芯**（基于 **750 TOPS** 图灵 AI 芯片），并与斯年智驾、均联智行签约落地 L4 级重载物理 AI；河北张家口尚义县签约总投资约 **58.78 亿元** 的 **嘉唐智算中心项目**（规划 37.5 MW IT 负荷、约 15,000 P 绿电直连算力，配套联想万全混合词元工厂硬件循环合作）。
+
+- **12 月 28 日盘面收盘及跟踪标的动态**：12 月 28 日 A 股三大指数震荡分化，上证指数收跌 **0.11%（3,553.67 点）**，深证成指跌 **0.34%（10,274.88 点）**，创业板指涨 **0.23%（2,194.40 点）**，全市场成交额约 1.14 万亿元；港股 **恒生指数跌 1.38%（22,383.55 点）**，**恒生科技指数大跌 3.48%（3,495.72 点）**，半导体与 AI 硬件板块整体承压。ListedFacts 已建档公司（`300599.SZ`、`01729.HK`、`02552.HK`、`PLTR`）过去 24 小时未见新增重大法定公告。
+
+## 三、未来 24–72 小时客观事件日历（2026 年 12 月 29 日至 2027 年 1 月 1 日）
+
+| 日期与市场 | 主体 / 交易所 | 预定公开节点 |
+|---|---|---|
+| 12 月 29 日（周二）北京 / 港股 / 北交所 / 商务部 | 摩尔线程（`688795.SH`）、`09875.HK`、`03917.HK`、`920313.BJ`、商务部/海关总署 | **摩尔线程 2026 MUSA 开发者大会（MDC 2026）** 在北京开幕（发布 `MTT S6000`/`T1000` 等新品）；**商务部、海关总署 2026 年第 63 号公告**腿式机器人相关物项出口管制正式生效；**瑶芯微（09875.HK）**、**昆仑新材（03917.HK）** 港交所主板上市；**九目化学（920313.BJ）** 北交所申购 |
+| 12 月 30 日（周三）港股 / 上交所 / 北京 | `06155.HK`、`06678.HK`、`03257.HK`、`03671.HK`、`732295.SH` | **曦华科技（06155.HK）**、**芯天下（06678.HK）** 港交所主板上市（原同日上市的 `03257.HK`、`03671.HK` 已于 28 日公告延期，其中 `03257.HK` 于 30 日启动退款）；**保伦股份（732295.SH）** 上交所主板申购；摩尔线程 MDC 2026 次日议程 |
+| 12 月 31 日（周四）深交所 / 港股 / 美股 | `301685.SZ`、港交所、纽交所、纳斯达克、沪深交易所 | **朗高科技（301685.SZ）** 创业板申购（主营高性能永磁同步电机，含数据中心温控制冷压缩机应用）；**港交所除夕半日市**（仅早市交易，12:00 连续交易结束，无午市）；**美股及 A 股全天正常交易** |
+| 1 月 1 日（周五）全球休市 / 美国法案节点 | 纽交所、纳斯达克、港交所、沪深北交易所、美国 `S.6088` 法案 | **元旦假期休市**：美股、港股及 A 股全天休市；美国《2026 年出口管制现代化法案》（**S.6088**）依据宪法 10 日机制预计于当日**不签字自动生效** |
+
+## Primary Sources
+- [2026-12-28] TheStreet — Stocks Shake Off Most of a Cuba-Driven Drop as Semiconductors Reverse Higher: https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher
+- [2026-12-28] FinanceFeeds — Nasdaq Falls 0.37% to 25,093 on Cuba Strike, Chip Law Fears: https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/
+- [2026-12-28] TokenPost — Philadelphia Semiconductor Index Rebounds to Close 0.84% Higher (9,825.07): https://www.tokenpost.com/news/investing/83237
+- [2026-12-28] Streetwise Reports — One Stop Systems (OSS) Lands US$2.8M Order for Next-Gen PCIe 6.0 Systems: https://www.streetwisereports.com/article/2026/12/28/ai-hardware-maker-lands-us-2-8m-order-for-next-gen-systems.html
+- [2026-12-28] Eastmoney — Moore Threads (688795.SH) Voluntary Disclosure on New MTT S6000 & T1000 Products: https://wap.eastmoney.com/a/202612283966026246.html
+- [2026-12-28] C114 — Huaqin Technology (603296.SH) Plans RMB 5B Private Placement Including RMB 2.5B AI Cluster Project: https://www.c114.net.cn/chip/158776.html
+- [2026-12-28] Eastmoney — Eoptolink (300502.SZ) Completes Board Transition & Senior Management Appointments: https://finance.eastmoney.com/a/202612283965889578.html
+- [2026-12-28] Ifeng Finance — Youibot (03671.HK) & Jingshi (03257.HK) Postpone HKEX Listings on Same Day: https://finance.ifeng.com/c/8zEfgiUMzRh
+- [2026-12-28] Eastmoney — Jingshi (03257.HK) Decides to Delay Global Offering & HKEX Listing Due to Market Conditions: https://finance.eastmoney.com/a/202612283965508519.html
+- [2026-12-28] CLS — CRRC Times Electric Subsidiary Capital Increase Introduces Xiaomi Zhizao Fund (RMB 300M): https://m.cls.cn/detail/2574557
+- [2026-12-28] Sohu / Announcement Digest — SMIC Issues Shares Under Equity Plan (Total Shares ~6.015B): https://m.sohu.com/a/1120997692_122014422
+- [2026-12-28] Sina Finance — Tinci Materials (002709.SZ) Signs 2.25M-Tonne Electrolyte Supply Agreement with CATL: https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-28/doc-inkfsxeh1632564.shtml
+- [2026-12-28] Guancha — XPeng Chip Unit Jirui Zhixin Debuts With Turing Chip L4 Heavy-Duty Physical AI Pact: https://www.guancha.cn/qiche/2026_12_28_914270.shtml
+- [2026-12-28] Sina Finance — HKEX Close: Hang Seng Tech Drops 3.48%, Memory & Chip Stocks Pull Back: https://finance.sina.com.cn/stock/bxjj/2026-12-28/doc-inkfsnqi0297174.shtml
+- [2026-12-28] Eastmoney — A-Share Market Close: Indices Mixed on RMB 1.14T Turnover; Comms & Grid ETFs Gain: https://finance.eastmoney.com/a/202612283965626034.html
+- [2026-12-28] HKEX — Trading Calendar and Holiday Schedule (Dec 31 Half-Day & Jan 1 Holiday): https://www.hkex.com.hk/Services/Trading/Derivatives/Overview/Trading-Calendar-and-Holiday-Schedule?sc_lang=en
+- [2026-12-27] STCN — Final 2026 A-Share IPO Subscriptions (Dec 29-31): https://www.stcn.com/article/detail/4397611.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

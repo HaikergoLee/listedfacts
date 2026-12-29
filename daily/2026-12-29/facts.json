@@ -1,0 +1,148 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-29",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-29/",
+  "as_of": "2026-12-29",
+  "coverage_window": "2026-12-28 08:30 CST – 2026-12-29 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-29",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-29): SOX Reverses +0.84%, OSS PCIe 6.0 Order, Moore Threads MTT S6000 & HKEX IPO Splits",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-29）：费城半导体逆转收涨 0.84%、摩尔线程拟发 MTT S6000、华勤 50 亿定增过会与港股新股分化",
+  "summary_en": "Tuesday bilingual disclosure briefing covering Dec 28 U.S. session moves (SOX reversing early losses to close +0.84% at 9,825.07 while Nasdaq eased -0.37%); One Stop Systems' (OSS) USD 2.8M PCIe 6.0 expansion chassis order; Dec 28 evening A-share/HKEX filings from Moore Threads (688795.SH MTT S6000/T1000 disclosure), Huaqin (603296.SH RMB 5B EGM approval), Eoptolink (300502.SZ board election), CRRC Times Electric (688187.SH/03898.HK Xiaomi fund investment), and SMIC (688981.SH/00981.HK); HKEX IPO postponements by Youibot (03671.HK) and Jingshi (03257.HK) versus Xihua's (06155.HK) ~6,385x debut setup; XPeng Jirui Zhixin; and Dec 29–Jan 1 calendars.",
+  "summary_zh": "周二双语公开动态简报：梳理美东 12 月 28 日行情（费城半导体指数盘中逆转收涨 0.84% 报 9,825.07 点，纳指收跌 0.37%）；One Stop Systems（OSS）获 280 万美元 PCIe 6.0 扩展机箱订单；12 月 28 日晚间 A 股与港股公告，包括摩尔线程（688795.SH）披露拟发 MTT S6000/T1000 等新品、华勤技术（603296.SH）股东会通过 50 亿元定增方案（25 亿元投向超大规模 AI 集群算力基建）、新易盛（300502.SZ）董事会换届、时代电气子公司引入小米智造 3 亿元增资、中芯国际股本披露；港股年末新股分化（优艾智合 03671.HK、精实测控 03257.HK 公告延期上市并退款，曦华科技 06155.HK 携约 6,385 倍超购按计划 30 日挂牌）；小鹏极睿智芯亮相；以及 12 月 29 日至 1 月 1 日市场与新股节点。",
+  "key_facts": [
+    {
+      "label": "US Market Close (Dec 28)",
+      "value": "SOX +0.84% (9,825.07)",
+      "period": "S&P 500 -0.16% / Nasdaq -0.37%"
+    },
+    {
+      "label": "OSS (NASDAQ: OSS)",
+      "value": "USD 2.8M PCIe 6.0 Order",
+      "period": "100 Pre-Prod Chassis, Tier-1 R&D (Dec 28)"
+    },
+    {
+      "label": "Moore Threads (688795.SH)",
+      "value": "MTT S6000 / T1000 Filing",
+      "period": "100k-Card Cluster Tech, No Sales Yet (Dec 28)"
+    },
+    {
+      "label": "Huaqin (603296.SH) EGM",
+      "value": "RMB 5.0B Placement Passed",
+      "period": "RMB 2.5B for Hyperscale AI Clusters (Dec 28)"
+    },
+    {
+      "label": "HKEX Tech IPO Split",
+      "value": "03671.HK & 03257.HK Delayed",
+      "period": "06155.HK (~6,385x) On Track for Dec 30"
+    },
+    {
+      "label": "HKEX Close (Dec 28)",
+      "value": "HSTECH -3.48% (3,495.72)",
+      "period": "HSI -1.38% (22,383.55) / SSE -0.11%"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Philadelphia Semiconductor Index",
+    "One Stop Systems PCIe 6.0",
+    "Moore Threads 688795.SH",
+    "Huaqin 603296.SH",
+    "Eoptolink 300502.SZ",
+    "HKEX IPO Postponement",
+    "CRRC Times Electric"
+  ],
+  "related_company_slugs": [],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-28",
+      "title": "TheStreet — Stocks Shake Off Most of a Cuba-Driven Drop as Semiconductors Reverse Higher",
+      "url": "https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "FinanceFeeds — Nasdaq Falls 0.37% to 25,093 on Cuba Strike, Chip Law Fears",
+      "url": "https://financefeeds.com/nasdaq-today-index-closes-down-0-37-as-cuba-strike-and-looming-chip-law-hit-tech/"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "TokenPost — Philadelphia Semiconductor Index Rebounds to Close 0.84% Higher (9,825.07)",
+      "url": "https://www.tokenpost.com/news/investing/83237"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Streetwise Reports — One Stop Systems (OSS) Lands US$2.8M Order for Next-Gen PCIe 6.0 Systems",
+      "url": "https://www.streetwisereports.com/article/2026/12/28/ai-hardware-maker-lands-us-2-8m-order-for-next-gen-systems.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Eastmoney — Moore Threads (688795.SH) Voluntary Disclosure on New MTT S6000 & T1000 Products",
+      "url": "https://wap.eastmoney.com/a/202612283966026246.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "C114 — Huaqin Technology (603296.SH) Plans RMB 5B Private Placement Including RMB 2.5B AI Cluster Project",
+      "url": "https://www.c114.net.cn/chip/158776.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Eastmoney — Eoptolink (300502.SZ) Completes Board Transition & Senior Management Appointments",
+      "url": "https://finance.eastmoney.com/a/202612283965889578.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Ifeng Finance — Youibot (03671.HK) & Jingshi (03257.HK) Postpone HKEX Listings on Same Day",
+      "url": "https://finance.ifeng.com/c/8zEfgiUMzRh"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Eastmoney — Jingshi (03257.HK) Decides to Delay Global Offering & HKEX Listing Due to Market Conditions",
+      "url": "https://finance.eastmoney.com/a/202612283965508519.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "CLS — CRRC Times Electric Subsidiary Capital Increase Introduces Xiaomi Zhizao Fund (RMB 300M)",
+      "url": "https://m.cls.cn/detail/2574557"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sohu / Announcement Digest — SMIC Issues Shares Under Equity Plan (Total Shares ~6.015B)",
+      "url": "https://m.sohu.com/a/1120997692_122014422"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sina Finance — Tinci Materials (002709.SZ) Signs 2.25M-Tonne Electrolyte Supply Agreement with CATL",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-28/doc-inkfsxeh1632564.shtml"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Guancha — XPeng Chip Unit Jirui Zhixin Debuts With Turing Chip L4 Heavy-Duty Physical AI Pact",
+      "url": "https://www.guancha.cn/qiche/2026_12_28_914270.shtml"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Sina Finance — HKEX Close: Hang Seng Tech Drops 3.48%, Memory & Chip Stocks Pull Back",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-28/doc-inkfsnqi0297174.shtml"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Eastmoney — A-Share Market Close: Indices Mixed on RMB 1.14T Turnover; Comms & Grid ETFs Gain",
+      "url": "https://finance.eastmoney.com/a/202612283965626034.html"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "HKEX — Trading Calendar and Holiday Schedule (Dec 31 Half-Day & Jan 1 Holiday)",
+      "url": "https://www.hkex.com.hk/Services/Trading/Derivatives/Overview/Trading-Calendar-and-Holiday-Schedule?sc_lang=en"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "STCN — Final 2026 A-Share IPO Subscriptions (Dec 29-31)",
+      "url": "https://www.stcn.com/article/detail/4397611.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}
