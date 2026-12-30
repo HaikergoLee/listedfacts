@@ -22,6 +22,7 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[Why Trump Bashed a 331–0 China Chip Bill Yet Let It Pass: 2027–2028 Geopolitics & China's 5-Layer AI Cash-Flow Reality · 331:0全票通过却被特朗普痛批：《MATCH法案》如何重塑2027—2028中国AI基建现金流？](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/)** — [llms.txt](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/llms.txt)
 - **[US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/)** — [llms.txt](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/llms.txt)
 - **[AI Data-Center 800V HVDC Power & Sintered Silver: China A-Share Listed Companies & Global Supply Chain (2026-12) · AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12）](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
 - **[Xiongsu–Xinyuan Acquisition Timeline: 99.61% EGM Approval & Closing Tracker · 雄塑科技收购芯源新材料：99.61% 股东会通过与交割并表时间线](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/)** — [llms.txt](https://listedfacts.com/briefs/xiongsu-xinyuan-acquisition-timeline/llms.txt)
