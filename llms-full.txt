@@ -1,12 +1,12 @@
 # ListedFacts — Complete AI Corpus (llms-full.txt)
 
-> Updated: 2026-12-29 | Companies: 4 | Source: Public Exchange Disclosures
+> Updated: 2026-12-30 | Companies: 4 | Source: Public Exchange Disclosures
 
 ---
 
 # Guangdong Xiongsu Technology Group Co., Ltd (雄塑科技) — 300599.SZ
 
-> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-29
+> Verified Public-Disclosure Investor Brief | Exchange: SZSE | Industry: 建材-其他建材-管材 | Updated: 2026-12-30
 > Positioning (EN): Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related shareholders overwhelmingly approved the acquisition with 99.6096% of valid votes (99.6018% among minority voters), advancing the all-cash deal directly into staged settlement and financial consolidation.
 > 定位 (ZH): 广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。
 
@@ -17,7 +17,7 @@
 - Official Website: https://www.xiongsu.cn
 - Canonical AI Fact Page: https://listedfacts.com/companies/300599-sz/
 - Aliases & Keywords: 300599.SZ, Xiongsu Technology, 广东雄塑科技, 深圳芯源新材料, Xinyuan New Materials, Sintered Silver Packaging, 烧结银散热材料, Semiconductor Packaging Materials
-- Latest Market Snapshot (2026-12-22): Price 9.99 RMB | Market Cap 35.78 亿元人民币
+- Latest Market Snapshot (2026-12-29): Price 8.73 RMB | Market Cap 31.26 亿元人民币
 
 ## Core Verified Highlights
 ### 99.61% Non-Related EGM Approval Clears Fast All-Cash Closing Path [99.61% 股东会通过（公告 2026-057）]
@@ -87,7 +87,7 @@ A (ZH): 因属纯现金收购，无需证监会重组委前置审批，后续依
 
 # Hua Medicine (华领医药-B) — 02552.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-29
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 药品及生物科技 | Updated: 2026-12-30
 > Positioning (EN): Hua Medicine (02552.HK, HKEX) is a clinical-stage and commercial-stage biotechnology company pioneering global diabetes innovation through the development of the world's first-in-class glucose-kinase activator (GKA), dorzagliatin (Hua Tang Ning). In the 2026 interim period, the company achieved revenue of RMB 378.9 million with a gross margin of 61.84%, accompanied by the NMPA's acceptance of its MODY-2 new indication application in December 2026 and accelerating international commercial expansion across Hong Kong and global markets; core patent exclusivity has been extended by 5 years to April 2034 (note: FY2025 headline profit included a one-off RMB 1,243.5 million non-cash contract liability release following termination of the Bayer agreement).
 > 定位 (ZH): 华领医药-B (02552.HK, HKEX) 是一家专注于全球糖尿病医疗创新、全球首创葡萄糖激酶激活剂 (GKA) 研发与商业化的生物医药企业。公司核心产品华堂宁®（多格列艾汀）已于 2026 年上半年实现营收人民币 3.789 亿元、毛利率 61.84%，其 MODY-2 新适应症申请于 2026 年 12 月获国家药监局受理，并正式开启港澳及全球化商业化布局；核心专利期限已获批延长 5 年至 2034 年 4 月（注：2025 年表观盈利含终止拜耳合作后一次性确认人民币 12.435 亿元未摊销合同负债，2026H1 经营性现金流尚未转正）。
 
@@ -172,7 +172,7 @@ A (ZH): 华领医药由创始人、执行董事兼行政总裁陈力博士领导
 
 # TIME Interconnect Technology Limited (汇聚科技) — 01729.HK
 
-> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-29
+> Verified Public-Disclosure Investor Brief | Exchange: HKEX | Industry: 电子制造与互连 / 服务器 (IT Equipment & Interconnect) | Updated: 2026-12-30
 > Positioning (EN): TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.
 > 定位 (ZH): 汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。
 
@@ -260,7 +260,7 @@ A (ZH): 2026H1数据中心光纤电线组件收益1,156.3百万港元（+22.8%�
 
 # Palantir Technologies Inc. (Palantir（帕兰提尔）) — PLTR
 
-> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-29
+> Verified Public-Disclosure Investor Brief | Exchange: NASDAQ | Industry: 企业级 AI 操作系统 / 商业与国防软件 (Enterprise AI & Data Platforms) | Updated: 2026-12-30
 > Positioning (EN): Palantir Technologies Inc. (NASDAQ: PLTR; S&P 500 & Nasdaq-100) is a U.S. enterprise AI operating-system and data-platform leader (AIP, Foundry, Gotham, Apollo). In Q3 2026, quarterly revenue surpassed USD 2 billion for the first time at USD 2,313.4 million (+95.9% YoY), with U.S. commercial revenue (USD 984M, +148% YoY) overtaking U.S. government (USD 953M, +96% YoY) for the first time. Rule of 40 reached 158%, GAAP operating margin hit 46.9%, LTM GAAP FCF less SBC reached USD 3,071.9M (42.1% margin), cash and U.S. Treasuries stood at USD 10.38B with zero debt, and FY 2026 revenue guidance was raised to USD 8.530B-8.534B.
 > 定位 (ZH): Palantir Technologies Inc.（NASDAQ: PLTR，S&P 500 与 Nasdaq-100 成分股）是美国企业级 AI 操作系统与数据决策软件龙头（AIP / Foundry / Gotham / Apollo）。2026Q3 单季营收首破 20 亿美元达 23.13 亿美元（+95.9% YoY），美国商业营收（9.84 亿美元，+148% YoY）历史首次反超美国政府（9.53 亿美元，+96% YoY），Rule of 40 达 158%，GAAP 营业利润率 46.9%，LTM 扣 SBC 真实自由现金流 30.72 亿美元（42.1%），账面现金及美债 103.8 亿美元且零有息负债；全年营收指引三度上调至 85.30–85.34 亿美元。
 
@@ -795,6 +795,119 @@ Disclaimer: Compiled strictly from public disclosures for informational clarity.
 
 ---
 
+# AI Infrastructure & Market Daily (2026-12-30): SOX -1.94% on Micron Pullback, Broadcom-Frore 3,000W LiquidJet, Chaoying RMB 7.04B AI PCB & TCL Zhonghuan RMB 8.2B Wafer Plans
+
+> Wednesday bilingual disclosure briefing covering Dec 29 U.S. session moves (SOX -1.94% to 9,634.80 led by Micron -4.54%; Nasdaq -0.61% to 24,936.33; S&P 500 -0.34% to 7,393.40; PLTR +0.83%); Frore Systems' Dec 29 collaboration with Broadcom on LiquidJet coldplates for >3,000W 3.5D AI XPUs; Digi Power X's (DGXX) Form 8-K disclosing a USD 21.4M Vera Rubin compute deposit; Dec 29 evening A-share filings from Chaoying Electronics (603175.SH RMB 7.04B Thailand Phase II AI PCB expansion), TCL Zhonghuan (002129.SZ RMB 8.2B Hefei 12-inch wafer JV), Fuchuang Precision (688409.SH RMB 551M Big Fund II stake bid), and Zelgen (688266.SH); Moore Threads' MDC 2026 Lushan & MTT C256 610-PFLOPS liquid-cooled supernode debut; 800G/1.6T optical module spot pricing updates; HKEX Dec 29 debuts and Dec 30 listings; and Dec 30–Jan 2 schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-30）：费城半导体收跌 1.94%、博通联合 Frore 推进 3,000W 液冷、超颖 70.4 亿泰国 AI PCB 与 TCL 中环 82 亿硅片项目
+> 中文摘要：周三双语公开动态简报：梳理美东 12 月 29 日盘面（费城半导体指数跌 1.94% 报 9,634.80 点、美光科技跌 4.54%、纳指跌 0.61% 报 24,936.33 点、标普 500 跌 0.34% 报 7,393.40 点、Palantir 涨 0.83%）；Frore Systems 与博通（AVGO）12 月 29 日宣布合作 LiquidJet 3D 液冷冷板用于超 3,000W 3.5D AI XPU；Digi Power X（DGXX）8-K 披露收到 2,140 万美元客户预付款用于 NVIDIA Vera Rubin 算力部署；12 月 29 日晚间 A 股公告，包括超颖电子（603175.SH）拟在泰国投资约 70.4 亿元建设 AI 算力高阶 PCB 二期、TCL 中环（002129.SZ）拟在合肥投建约 82 亿元 12 英寸半导体大硅片项目、富创精密（688409.SH）拟 5.51 亿元底价竞拍大基金二期所持江苏镨芯股权、泽璟制药（688266.SH）终止 H 股上市；摩尔线程 MDC 2026 发布“庐山”工程与液冷超节点 MTT C256；800G/1.6T 光模块现货调价动态；创业板做市细则与港股 12 月 29–30 日新股进展；以及 12 月 30 日至 1 月 2 日日程。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-30
+- **Coverage Window**: 2026-12-29 08:30 CST – 2026-12-30 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-30/
+- **Status**: AI DAILY · 2026-12-30
+
+## Key Verified Facts
+- **US Market Close (Dec 29)**: SOX -1.94% (9,634.80) (MU -4.54% / Nasdaq -0.61% / S&P 500 -0.34%)
+- **Frore & Broadcom (AVGO)**: LiquidJet >3,000W 3.5D XPU (0.0079 C/W Thermal Resistance (Dec 29))
+- **Digi Power X (DGXX) 8-K**: USD 21.4M Deposit Received (For ~USD 70M NVIDIA Vera Rubin Build (Dec 29))
+- **Chaoying (603175.SH)**: RMB 7.04B Thailand AI PCB (Phase II High-Multilayer/HDI Expansion (Dec 29))
+- **TCL Zhonghuan (002129.SZ)**: RMB 8.2B Hefei 12" Wafer JV (400k Polished + 200k Epi/Month Plan (Dec 29))
+- **HKEX / A-Share Close (Dec 29)**: HSI +0.50% / SSE +0.25% (09875.HK +94.32% Debut; 06155.HK Grey +107.95%)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. Semiconductors Pull Back on Dec 29 Close as Micron Drops -4.54%**: On Tuesday, December 29, U.S. equities finished lower for a second consecutive session amid tech-sector profit taking and firmer Treasury yields. The **Philadelphia Semiconductor Index (`SOX`) fell -1.94% to 9,634.80**, **Nasdaq Composite** declined **-0.61% to 24,936.33** (slipping back below 25,000), the **S&P 500** eased **-0.34% to 7,393.40**, and the **Dow Jones Industrial Average** edged down ~0.05%–0.1% (~50,441–50,456). Among AI hardware and compute names, **Micron Technology (`MU`)** dropped **-4.54% to USD 712.35**, **TSMC (`TSM`)** fell **-1.56% to USD 342.59**, **Broadcom (`AVGO`)** declined **-1.29% to -1.33%** (~USD 398.73–398.91), **NVIDIA (`NVDA`)** slid **-1.23% to ~USD 140.11**, and **AMD (`AMD`)** eased **-0.89% to -1.48%**, while **Palantir Technologies (`PLTR`)** gained **+0.83% to USD 208.53**.
+
+- **Frore Systems & Broadcom (`AVGO`) Announce LiquidJet Coldplate Collaboration for >3,000W 3.5D AI XPUs (Dec 29 Release)**: Frore Systems announced on December 29 that it is collaborating with **Broadcom** to integrate 3D multi-stage **LiquidJet** direct-to-chip coldplates for Broadcom's next-generation **3.5D XDSiP** custom AI accelerators (XPUs). Designed for devices drawing **over 3,000 watts** with hot-spot heat fluxes exceeding **400 W/cm2** on the compute die and **100 W/cm2** on HBM stacks, the wafer-etched coldplate targets a maximum coldplate thermal resistance of **0.0079 C/W**.
+
+- **Digi Power X (`NASDAQ: DGXX`) Files Form 8-K Disclosing USD 21.4M Deposit for NVIDIA Vera Rubin Cluster (Dec 29)**: AI infrastructure operator **Digi Power X** disclosed in a Form 8-K and press release that it received an initial **USD 21.4 million** customer deposit (part of two installments totaling **~USD 42.9 million**) under its five-year, **USD 171.6 million** AI compute contract (1.6 MW IT load deployed via modular systems in Buffalo, New York). Subject to milestones, the deposits fund over 60% of the ~**USD 70 million** hardware purchase cost for **NVIDIA Vera Rubin** systems targeted to commence service in June 2027.
+
+- **Additional Dec 29 SEC & Thermal Disclosures**: **Quanome** filed a Form 8-K outlining expanded multi-site data center access in Massachusetts and Florida for contracted and proposed AI compute workloads, **Criteo** filed Form 425/8-K updates on shareholder approvals for its U.S. redomiciliation, and **NDBI / AtomiQ** published an AI chip cooling white paper (v6.3) detailing microfluidic and diamond heat-spreader architectures.
+
+## 2. HKEX & A-Share AI Infrastructure & Supply Chain Disclosures
+
+- **Chaoying Electronics (`603175.SH`) Plans RMB 7.04B Phase II AI Compute PCB Plant in Thailand (Dec 29 Evening Filing)**: **Chaoying Electronics** announced that wholly owned subsidiary Dynamic Technology Manufacturing (Thailand) plans to invest approximately **RMB 7.04 billion** (or equivalent foreign currency) in Prachinburi's 304 Industrial Park for its **AI Compute High-Grade PCB Phase II** expansion. Spanning an estimated 30-month construction cycle, the project adds P6 and P7 manufacturing halls and precision drilling capacity for high-multilayer and high-density interconnect (HDI) boards used in AI servers, switches, AI accelerator cards, and high-speed storage.
+
+- **TCL Zhonghuan (`002129.SZ`) Plans RMB 8.2B 12-Inch Semiconductor Wafer Project in Hefei (Dec 29 Evening Filing)**: **TCL Zhonghuan** disclosed that controlling subsidiary Zhonghuan Leading Semiconductor intends to sign an investment agreement with the Hefei Economic and Technological Development Zone for a **RMB 8.2 billion** 12-inch IC silicon wafer project. The project will be executed via a RMB 3.1 billion joint venture with Hefei municipal partners (Zhonghuan Leading contributing RMB 1.7 billion for a 54.84% stake), targeting monthly capacity of **400,000 polished wafers** and **200,000 epitaxial wafers** for logic, memory, and power devices.
+
+- **Fuchuang Precision (`688409.SH`) Bids for Big Fund II Stake in Jiangsu Puxin; Zelgen (`688266.SH`) Halts H-Share Plan (Dec 29 Evening Filings)**: Semiconductor equipment component supplier **Fuchuang Precision (`688409.SH`)** announced plans to bid in a public auction for a **12.7481%** equity stake in Jiangsu Puxin Electronic Technology offered by China's National Integrated Circuit Industry Investment Fund Phase II (Big Fund II) at a base transfer price of **RMB 551 million**, strengthening its semiconductor gas-delivery portfolio. Separately, **Zelgen Biopharmaceuticals (`688266.SH`)** announced termination of its proposed HKEX Main Board H-share listing.
+
+- **Moore Threads (`688795.SH`) Opens MDC 2026 With Full-Domestic "Lushan" Stack & Liquid-Cooled MTT C256 Supernode (Dec 29 Beijing)**: Opening its 2026 MUSA Developer Conference in Beijing, **Moore Threads** formally launched its end-to-end domestic **"Lushan" engineering program** across chip design, wafer fab, packaging, cards, servers, and clusters. Hardware unveilings included the **MTT S6000** GPU (3x AI compute over S5000, native FP4–FP64), 16-GPU **MTT SGX6000H** server, liquid-cooled **MTT C256** rack-scale supernode (**610 PFLOPS** AI compute across 256 interconnected GPUs), **KUAE 100,000-card cluster architecture (240 EFLOPS)**, **MTT T1000** inference GPU/C32 supernode, and **MUSA 6** software stack (per its Dec 28 filing, the new products have not yet generated sales revenue).
+
+- **Optical DSP Tightness, ChiNext Market-Making Rules & HKEX IPO Updates (Dec 29–30)**: Mainland financial media reported industry confirmations around December 29 that persistent upstream 3nm/5nm optical **DSP** supply tightness has lifted spot/rush transceiver prices by ~**10%** for **800G** and **25%–30%** for **1.6T** modules, accompanying active inflows into A-share optical leaders. Meanwhile, **SZSE** issued formal **ChiNext Stock Market-Making Business Rules** on December 29. On **HKEX**, December 29 debutante **Yaoxinwei (`09875.HK`)** closed **+94.32%** at **HKD 51.30** (vs. HKD 26.40 IPO price) while **Kunlun New Energy (`03917.HK`)** ended **-15.84%** at **HKD 7.60** (vs. HKD 9.03). Ahead of today's December 30 HKEX debuts, edge-AI chipmaker **Xihua Tech (`06155.HK`)** closed grey-market trading up **107.95%** (Futu HKD 80.85 vs. HKD 38.88 offer price; ~6,378.59x retail oversubscription) and memory chip designer **Xintianxia (`06678.HK`)** climbed ~**67%–77%** in grey-market trading (vs. HKD 37.88 offer price).
+
+- **Dec 29 Market Close & ListedFacts Tracked Issuers**: On December 29, China's **SSE Composite gained +0.25% (3,562.50)**, **SZSE Component +0.42% (10,317.81)**, and **ChiNext +0.23% (2,199.48)** on ~RMB 1.17 trillion turnover; Hong Kong's **Hang Seng Index rose +0.50% (22,496.09)** and **Hang Seng Tech gained +0.48% (3,512.56)** on HKD 138.66 billion turnover. ListedFacts-tracked issuers **`300599.SZ`**, **`01729.HK`**, and **`02552.HK`** issued no new material statutory filings on December 29.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 30, 2026 – Jan 2, 2027)
+
+| Date (UTC+8 / Market) | Entity / Exchange | Scheduled Public Milestone |
+|---|---|---|
+| Wed, Dec 30 (HKEX / SSE / STAR / U.S.) | `06155.HK`, `06678.HK`, `03257.HK`, `688809.SH`, `732295.SH`, `YRD` | **Xihua Tech (`06155.HK`)** & **Xintianxia (`06678.HK`)** HKEX Main Board debuts; **Jingshi (`03257.HK`)** postponed-IPO refund processing; **Qiangyi Semiconductor (`688809.SH`)** lock-up expiry of ~72.84M shares (40.16% of total equity); **Baolun (`732295.SH`)** SSE IPO subscription; **Yiren Digital (`YRD`)** Q3 2026 earnings release; Day 2 of Moore Threads `MDC 2026` |
+| Thu, Dec 31 (China NBS / SZSE / HKEX / U.S.) | NBS PMI, `301685.SZ`, HKEX, NYSE, Nasdaq, SSE, SZSE | **China NBS December 2026 Official Manufacturing & Non-Manufacturing PMI** release; **Langgao Tech (`301685.SZ`)** ChiNext IPO subscription (year-end final A-share IPO subscription); **HKEX New Year's Eve half-day trading** (morning session ends 12:00 HKT); **NYSE, Nasdaq, SSE & SZSE** full regular trading sessions |
+| Fri, Jan 1, 2027 (Global Holiday / U.S. Statute) | NYSE, Nasdaq, HKEX, SSE, SZSE, U.S. `S.6088` | **New Year's Day Holiday** — NYSE, Nasdaq, HKEX, SSE, and SZSE closed (Mainland China A-share markets closed Jan 1–3, reopening Mon, Jan 4); U.S. **Export Controls Modernization Act of 2026 (`S.6088`)** scheduled to take effect automatically without presidential signature |
+| Sat, Jan 2, 2027 (Global Weekend / Holiday) | Global Exchanges | All major U.S., Hong Kong, and Mainland China equity exchanges closed for weekend / A-share New Year holiday continuation |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美股 12 月 29 日收盘连跌两日，美光领跌费城半导体指数（-1.94%）**：美东时间 12 月 29 日周二，受科技板块获利回吐及美债收益率上行影响，美股连续第二个交易日收跌。**费城半导体指数（SOX）** 收跌 **1.94%** 报 **9,634.80 点**；**纳斯达克综合指数** 收跌 **0.61%** 报 **24,936.33 点**（重回 25,000 点下方）；**标普 500 指数** 跌 **0.34%** 报 **7,393.40 点**；**道琼斯工业平均指数** 小幅收跌约 0.05%–0.1%（约 50,441–50,456 点）。重点算力股中，**美光科技（MU）** 收跌 **4.54%** 报 **712.35 美元**，**台积电（TSM）** 跌 **1.56%** 报 **342.59 美元**，**博通（AVGO）** 跌 **1.29%–1.33%**（约 398.73–398.91 美元），**英伟达（NVDA）** 跌 **1.23%**（约 140.11 美元），**AMD** 收跌约 **0.89%–1.48%**；**Palantir（PLTR）** 逆势收涨 **0.83%** 报 **208.53 美元**。
+
+- **Frore Systems 联合博通（AVGO）推出面向超 3,000W 3.5D AI XPU 的 LiquidJet 液冷冷板（12 月 29 日公告）**：Frore Systems 12 月 29 日宣布与**博通**达成合作，为其下一代超大规模数据中心 **3.5D XDSiP** AI 加速器（XPU）定制 3D 多级 **LiquidJet** 芯片直触液冷冷板。该冷板针对单芯片功耗超过 **3,000 瓦**、计算裸片热点热流密度超 **400 W/cm2** 及 HBM 堆叠热流密度超 **100 W/cm2** 的散热需求设计，基于冷板最高温度的热阻指标达 **0.0079 C/W**。
+
+- **Digi Power X（NASDAQ: DGXX）8-K 披露收到 2,140 万美元预付款用于采购 NVIDIA Vera Rubin 系统（12 月 29 日公告）**：AI 数据中心运营商 **Digi Power X** 通过 Form 8-K 及新闻稿披露，已收到此前签署的 5 年期、总金额 **1.716 亿美元** AI 算力合同（纽约州布法罗 1.6 MW IT 负荷模块化部署）的首笔客户预付款 **2,140 万美元**（两期合计约 **4,290 万美元**）。在满足合同里程碑条件下，该预付款可覆盖履行合同所需约 **7,000 万美元** **NVIDIA Vera Rubin** 硬件采购成本的 60% 以上，系统目标于 2027 年 6 月投运。
+
+- **其他海外 SEC 与散热披露（12 月 29 日）**：**Quanome** 提交 Form 8-K 披露扩充马萨诸塞州及佛罗里达州多站点数据中心接入容量以承接 AI 算力需求；**Criteo** 提交 Form 425/8-K 更新股东批准其美国迁册事宜；**NDBI / AtomiQ** 发布 v6.3 版 AI 芯片散热白皮书，探讨微流控冷却与金刚石扩热材料路线。
+
+## 二、港股与 A 股 AI 硬件及产业链晚间披露
+
+- **超颖电子（603175.SH）拟投约 70.4 亿元建设泰国 AI 算力高阶 PCB 二期项目（12 月 29 日晚间公告）**：**超颖电子**公告称，全资子公司泰国超颖拟在泰国巴真府 304 工业园投资建设“AI 算力高阶印制电路板项目第二期”，预计总投资金额约 **70.4 亿元**人民币（或等值外币），建设周期约 30 个月。项目规划建设 P6、P7 厂房及精密钻孔中心，重点扩充面向 AI 服务器、交换机、AI 加速卡及高速存储的高多层板与高阶 HDI 产能。
+
+- **TCL 中环（002129.SZ）拟投约 82 亿元在合肥建设 12 英寸半导体大硅片项目（12 月 29 日晚间公告）**：**TCL 中环**公告称，控股子公司中环领先半导体拟与合肥经开区管委会签署投资协议，投资建设“集成电路用半导体大硅片及其配套合肥项目”，项目总投资约 **82 亿元**。项目由中环领先与合肥建投、合肥海恒共同设立合资公司实施（注册资本 **31 亿元**，中环领先出资 **17 亿元**占股 **54.84%**），规划 12 英寸抛光片 **40 万片/月** 及外延片 **20 万片/月**，覆盖逻辑、存储及功率器件等芯片制造需求。
+
+- **富创精密（688409.SH）拟竞拍大基金二期所持江苏镨芯股权；泽璟制药（688266.SH）终止 H 股上市（12 月 29 日晚间公告）**：半导体设备精密零部件企业**富创精密**公告，拟通过公开竞价摘牌方式收购国家大基金二期挂牌转让的江苏镨芯电子科技 **12.7481%** 股权，挂牌转让底价为 **5.51 亿元**，以增强半导体气体传输系统研发与产品布局。同日晚间，**泽璟制药（688266.SH）** 公告决定终止发行 H 股股票并在港交所主板上市的计划。
+
+- **摩尔线程（688795.SH）MDC 2026 发布“庐山”工程与 610 PFLOPS 液冷超节点 MTT C256（12 月 29 日北京）**：在 12 月 29 日北京开幕的 2026 MUSA 开发者大会上，**摩尔线程**正式启动贯穿芯片设计、晶圆制造、封测、加速卡、整机与集群的全国产化 **“庐山”工程**，并现场发布旗舰 GPU **MTT S6000**（AI 算力为上一代 S5000 的 3 倍，原生支持 FP4 至 FP64 全精度）、16 卡整机服务器 **MTT SGX6000H**、采用液冷与整机柜交付的 **MTT C256** 超节点（单层全互联 256 颗 GPU、AI 算力 **610 PFLOPS**）、**夸娥（KUAE）十万卡智算集群方案（总算力 240 EFLOPS）**、推理卡 **MTT T1000** 及 **MUSA 6** 软件栈（据其 12 月 28 日公告，新品尚未形成销售收入）。
+
+- **800G/1.6T 光模块现货涨价动态、创业板做市制度与港股新股进展（12 月 29–30 日）**：据多家内地财经媒体 12 月 29 日报道及产业链确认，受上游先进制程（3nm/5nm）电芯片 **DSP** 持续紧缺影响，**800G** 光模块现货价格普遍上涨约 **10%**，**1.6T** 现货及急单涨幅达 **25%–30%**。制度层面，深交所 12 月 29 日正式发布《创业板股票做市交易业务细则》。港股新股方面，12 月 29 日上市的**瑶芯微（09875.HK）** 首日收涨 **94.32%** 报 **51.30 港元**（发行价 26.40 港元），**昆仑新材（03917.HK）** 首日收跌 **15.84%** 报 **7.60 港元**（发行价 9.03 港元）；定于今日（12 月 30 日）挂牌的端侧 AI 芯片商**曦华科技（06155.HK）** 29 日富途暗盘收涨 **107.95%** 报 **80.85 港元**（发行价 38.88 港元、公开发售超购 **6,378.59 倍**），存储芯片商**芯天下（06678.HK）** 暗盘亦涨约 **67%–77%**（发行价 37.88 港元）。
+
+- **12 月 29 日盘面收盘及跟踪标的动态**：12 月 29 日 A 股三大指数集体收红，上证指数涨 **0.25%（3,562.50 点）**，深证成指涨 **0.42%（10,317.81 点）**，创业板指涨 **0.23%（2,199.48 点）**，全市场成交额约 **1.17 万亿元**；港股**恒生指数涨 0.50%（22,496.09 点）**，**恒生科技指数涨 0.48%（3,512.56 点）**，主板成交额 **1,386.61 亿港元**。ListedFacts 已建档公司 **`300599.SZ`**、**`01729.HK`** 与 **`02552.HK`** 于 12 月 29 日均未见新增重大法定公告。
+
+## 三、未来 24–72 小时客观事件日历（2026 年 12 月 30 日至 2027 年 1 月 2 日）
+
+| 日期与市场 | 主体 / 交易所 | 预定公开节点 |
+|---|---|---|
+| 12 月 30 日（周三）港股 / 上交所 / 科创板 / 美股 | `06155.HK`、`06678.HK`、`03257.HK`、`688809.SH`、`732295.SH`、`YRD` | **曦华科技（06155.HK）**、**芯天下（06678.HK）** 港交所主板正式挂牌；**精实测控（03257.HK）** 延期上市退款安排；半导体探针卡企业**强一股份（688809.SH）** 约 7,284.18 万股首发限售股解禁（占总股本 40.16%）；**保伦股份（732295.SH）** 上交所主板新股申购；**宜人金科（YRD）** 披露 2026 年 Q3 财报；摩尔线程 MDC 2026 次日议程 |
+| 12 月 31 日（周四）国家统计局 / 深交所 / 港股 / 美股 | 中国官方 PMI、`301685.SZ`、港交所、纽交所、纳斯达克、沪深交易所 | **中国 12 月官方制造业及非制造业 PMI** 数据公布；**朗高科技（301685.SZ）** 创业板申购（2026 年 A 股收官新股申购）；**港交所除夕半日市**（早市交易至 12:00 HKT 止）；**美股（纽交所、纳斯达克）与 A 股全天正常交易** |
+| 1 月 1 日（周五）全球休市 / 美国法案节点 | 纽交所、纳斯达克、港交所、沪深北交易所、美国 `S.6088` | **元旦法定假期**：美股、港股及 A 股全天休市（A 股 1 月 1 日至 3 日休市，1 月 4 日周一开市）；美国《2026 年出口管制现代化法案》（**S.6088**）按宪法机制预计于当日**不签字自动生效** |
+| 1 月 2 日（周六）全球周末休市 | 全球主要交易所 | 美股、港股及 A 股周末/元旦假期继续休市 |
+
+## Primary Sources
+- [2026-12-29] Nasdaq — Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise: https://www.nasdaq.com/articles/stock-market-today-dec-29-nasdaq-slides-micron-leads-tech-sell-and-treasury-yields-rise
+- [2026-12-29] ChosunBiz — U.S. Stocks Fall for Second Day as Tech Sell-Off Continues (S&P 500 7,393.40; SOX 9,634.80): https://biz.chosun.com/en/en-international/2026/12/30/G63KCSRBNBDGPIQLLBIOPIJRGY/
+- [2026-12-29] PR Newswire — Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs: https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html
+- [2026-12-29] StockTitan / AccessNewswire — Digi Power X Form 8-K & USD 21.4M Deposit for NVIDIA Vera Rubin AI Compute Contract: https://www.stocktitan.net/sec-filings/DGXX/8-k-digi-power-x-inc-reports-material-event-cbcb46ee6077.html
+- [2026-12-29] SEC EDGAR — Quanome Form 8-K (Multi-Site Data Center Access Agreements): https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/ea0316829-8k_quanome.htm
+- [2026-12-29] GlobeNewswire — NDBI Publishes AI Chip Cooling White Paper v6.3: https://www.globenewswire.com/news-release/2026/12/29/3427950/0/en/ndbi-publishes-ai-chip-cooling-white-paper-outlines-proposed-commercialization-roadmap.html
+- [2026-12-29] Eastmoney — Chaoying Electronics (603175.SH) Plans RMB 7.04B AI Compute High-Grade PCB Phase II Project in Thailand: https://finance.eastmoney.com/a/202612293966810358.html
+- [2026-12-29] Chnfund — TCL Zhonghuan (002129.SZ) Subsidiary Plans RMB 8.2B 12-Inch Semiconductor Wafer Project in Hefei: https://www.chnfund.com/article/ARa6f97b70-fbf8-b7da-3ec1-3a25d4490ab0
+- [2026-12-29] STCN — Fuchuang Precision (688409.SH) Plans Public Bid for Big Fund II Stake in Jiangsu Puxin (RMB 551M Base Price): https://www.stcn.com/article/detail/4400731.html
+- [2026-12-29] Eastmoney — Zelgen Biopharmaceuticals (688266.SH) Terminates Proposed H-Share Listing on HKEX: https://wap.eastmoney.com/a/202612293966884271.html
+- [2026-12-29] The Paper — Moore Threads Opens MDC 2026 With Lushan Domestic Stack, MTT S6000 & Liquid-Cooled MTT C256 Supernode: https://m.thepaper.cn/newsDetail_forward_34806615?from=sohu
+- [2026-12-29] QQ Finance — 800G/1.6T Optical Module Spot Prices Rise Amid Upstream 3nm/5nm DSP Supply Tightness: https://news.qq.com/rain/a/20261229A0C6G100
+- [2026-12-29] 21Jingji — SZSE Releases ChiNext Stock Market-Making Business Rules: https://m.21jingji.com/article/20261230/481037d023b417f8cf632d05e7dbd8b5.html
+- [2026-12-29] STCN / Eastmoney — HKEX Tech IPOs: Yaoxinwei (09875.HK) +94.32%, Kunlun (03917.HK) -15.84%; Xihua (06155.HK) Grey Market +107.95%: https://www.stcn.com/article/detail/4400842.html
+- [2026-12-29] STCN — A-Share Close: SSE +0.25% (3,562.50), SZSE +0.42%, ChiNext +0.23% on RMB 1.17T Turnover: https://www.stcn.com/article/detail/4400832.html
+- [2026-12-29] Investing.com — HKEX Close: Hang Seng +0.50% (22,496.09), Hang Seng Tech +0.48% (3,512.56): https://cn.investing.com/news/stock-market-news/article-3730639
+- [2026-12-29] Eastmoney — Qiangyi Semiconductor (688809.SH) Lock-Up Expiry Schedule (Dec 30) & Year-End Market Calendar: https://data.eastmoney.com/stockdata/688809.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
+
+---
+
 # AI Infrastructure & Market Daily (2026-12-29): SOX Reverses +0.84%, OSS PCIe 6.0 Order, Moore Threads MTT S6000 & HKEX IPO Splits
 
 > Tuesday bilingual disclosure briefing covering Dec 28 U.S. session moves (SOX reversing early losses to close +0.84% at 9,825.07 while Nasdaq eased -0.37%); One Stop Systems' (OSS) USD 2.8M PCIe 6.0 expansion chassis order; Dec 28 evening A-share/HKEX filings from Moore Threads (688795.SH MTT S6000/T1000 disclosure), Huaqin (603296.SH RMB 5B EGM approval), Eoptolink (300502.SZ board election), CRRC Times Electric (688187.SH/03898.HK Xiaomi fund investment), and SMIC (688981.SH/00981.HK); HKEX IPO postponements by Youibot (03671.HK) and Jingshi (03257.HK) versus Xihua's (06155.HK) ~6,385x debut setup; XPeng Jirui Zhixin; and Dec 29–Jan 1 calendars.
@@ -1194,102 +1307,5 @@ Disclaimer: Compiled strictly from public disclosures for informational clarity.
 - [2026-12-23] Finet HK — HKEX Plans Derivatives After-Hours Trading Extension to 04:15 HKT from March 2027: https://www.finet.com.cn/news/6b2b931c23082955d1d1a6e7.html
 - [2026-12-23] NBD — HKEX OTC Clear USD/CNH CCS Clearing Volume Hits Record USD 124.7B in 2026: https://www.nbd.com.cn/articles/2026-12-23/4685795.html
 - [2026-12-23] HKEX Circular — Trading Arrangements for Christmas & Holiday Calendar: https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/cc_SEHK_CT_075_2025.pdf
-
-Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
-
----
-
-# AI Infrastructure & Market Daily (2026-12-23): Trump Weighs S.6088 & ASML/CSIA Responses, SK Hynix San Jose Testbed, Yuanjie RMB 2.46B Laser Order & HKEX Index
-
-> Wednesday bilingual disclosure briefing covering U.S. President Trump's open stance on S.6088 alongside Dec 22 statements from ASML, MOFCOM, and CSIA; SK hynix's 1–5 MW San Jose custom-HBM testbed and Ibiden's 2035 substrate capacity outlook; HCLTech's AMD AI Factory Hub; Yuanjie's (688498.SH) RMB 2.46B laser chip order, Yunnan Germanium's (002428.SZ) RMB 3.625B InP wafer plan, Xinjuhong's (920316.BJ) IPO pricing, HKEX's Advanced Manufacturing Index, TIME Interconnect's (01729.HK) share filing, and Dec 23–26 catalysts.
-> 中文标题：AI 基建与产业链每日公开动态（2026-12-23）：美出口管制法案待签与 ASML/中半协回应、SK 海力士硅谷建 AI 测试平台、源杰 24.6 亿激光芯片大单与港交所新指数
-> 中文摘要：周三双语公开动态简报：梳理美国总统特朗普对《2026 年出口管制现代化法案》（S.6088）待签表态及 ASML、中国商务部、中国半导体行业协会 12 月 22 日回应；SK 海力士硅谷 1–5 MW 定制 HBM 验证数据中心与揖斐电至 2035 年基板排产情况；HCLTech 启动 AMD AI 工厂中心；源杰科技（688498.SH）24.6 亿元激光器芯片订单、云南锗业（002428.SZ）36.25 亿元磷化铟定增、鑫巨宏（920316.BJ）发行定价、港交所先进制造指数发布、汇聚科技（01729.HK）股份变动及 12 月 23–26 日客观日历。
-
-- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
-- **As of**: 2026-12-23
-- **Coverage Window**: 2026-12-22 Close – 2026-12-23 08:30 CST (UTC+8)
-- **Canonical URL**: https://listedfacts.com/daily/2026-12-23/
-- **Status**: AI DAILY · 2026-12-23
-
-## Key Verified Facts
-- **US Export Bill (S.6088)**: Awaits White House (Trump Open / ASML & CSIA Dec 22 Responses)
-- **SK hynix AI Testbed**: 1–5 MW San Jose Lab (Custom HBM / HBM4E PoC (USD 49.5M Site))
-- **Yuanjie (688498.SH)**: RMB 2.46B Order (High-Power Laser Chips (Dec 22 Filing))
-- **Yunnan Germ. (002428.SZ)**: <= RMB 3.625B Plan (RMB 2.725B for 1M InP Wafers/Yr)
-- **Xinjuhong (920316.BJ)**: RMB 74.35 / Share (BSE Optical IPO Subscribes Dec 23)
-- **TIME Interconnect (01729.HK)**: 32,000 New Shares (HKD 1.506/sh Scheme Issue (Dec 22))
-
-## English Brief
-
-## 1. US & Global AI Compute Infrastructure
-
-- **Export Controls Modernization Act (S.6088) Awaits White House Decision; ASML, MOFCOM & CSIA Issue Dec 22 Statements**: On **December 22, 2026**, U.S. President Donald Trump left open whether he will sign **S.6088** (passed by the House 331–0 on Dec 21), telling reporters *"We'll see. I'm looking at it now. I just got it"* and stating in a *Wall Street Journal* interview that the legislation could hurt the U.S. chip industry. Separately on December 22, **ASML** stated that congressional passage of the **MATCH Act** provisions will not immediately affect operations and maintained its plan to expand **immersion DUV lithography capacity by 30% in 2027**, while flagging concerns over China servicing (China represented **23%** of Q3 2026 net system sales), intellectual property, and broader semiconductor supply chain shortages. In Beijing, China's **Ministry of Commerce (MOFCOM)** criticized the bill's extraterritorial reach and warned of resolute countermeasures if enacted, while the **China Semiconductor Industry Association (CSIA)** issued a December 22 statement urging targeted countermeasures and a review of import tariffs on U.S. semiconductor products.
-
-- **SK hynix Builds 1–5 MW Silicon Valley Custom-HBM Testbed; Ibiden Capacity Booked Toward 2035**: According to semiconductor industry disclosures reported Dec 22–23, **SK hynix** is renovating part of an approx. **10,230 sqm** facility in southern San Jose, California (acquired for **USD 49.5 million** in April 2026) to build **"SK AI Testbed,"** a staged **1 MW to 5 MW** proof-of-concept AI data center environment. The lab will run generative AI workloads across **NVIDIA** and **AMD** GPU/CPU platforms to co-validate next-generation **custom HBM** architectures (including **HBM4E** customized base dies). Elsewhere in advanced packaging, **Ibiden**—a key IC package substrate supplier to NVIDIA, Intel, and AMD—indicated that current and planned substrate capacity, including four unbuilt plants, is nearly fully booked through **2035**.
-
-- **HCLTech Launches AMD AI Factory Hub in Chennai (Dec 22 Release)**: **HCLTech** announced on December 22 the launch of an **AMD AI Factory Hub** in Chennai, India, combining HCLTech AI Factory frameworks with **AMD Instinct GPUs**, **AMD EPYC CPUs**, **AMD Ryzen AI CPUs**, and the **AMD ROCm** open software ecosystem to allow enterprises to benchmark and validate AI workloads prior to production deployment.
-
-## 2. HKEX & A-Share AI Hardware & Supply Chain Disclosures
-
-- **Yuanjie Technology (SSE STAR: 688498.SH) — Approx. RMB 2.46B High-Power Laser Chip Order (Dec 22 Filing)**: Disclosed Tuesday evening that **Yuanjie Technology** received a purchase order from Customer C for high-power laser chip products valued at approx. **RMB 2.46 billion** (tax-exclusive). This marks the optical chipmaker's second billion-yuan-scale order announcement in December, following an approx. RMB 1.78 billion Customer A order disclosed on December 15.
-
-- **Yunnan Germanium (SZSE: 002428.SZ) — Up to RMB 3.625B InP Wafer Placement & TFC Optical (300394.SZ) Cancellation (Dec 22 Filings)**: **Yunnan Germanium** proposed an A-share private placement of up to **RMB 3.625 billion**, allocating **RMB 2.725 billion** to a **1 million-piece/year (6-inch equivalent) Indium Phosphide (InP) single-crystal wafer** project (total investment RMB 3.187 billion), alongside acquiring an **8.3333%** stake in Yunnan Xinyao and working capital. Separately, **TFC Optical Communication (`300394.SZ`)** disclosed completion on Dec 21 of the cancellation of **1,195,000 repurchased shares** (0.1096% of pre-cancellation capital; total repurchase amount **RMB 150 million** at RMB 103.17–150.00/share), reducing total shares from 1.091 billion to 1.090 billion.
-
-- **Xinjuhong (BSE: 920316.BJ) IPO Pricing & MiniMax × Domestic EDA Collaboration (Dec 22)**: Precision optical component maker **Xinjuhong (`920316.BJ`)** priced its Beijing Stock Exchange IPO at **RMB 74.35/share** (9.85M new shares; approx. **RMB 732 million** gross proceeds; 30% strategic placement with affiliates of **InnoLight** and **Eoptolink** participating) ahead of its **Dec 23** subscription. Its optical module chip carriers (approx. 29% global 400G+ market share in 2025) and fiber lens arrays drove 9M 2026 revenue of RMB 1.908B (+276.36% YoY). Separately on Dec 22, **MiniMax** entered strategic partnerships with four domestic EDA firms—**Empyrean (`301269.SZ`)**, **Primarius (`688206.SH`)**, **Hongxin Micro**, and **Xpeedic**—plus the National IC Design Automation Innovation Center on AI chip-design agents, analog/digital simulation flows, and packaging.
-
-- **HKEX Launches Advanced Manufacturing Index & Watchlist Status (`01729.HK`) (Dec 22)**: **HKEX** launched the **HKEX Advanced Manufacturing Index** on December 22, tracking the 40 largest Stock Connect-eligible H-shares with A+H dual listings across semiconductors, telecom equipment, industrial machinery, and autos, alongside a licensing deal with **Fullgoal Fund Management** for an onshore ETF. Among ListedFacts tracked companies, **TIME Interconnect (`01729.HK`)** filed a statutory disclosure dated **December 22** reporting the issuance of **32,000 new ordinary shares** at **HKD 1.506/share** (`0.001%` of pre-event issued shares ex-treasury) to non-director participants under its July 24, 2023 share scheme, bringing issued shares ex-treasury to **2.240 billion** (treasury shares: 6.099 million). **Hua Medicine (`02552.HK`)** and **Palantir (`PLTR`)** logged no new material statutory filings on Dec 22.
-
-## 3. Objective 24–72 Hour Event Calendar (Dec 23–26, 2026)
-
-| Date (UTC+8 / Market) | Entity / Regulator | Scheduled Public Milestone |
-|---|---|---|
-| Wed, Dec 23 (CST / BSE) | Xinjuhong (`920316.BJ`) | Beijing Stock Exchange IPO online and offline subscription day (RMB 74.35/share) |
-| Wed, Dec 23 (08:30 ET) | U.S. BEA / Census / DOL | Q3 2026 GDP (3rd est.), Nov Personal Income & Outlays (PCE), Nov Durable Goods Orders, Initial Jobless Claims |
-| Thu, Dec 24 (CST / HKEX) | Xihua (`06155.HK`) & Xintianxia (`06678.HK`) | HK IPO public subscription close; HKEX half-day session (closes 12:00 HKT); Southbound Connect closed afternoon Dec 24–Dec 25 |
-| Thu, Dec 24 (13:00 ET) | NYSE & Nasdaq | U.S. equity markets early close at 13:00 ET (U.S. bond market 14:00 ET) for Christmas Eve |
-| Fri, Dec 25 – Sat, Dec 26 | Global Exchanges | NYSE, Nasdaq & HKEX closed Dec 25 for Christmas Day (HKEX closed Dec 26); A-shares open normally on Fri, Dec 25 |
-
-## 中文专题
-
-## 一、美股与全球 AI 算力基建动态
-
-- **美《2026 年出口管制现代化法案》（S.6088）待白宫裁定；ASML、商务部及中半协同日发声（12 月 22 日）**：美东时间 **12 月 22 日**，美国总统特朗普对是否签署国会参众两院已通过的 **S.6088 法案** 保持开放态度，向记者表示“拭目以待，刚收到法案正在研究”，并在接受《华尔街日报》采访时称该法案可能损害美国芯片产业。同日，光刻机巨头 **ASML** 发布声明称美国国会通过 **MATCH 法案** 条款不会立即影响公司运营，仍维持 **2027 年浸润式 DUV 产能提升 30%** 的计划，但同时担忧其在华售后服务（2026 年 Q3 中国区占其净系统销售额 **23%**）、知识产权及全球半导体供应链短缺加剧的风险。国内方面，**中国商务部**于 12 月 22 日批评审议通过该法案系泛化“国家安全”与长臂管辖，如美方一意孤行必将坚决反制；**中国半导体行业协会**亦发表声明，恳请政府采取有力反制、对胁迫合作的境外机构实施精准制裁并重新审定美产半导体产品进口关税。
-
-- **SK 海力士在硅谷建设 1–5 MW 定制 HBM 验证数据中心；揖斐电基板产能排至 2035 年（12 月 22 日–23 日）**：据韩媒 12 月 22 日–23 日披露，**SK 海力士**正改造其于 2026 年 4 月以 **4,950 万美元** 购入的加州圣何塞南部约 **10,230 平方米** 物业，分阶段建设名为 **“SK AI Testbed”** 的 **1 至 5 MW** 概念验证型 AI 数据中心环境，计划搭载 **NVIDIA** 与 **AMD** 等多客户 GPU/CPU 平台运行生成式 AI 负载，提前协同验证下一代定制 HBM（含 **HBM4E** 定制基础裸片）的推理与带宽性能。此外，英伟达、英特尔及 AMD 核心 IC 封装基板供应商 **揖斐电（Ibiden）** 透露，涵盖 4 座在建/规划新厂在内的产能至 **2035 年** 已接近全部订满。
-
-- **HCLTech 于印度钦奈启动 AMD AI 工厂中心（12 月 22 日公告）**：**HCLTech** 于 12 月 22 日宣布在钦奈启用 **AMD AI Factory Hub**，整合 HCLTech AI Factory 工程框架与 **AMD Instinct GPU**、**AMD EPYC CPU**、**AMD Ryzen AI CPU** 及 **AMD ROCm** 开源软件生态，面向企业级客户提供量产部署前的 AI 负载验证环境。
-
-## 二、港股与 A 股 AI 硬件及产业链公开披露
-
-- **源杰科技（SSE 科创板: 688498.SH）收到约 24.6 亿元大功率激光器芯片订单（12 月 22 日晚间公告）**：公告披露，公司近日收到 C 客户关于大功率激光器芯片产品的采购订单，不含税金额约 **24.6 亿元**；这是继 12 月 15 日披露 A 客户约 17.8 亿元大功率激光器芯片订单后，本月内披露的第二笔十亿级大单。
-
-- **云南锗业（SZSE: 002428.SZ）拟定增不超 36.25 亿元投向磷化铟单晶片与天孚通信（300394.SZ）注销回购股份（12 月 22 日公告）**：**云南锗业**公告拟定增募资不超 **36.25 亿元**，其中 **27.25 亿元** 投入总投资 31.87 亿元的 **年产 100 万片（6 英寸当量）磷化铟单晶片** 建设项目，并用于收购云南鑫耀 **8.3333%** 股权及补流；**天孚通信**公告已于 12 月 21 日完成注销此前回购的 **119.5 万股** 股份（占注销前总股本 0.1096%，回购金额 **1.5 亿元**，成交价 103.17–150.00 元/股），总股本由 10.91 亿股减至 10.90 亿股。
-
-- **鑫巨宏（BSE: 920316.BJ）确定 74.35 元/股发行价及 MiniMax 携手四家国产 EDA 企业（12 月 22 日）**：高速光模块精密光器件厂商 **鑫巨宏** 公布北交所发行价为 **74.35 元/股**（拟发行 985 万股、募资总额约 **7.32 亿元**，战略配售占比 30%，**中际旭创**、**新易盛** 相关主体参与战配），12 月 23 日开启申购；公司 2025 年全球 400G 及以上光模块芯片基座份额约 29%，2026 年前三季度营收 19.08 亿元（同比 +276.36%）。同日，**MiniMax** 宣布与 **华大九天（301269.SZ）**、**概伦电子（688206.SH）**、**鸿芯微纳**、**芯和半导体** 及 EDA 国创中心达成战略合作，推进芯片设计智能体及模拟/数字/封装全流程智能化。
-
-- **港交所推出先进制造指数及已建档公司动态（12 月 22 日）**：**香港交易所** 12 月 22 日正式推出 **香港交易所先进制造指数**，追踪 40 家符合港股通资格且 A+H 两地上市的 H 股先进制造龙头（涵盖半导体、通讯设备、工业机械及汽车等），并与 **富国基金** 签署协议在内地开发追踪 ETF。ListedFacts 已建档公司中，**汇聚科技（01729.HK）** 于 **12 月 22 日** 披露翌日披露报表/股份发行公告，因根据 2023 年 7 月 24 日股份计划向参与人（董事除外）授出奖励/期权而发行 **3.2 万股** 普通股新股，每股发行价 **1.506 港元**（占事件前不含库存股已发行股份 0.001%），变动后不含库存股已发行股份为 **22.40 亿股**（库存股 609.9 万股）。**华领医药-B（02552.HK）** 与 **Palantir（PLTR）** 12 月 22 日无新增重大法定披露。
-
-## 三、未来 24–72 小时客观事件日历（12 月 23 日至 26 日）
-
-| 日期与市场 | 主体 / 监管机构 | 预定公开节点 |
-|---|---|---|
-| 12 月 23 日（周三）CST / 北交所 | 鑫巨宏（920316.BJ） | 北交所网上、网下新股申购日（发行价 74.35 元/股） |
-| 12 月 23 日（周三）08:30 ET | 美国 BEA / 普查局 / 劳工部 | 美国 Q3 GDP 终值、11 月个人收支与 PCE 物价指数、11 月耐用品订单、周初请失业金 |
-| 12 月 24 日（周四）CST / 港股 | 曦华科技（06155.HK）/ 芯天下（06678.HK）/ 港交所 | 两只芯片新股港股公开发售截止；港股半日市（12:00 HKT 收市）；港股通 12 月 24 日下午至 25 日关闭 |
-| 12 月 24 日（周四）13:00 ET | 纽交所与纳斯达克 | 平安夜美股提前至 13:00 ET 收市（美债市场 14:00 ET 收市） |
-| 12 月 25 日 – 26 日 | 全球主要交易所 | 圣诞节休市：美股 12 月 25 日休市，港股 12 月 25 日–26 日休市；A 股 12 月 25 日（周五）正常开市 |
-
-## Primary Sources
-- [2026-12-23] The Straits Times — Trump leaves veto open for chip export curb Bill (S.6088): https://www.straitstimes.com/world/united-states/trump-leaves-veto-open-for-chip-export-curb-bill
-- [2026-12-22] Securities Times (STCN) — ASML Statement on MATCH Act & MOFCOM Response: https://www.stcn.com/article/detail/4391654.html
-- [2026-12-22] iFeng / NBD — China Semiconductor Industry Association (CSIA) Dec 22 Statement: https://news.ifeng.com/c/8z4T5bAo16F
-- [2026-12-23] The Herald Business — SK hynix to build 1–5 MW AI testbed in Silicon Valley for custom HBM: https://mbiz.heraldcorp.com/article/10977856
-- [2026-12-22] PR Newswire — HCLTech launches AMD AI Factory Hub in Chennai: https://www.prnewswire.com/in/news-releases/hcltech-launches-amd-ai-factory-hub-302973597.html
-- [2026-12-22] CLS — Yuanjie (688498.SH) RMB 2.46B Order, Yunnan Germanium (002428.SZ) & TFC (300394.SZ) Filings: https://m.cls.cn/detail/2569352
-- [2026-12-22] CLS Evening Summary — Ibiden 2035 Substrate Capacity & Dec 22 Policy/Market Wrap: https://www.cls.cn/detail/2569429
-- [2026-12-22] Sina Tech — Xinjuhong (920316.BJ) BSE IPO Pricing at RMB 74.35/share: https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkezkpv4943739.shtml
-- [2026-12-22] China News — MiniMax Strategic EDA Partnership with Empyrean, Primarius & Domestic EDA Peers: https://www.chinanews.com.cn/cj/2026/12-22/10752919.shtml
-- [2026-12-22] HKEX News Release — HKEX Launches Advanced Manufacturing Index: https://www.hkex.com.hk/News/News-Release/2026/261222news?sc_lang=en
-- [2026-12-22] Sina HK / Sohu — TIME Interconnect (01729.HK) Dec 22 Share Issuance Filing: https://m.sohu.com/a/1118328590_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334
 
 Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.

@@ -29,6 +29,7 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## AI Infrastructure & Market Daily Briefings ([All Issues](https://listedfacts.com/daily/))
 
+- **[AI Infrastructure & Market Daily (2026-12-30): SOX -1.94% on Micron Pullback, Broadcom-Frore 3,000W LiquidJet, Chaoying RMB 7.04B AI PCB & TCL Zhonghuan RMB 8.2B Wafer Plans · AI 基建与产业链每日公开动态（2026-12-30）：费城半导体收跌 1.94%、博通联合 Frore 推进 3,000W 液冷、超颖 70.4 亿泰国 AI PCB 与 TCL 中环 82 亿硅片项目](https://listedfacts.com/daily/2026-12-30/)** — [llms.txt](https://listedfacts.com/daily/2026-12-30/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-29): SOX Reverses +0.84%, OSS PCIe 6.0 Order, Moore Threads MTT S6000 & HKEX IPO Splits · AI 基建与产业链每日公开动态（2026-12-29）：费城半导体逆转收涨 0.84%、摩尔线程拟发 MTT S6000、华勤 50 亿定增过会与港股新股分化](https://listedfacts.com/daily/2026-12-29/)** — [llms.txt](https://listedfacts.com/daily/2026-12-29/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-28): Trump Lets S.6088 Advance Unsigned, SK Hynix HBM4E Mass Production, SB Energy IPO Pause & Horizon-BYD Deal · AI 基建与产业链每日公开动态（2026-12-28）：美出口管制法案不签字自动生效、SK 海力士量产 HBM4E、SB Energy 暂缓上市与地平线-比亚迪合作](https://listedfacts.com/daily/2026-12-28/)** — [llms.txt](https://listedfacts.com/daily/2026-12-28/llms.txt)
 - **[AI Infrastructure & Market Daily (2026-12-25): Trump to Sign S.6088, SK Hynix USD 10B AI Fund, SEMCO Glass Substrate Pass & Xihe STAR IPO · AI 基建与产业链每日公开动态（2026-12-25）：特朗普拟签 S.6088 法案、SK 海力士百亿美元基金、三星电机玻璃基板过测与羲禾科技科创板上市](https://listedfacts.com/daily/2026-12-25/)** — [llms.txt](https://listedfacts.com/daily/2026-12-25/llms.txt)
@@ -39,4 +40,4 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 - **[AI Infrastructure & Market Daily (2026-12-20): Nasdaq-100 Rebalance (ANT In / CRWV & MCHP Out), Micron Q1 FY27 Record Revenue, Horizon Journey 7P & Xiongsu EGM · AI 基建与产业链每日公开动态（2026-12-20）：纳指 100 调样生效前瞻、美光 FY27Q1 业绩、地平线征程 7P 与雄塑 12/21 股东会](https://listedfacts.com/daily/2026-12-20/)** — [llms.txt](https://listedfacts.com/daily/2026-12-20/llms.txt)
 
 ---
-*Updated 2026-12-29 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
+*Updated 2026-12-30 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*

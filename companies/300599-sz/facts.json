@@ -1,6 +1,6 @@
 {
   "schema": "listedfacts/1.0",
-  "generated_at": "2026-12-29T00:35:54Z",
+  "generated_at": "2026-12-30T00:34:55Z",
   "canonical_url": "https://listedfacts.com/companies/300599-sz/",
   "compliance": {
     "status": "PASS",
@@ -30,14 +30,14 @@
     "positioning_zh": "广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。"
   },
   "market_snapshot": {
-    "price": "9.99",
-    "change_pct": "-0.60",
-    "market_cap": "35.78",
-    "market_cap_display": "35.78 亿元人民币",
+    "price": "8.73",
+    "change_pct": "-1.80",
+    "market_cap": "31.26",
+    "market_cap_display": "31.26 亿元人民币",
     "currency": "RMB",
-    "pe_ttm": "-44.55",
-    "pb": "1.86",
-    "as_of": "2026-12-22"
+    "pe_ttm": "-38.93",
+    "pb": "1.63",
+    "as_of": "2026-12-29"
   },
   "financials": [
     {

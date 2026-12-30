@@ -1,0 +1,148 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-30",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-30/",
+  "as_of": "2026-12-30",
+  "coverage_window": "2026-12-29 08:30 CST – 2026-12-30 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-30",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-30): SOX -1.94% on Micron Pullback, Broadcom-Frore 3,000W LiquidJet, Chaoying RMB 7.04B AI PCB & TCL Zhonghuan RMB 8.2B Wafer Plans",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-30）：费城半导体收跌 1.94%、博通联合 Frore 推进 3,000W 液冷、超颖 70.4 亿泰国 AI PCB 与 TCL 中环 82 亿硅片项目",
+  "summary_en": "Wednesday bilingual disclosure briefing covering Dec 29 U.S. session moves (SOX -1.94% to 9,634.80 led by Micron -4.54%; Nasdaq -0.61% to 24,936.33; S&P 500 -0.34% to 7,393.40; PLTR +0.83%); Frore Systems' Dec 29 collaboration with Broadcom on LiquidJet coldplates for >3,000W 3.5D AI XPUs; Digi Power X's (DGXX) Form 8-K disclosing a USD 21.4M Vera Rubin compute deposit; Dec 29 evening A-share filings from Chaoying Electronics (603175.SH RMB 7.04B Thailand Phase II AI PCB expansion), TCL Zhonghuan (002129.SZ RMB 8.2B Hefei 12-inch wafer JV), Fuchuang Precision (688409.SH RMB 551M Big Fund II stake bid), and Zelgen (688266.SH); Moore Threads' MDC 2026 Lushan & MTT C256 610-PFLOPS liquid-cooled supernode debut; 800G/1.6T optical module spot pricing updates; HKEX Dec 29 debuts and Dec 30 listings; and Dec 30–Jan 2 schedules.",
+  "summary_zh": "周三双语公开动态简报：梳理美东 12 月 29 日盘面（费城半导体指数跌 1.94% 报 9,634.80 点、美光科技跌 4.54%、纳指跌 0.61% 报 24,936.33 点、标普 500 跌 0.34% 报 7,393.40 点、Palantir 涨 0.83%）；Frore Systems 与博通（AVGO）12 月 29 日宣布合作 LiquidJet 3D 液冷冷板用于超 3,000W 3.5D AI XPU；Digi Power X（DGXX）8-K 披露收到 2,140 万美元客户预付款用于 NVIDIA Vera Rubin 算力部署；12 月 29 日晚间 A 股公告，包括超颖电子（603175.SH）拟在泰国投资约 70.4 亿元建设 AI 算力高阶 PCB 二期、TCL 中环（002129.SZ）拟在合肥投建约 82 亿元 12 英寸半导体大硅片项目、富创精密（688409.SH）拟 5.51 亿元底价竞拍大基金二期所持江苏镨芯股权、泽璟制药（688266.SH）终止 H 股上市；摩尔线程 MDC 2026 发布“庐山”工程与液冷超节点 MTT C256；800G/1.6T 光模块现货调价动态；创业板做市细则与港股 12 月 29–30 日新股进展；以及 12 月 30 日至 1 月 2 日日程。",
+  "key_facts": [
+    {
+      "label": "US Market Close (Dec 29)",
+      "value": "SOX -1.94% (9,634.80)",
+      "period": "MU -4.54% / Nasdaq -0.61% / S&P 500 -0.34%"
+    },
+    {
+      "label": "Frore & Broadcom (AVGO)",
+      "value": "LiquidJet >3,000W 3.5D XPU",
+      "period": "0.0079 C/W Thermal Resistance (Dec 29)"
+    },
+    {
+      "label": "Digi Power X (DGXX) 8-K",
+      "value": "USD 21.4M Deposit Received",
+      "period": "For ~USD 70M NVIDIA Vera Rubin Build (Dec 29)"
+    },
+    {
+      "label": "Chaoying (603175.SH)",
+      "value": "RMB 7.04B Thailand AI PCB",
+      "period": "Phase II High-Multilayer/HDI Expansion (Dec 29)"
+    },
+    {
+      "label": "TCL Zhonghuan (002129.SZ)",
+      "value": "RMB 8.2B Hefei 12\" Wafer JV",
+      "period": "400k Polished + 200k Epi/Month Plan (Dec 29)"
+    },
+    {
+      "label": "HKEX / A-Share Close (Dec 29)",
+      "value": "HSI +0.50% / SSE +0.25%",
+      "period": "09875.HK +94.32% Debut; 06155.HK Grey +107.95%"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Philadelphia Semiconductor Index",
+    "Frore Systems Broadcom LiquidJet",
+    "Digi Power X Vera Rubin",
+    "Chaoying Electronics 603175.SH",
+    "TCL Zhonghuan 002129.SZ",
+    "Fuchuang Precision 688409.SH",
+    "Moore Threads MDC 2026"
+  ],
+  "related_company_slugs": [],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-29",
+      "title": "Nasdaq — Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+      "url": "https://www.nasdaq.com/articles/stock-market-today-dec-29-nasdaq-slides-micron-leads-tech-sell-and-treasury-yields-rise"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "ChosunBiz — U.S. Stocks Fall for Second Day as Tech Sell-Off Continues (S&P 500 7,393.40; SOX 9,634.80)",
+      "url": "https://biz.chosun.com/en/en-international/2026/12/30/G63KCSRBNBDGPIQLLBIOPIJRGY/"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "PR Newswire — Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs",
+      "url": "https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "StockTitan / AccessNewswire — Digi Power X Form 8-K & USD 21.4M Deposit for NVIDIA Vera Rubin AI Compute Contract",
+      "url": "https://www.stocktitan.net/sec-filings/DGXX/8-k-digi-power-x-inc-reports-material-event-cbcb46ee6077.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "SEC EDGAR — Quanome Form 8-K (Multi-Site Data Center Access Agreements)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/ea0316829-8k_quanome.htm"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "GlobeNewswire — NDBI Publishes AI Chip Cooling White Paper v6.3",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427950/0/en/ndbi-publishes-ai-chip-cooling-white-paper-outlines-proposed-commercialization-roadmap.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Eastmoney — Chaoying Electronics (603175.SH) Plans RMB 7.04B AI Compute High-Grade PCB Phase II Project in Thailand",
+      "url": "https://finance.eastmoney.com/a/202612293966810358.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Chnfund — TCL Zhonghuan (002129.SZ) Subsidiary Plans RMB 8.2B 12-Inch Semiconductor Wafer Project in Hefei",
+      "url": "https://www.chnfund.com/article/ARa6f97b70-fbf8-b7da-3ec1-3a25d4490ab0"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "STCN — Fuchuang Precision (688409.SH) Plans Public Bid for Big Fund II Stake in Jiangsu Puxin (RMB 551M Base Price)",
+      "url": "https://www.stcn.com/article/detail/4400731.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Eastmoney — Zelgen Biopharmaceuticals (688266.SH) Terminates Proposed H-Share Listing on HKEX",
+      "url": "https://wap.eastmoney.com/a/202612293966884271.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "The Paper — Moore Threads Opens MDC 2026 With Lushan Domestic Stack, MTT S6000 & Liquid-Cooled MTT C256 Supernode",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34806615?from=sohu"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "QQ Finance — 800G/1.6T Optical Module Spot Prices Rise Amid Upstream 3nm/5nm DSP Supply Tightness",
+      "url": "https://news.qq.com/rain/a/20261229A0C6G100"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "21Jingji — SZSE Releases ChiNext Stock Market-Making Business Rules",
+      "url": "https://m.21jingji.com/article/20261230/481037d023b417f8cf632d05e7dbd8b5.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "STCN / Eastmoney — HKEX Tech IPOs: Yaoxinwei (09875.HK) +94.32%, Kunlun (03917.HK) -15.84%; Xihua (06155.HK) Grey Market +107.95%",
+      "url": "https://www.stcn.com/article/detail/4400842.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "STCN — A-Share Close: SSE +0.25% (3,562.50), SZSE +0.42%, ChiNext +0.23% on RMB 1.17T Turnover",
+      "url": "https://www.stcn.com/article/detail/4400832.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Investing.com — HKEX Close: Hang Seng +0.50% (22,496.09), Hang Seng Tech +0.48% (3,512.56)",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3730639"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Eastmoney — Qiangyi Semiconductor (688809.SH) Lock-Up Expiry Schedule (Dec 30) & Year-End Market Calendar",
+      "url": "https://data.eastmoney.com/stockdata/688809.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}
