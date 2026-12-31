@@ -6,7 +6,7 @@
   <link rel="self" type="application/atom+xml" href="https://listedfacts.com/feed.xml" />
   <link rel="alternate" type="text/html" href="https://listedfacts.com/" />
   <id>https://listedfacts.com/</id>
-  <updated>2026-12-30T16:35:26Z</updated>
+  <updated>2026-12-31T00:35:37Z</updated>
   <entry>
     <title>Guangdong Xiongsu Technology Group Co., Ltd (300599.SZ) · 雄塑科技 — Investor Fact Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/companies/300599-sz/" />
@@ -40,10 +40,18 @@
     <author><name>Palantir Technologies Inc.</name></author>
   </entry>
   <entry>
+    <title>AI Infrastructure &amp; Market Daily (2026-12-31): SOX -1.49% on Hawkish FOMC Minutes, SK Hynix EUR 6.53B ASML DUV Deal, Sharon AI USD 330M Financing &amp; Shengyi RMB 6.88B CCL Plan · AI 基建与产业链每日公开动态（2026-12-31）：美联储纪要偏鹰致费城半导体跌 1.49%、SK 海力士 65.3 亿欧元购 ASML 光刻机、生益科技 68.8 亿覆铜板与上海 500 EFlops 规划 — ListedFacts Brief</title>
+    <link rel="alternate" type="text/html" href="https://listedfacts.com/daily/2026-12-31/" />
+    <id>https://listedfacts.com/daily/2026-12-31/</id>
+    <updated>2026-12-31T00:35:13Z</updated>
+    <summary type="text">Thursday bilingual disclosure briefing covering Dec 30 U.S. session moves (SOX -1.49% to 9,491.35; Nasdaq -0.83% to 24,729.82; S&amp;P 500 -0.84% to 7,331.44; Dow -0.98% to 49,962.51; NVDA -2.46%; PLTR +2.10%–2.42%) following hawkish December FOMC minutes; SK Hynix&#x27;s EUR 6.53B ASML DUV equipment filing; Sharon AI&#x27;s (SHAZ) Form 8-K / USD 330M Oaktree-anchored financing &amp; USD 920M GPU compute contract; Hyperscale Data&#x27;s Form 8-K; EnCharge AI&#x27;s 3nm EN3T &gt;300 TOPS/W core disclosure; Shanghai&#x27;s 2027–2030</summary>
+    <author><name>ListedFacts</name></author>
+  </entry>
+  <entry>
     <title>Why Trump Bashed a 331–0 China Chip Bill Yet Let It Pass: 2027–2028 Geopolitics &amp; China&#x27;s 5-Layer AI Cash-Flow Reality · 331:0全票通过却被特朗普痛批：《MATCH法案》如何重塑2027—2028中国AI基建现金流？ — ListedFacts Brief</title>
     <link rel="alternate" type="text/html" href="https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/" />
     <id>https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/</id>
-    <updated>2026-12-30T16:22:42Z</updated>
+    <updated>2026-12-30T16:56:52Z</updated>
     <summary type="text">In late December 2026, the U.S. Congress passed S. 6088—bundling the MATCH Act&#x27;s 150-day ally alignment ultimatum—by Senate unanimous consent and a 331–0 House vote. President Trump publicly attacked the bill yet refused to veto it, letting it become law automatically. Paired with 9M26 and 1H26 statutory operating cash flow vs. CapEx filings, this brief maps how Washington&#x27;s new statutory regime reshapes profit pools across all five layers of China&#x27;s AI infrastructure stack. | 2026年12月底，美国国会以参院一</summary>
     <author><name>ListedFacts</name></author>
   </entry>

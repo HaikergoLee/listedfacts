@@ -1,0 +1,167 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2026-12-31",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2026-12-31/",
+  "as_of": "2026-12-31",
+  "coverage_window": "2026-12-30 08:30 CST – 2026-12-31 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2026-12-31",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2026-12-31): SOX -1.49% on Hawkish FOMC Minutes, SK Hynix EUR 6.53B ASML DUV Deal, Sharon AI USD 330M Financing & Shengyi RMB 6.88B CCL Plan",
+  "title_zh": "AI 基建与产业链每日公开动态（2026-12-31）：美联储纪要偏鹰致费城半导体跌 1.49%、SK 海力士 65.3 亿欧元购 ASML 光刻机、生益科技 68.8 亿覆铜板与上海 500 EFlops 规划",
+  "summary_en": "Thursday bilingual disclosure briefing covering Dec 30 U.S. session moves (SOX -1.49% to 9,491.35; Nasdaq -0.83% to 24,729.82; S&P 500 -0.84% to 7,331.44; Dow -0.98% to 49,962.51; NVDA -2.46%; PLTR +2.10%–2.42%) following hawkish December FOMC minutes; SK Hynix's EUR 6.53B ASML DUV equipment filing; Sharon AI's (SHAZ) Form 8-K / USD 330M Oaktree-anchored financing & USD 920M GPU compute contract; Hyperscale Data's Form 8-K; EnCharge AI's 3nm EN3T >300 TOPS/W core disclosure; Shanghai's 2027–2030 >500 EFlops AI infra action plan; Dec 30 A-share filings from Shengyi (600183.SH RMB 6.88B CCL), Jinhai (603311.SH RMB 3.161B compute), Hanggang (600126.SH RMB 1.926B 70.4MW DC), BIWIN (688525.SH RMB 160M packaging), and Oled (688378.SH RMB 248M TGV equipment); HKEX chip IPO debuts (06155.HK +106.79%, 06678.HK +114.23%); and Dec 31–Jan 3 holiday/catalyst schedules.",
+  "summary_zh": "周四双语公开动态简报：梳理美东 12 月 30 日盘面（美联储 12 月会议纪要偏鹰，费城半导体指数跌 1.49% 报 9,491.35 点、纳指跌 0.83% 报 24,729.82 点、标普 500 跌 0.84% 报 7,331.44 点、道指跌 0.98% 报 49,962.51 点、英伟达跌 2.46%、Palantir 涨逾 2%）；SK 海力士披露向 ASML 采购 65.3 亿欧元 DUV 光刻设备；Sharon AI（SHAZ）披露 3.3 亿美元战略融资与 9.2 亿美元 GPU 算力合同；Hyperscale Data 提交 8-K；EnCharge AI 公布 3nm 模拟存内计算芯片 EN3T 能效突破 300 TOPS/W；上海印发 2027–2030 年超 500 EFlops 智算行动方案；12 月 30 日 A 股生益科技（600183.SH 68.8 亿覆铜板）、金海高科（603311.SH 31.61 亿算力合同）、杭钢股份（600126.SH 19.26 亿 70.4MW 数据中心）、佰维存储（688525.SH 1.6 亿晶圆级封测增资）、奥来德（688378.SH 2.48 亿切入 TGV 玻璃基板设备）公告；港股曦华科技（06155.HK）与芯天下（06678.HK）上市首日分别收涨 106.79% 与 114.23%；以及 12 月 31 日至 1 月 3 日全球假期与日历节点。",
+  "key_facts": [
+    {
+      "label": "US Market Close (Dec 30)",
+      "value": "SOX -1.49% (9,491.35)",
+      "period": "Nasdaq -0.83% / S&P 500 -0.84% / Dow -0.98%"
+    },
+    {
+      "label": "SK Hynix & ASML",
+      "value": "EUR 6.53B DUV Lithography",
+      "period": "Deliveries Through Dec 31, 2028 (Dec 30 Filing)"
+    },
+    {
+      "label": "Sharon AI (SHAZ) 8-K",
+      "value": "USD 330M Financing + USD 920M GPU",
+      "period": "80 MW Albury Park & 10.6 MW Contract (Dec 30)"
+    },
+    {
+      "label": "Shanghai 2027–2030 Plan",
+      "value": ">500 EFlops (FP16) Target",
+      "period": "400G/800G All-Optical & PUE <1.18 (Dec 30)"
+    },
+    {
+      "label": "A-Share CapEx Filings",
+      "value": "600183.SH RMB 6.88B / 603311.SH 3.16B",
+      "period": "Plus 600126.SH 1.93B, 688525.SH 160M, 688378.SH 248M"
+    },
+    {
+      "label": "HKEX / A-Share Close (Dec 30)",
+      "value": "HSI +1.01% / SSE +0.59%",
+      "period": "06155.HK +106.79% & 06678.HK +114.23% Debuts"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Philadelphia Semiconductor Index",
+    "SK Hynix ASML DUV",
+    "Sharon AI SHAZ",
+    "EnCharge AI EN3T",
+    "Shengyi Technology 600183.SH",
+    "Jinhai High-Tech 603311.SH",
+    "Hanggang 600126.SH",
+    "BIWIN Storage 688525.SH",
+    "Oled 688378.SH"
+  ],
+  "related_company_slugs": [
+    "pltr"
+  ],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-30",
+      "title": "CEO Economy — NYSE & Nasdaq Market Close (Dec 30, 2026: S&P 500 7,331.44, Nasdaq 24,729.82, SOX 9,491.35)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "The Motley Fool — Stock Market Today, Dec. 30: Dow Slides 493.43 pts to 49,962.51; NVDA $136.67 (-2.46%)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "StockTitan — Stock Market Today Live (Dec 30, 2026): Hawkish Fed Minutes Weigh on Equities",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Kalkine Media — Palantir (NASDAQ: PLTR) Closes Near USD 213.58 on Dec 30, 2026",
+      "url": "https://kalkine.ca/news/artificial-intelligence/how-far-has-ai-momentum-carried-palantir-nasdaqpltr-with-shares-at-usd-21358"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "BusinessKorea — SK Hynix Signs EUR 6.53B (KRW 9.31T) DUV Lithography Contract with ASML Through 2028",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285021"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "PR Newswire — Sharon AI (SHAZ) Announces Oversubscribed US$330M Strategic Financing for First 80 MW at Albury Technology Park",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Investing.com — Form 8-K: Hyperscale Data, Inc. for 30 December 2026",
+      "url": "https://in.investing.com/news/stock-market-news/form-8k-hyperscale-data-inc-for-30-december-93CH-5776506"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Morningstar / Business Wire — EnCharge AI's 3nm Analog Core Exceeds 300 TOPS/W",
+      "url": "https://www.morningstar.com/news/business-wire/20261230148191/encharge-ais-analog-core-exceeds-300-topsw-over-10-times-the-efficiency-of-digital-cores"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "STCN — Shanghai Issues 2027–2030 New Information Infrastructure Action Plan Targeting >500 EFlops AI Compute",
+      "url": "https://www.stcn.com/article/detail/4402145.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "21Jingji — Shengyi Technology (600183.SH) Subsidiary Plans RMB 6.88B High-Performance CCL Project in Suzhou",
+      "url": "https://m.21jingji.com/article/20261230/herald/6d37a4ea65c7f4bfdfc311a1f15a697f.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "STCN — Jinhai High-Tech (603311.SH) Signs RMB 3.161B 60-Month AI Compute Service Contracts",
+      "url": "https://www.stcn.com/article/detail/4402770.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Eastmoney — Hangzhou Iron & Steel (600126.SH) Plans RMB 1.926B 70.4 MW Zhejiang Cloud Data Center South",
+      "url": "https://finance.eastmoney.com/a/202612303968060657.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Caiwen News — BIWIN Storage (688525.SH) Injects RMB 160M into Wafer-Level Advanced Packaging Subsidiary",
+      "url": "https://www.caiwennews.com/article/1772577.shtml"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Eastmoney — Oled (688378.SH) Plans RMB 248M Acquisition of 31.05% Stake in TGV Equipment Maker Guihua Smart",
+      "url": "https://emwap.eastmoney.com/a/202612303968100960.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "IFNews — A-Share Dec 30 Close: SSE +0.59% (3,583.57), SZSE +0.06% (10,324.18), ChiNext -0.19% on RMB 1.26T Turnover",
+      "url": "https://www.ifnews.com/article/2026/12/31/899054.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "21Jingji — Xihua Tech (06155.HK) Closes +106.79% at HKD 80.40 on HKEX Main Board Debut",
+      "url": "https://m.21jingji.com/article/20261230/herald/5773b6b4416324e5bafdd0ced14e0b29.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Eastmoney — Xintianxia (06678.HK) Closes +114.23% at HKD 81.15 on HKEX Debut (~HKD 9.5B Market Cap)",
+      "url": "https://emwap.eastmoney.com/a/202612303968096793.html"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Chnfund — HKEX Dec 30 Close: Hang Seng +1.01% (22,723.81), Hang Seng Tech +0.37% (3,525.40), Turnover HKD 171.634B",
+      "url": "https://www.chnfund.com/article/AR8f62f58c-50e7-fc88-4de3-3a25d85c5d4a"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "HKEX Circular — Holiday & Half-Day Trading Schedule (Dec 31 Half-Day & Jan 1 Holiday)",
+      "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "STCN — Langgao Tech (301685.SZ) Dec 31 ChiNext IPO Subscription Notice (RMB 16.39/share)",
+      "url": "https://www.stcn.com/article/detail/4402998.html"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

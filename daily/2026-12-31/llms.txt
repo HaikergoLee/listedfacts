@@ -1,0 +1,107 @@
+# AI Infrastructure & Market Daily (2026-12-31): SOX -1.49% on Hawkish FOMC Minutes, SK Hynix EUR 6.53B ASML DUV Deal, Sharon AI USD 330M Financing & Shengyi RMB 6.88B CCL Plan
+
+> Thursday bilingual disclosure briefing covering Dec 30 U.S. session moves (SOX -1.49% to 9,491.35; Nasdaq -0.83% to 24,729.82; S&P 500 -0.84% to 7,331.44; Dow -0.98% to 49,962.51; NVDA -2.46%; PLTR +2.10%–2.42%) following hawkish December FOMC minutes; SK Hynix's EUR 6.53B ASML DUV equipment filing; Sharon AI's (SHAZ) Form 8-K / USD 330M Oaktree-anchored financing & USD 920M GPU compute contract; Hyperscale Data's Form 8-K; EnCharge AI's 3nm EN3T >300 TOPS/W core disclosure; Shanghai's 2027–2030 >500 EFlops AI infra action plan; Dec 30 A-share filings from Shengyi (600183.SH RMB 6.88B CCL), Jinhai (603311.SH RMB 3.161B compute), Hanggang (600126.SH RMB 1.926B 70.4MW DC), BIWIN (688525.SH RMB 160M packaging), and Oled (688378.SH RMB 248M TGV equipment); HKEX chip IPO debuts (06155.HK +106.79%, 06678.HK +114.23%); and Dec 31–Jan 3 holiday/catalyst schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2026-12-31）：美联储纪要偏鹰致费城半导体跌 1.49%、SK 海力士 65.3 亿欧元购 ASML 光刻机、生益科技 68.8 亿覆铜板与上海 500 EFlops 规划
+> 中文摘要：周四双语公开动态简报：梳理美东 12 月 30 日盘面（美联储 12 月会议纪要偏鹰，费城半导体指数跌 1.49% 报 9,491.35 点、纳指跌 0.83% 报 24,729.82 点、标普 500 跌 0.84% 报 7,331.44 点、道指跌 0.98% 报 49,962.51 点、英伟达跌 2.46%、Palantir 涨逾 2%）；SK 海力士披露向 ASML 采购 65.3 亿欧元 DUV 光刻设备；Sharon AI（SHAZ）披露 3.3 亿美元战略融资与 9.2 亿美元 GPU 算力合同；Hyperscale Data 提交 8-K；EnCharge AI 公布 3nm 模拟存内计算芯片 EN3T 能效突破 300 TOPS/W；上海印发 2027–2030 年超 500 EFlops 智算行动方案；12 月 30 日 A 股生益科技（600183.SH 68.8 亿覆铜板）、金海高科（603311.SH 31.61 亿算力合同）、杭钢股份（600126.SH 19.26 亿 70.4MW 数据中心）、佰维存储（688525.SH 1.6 亿晶圆级封测增资）、奥来德（688378.SH 2.48 亿切入 TGV 玻璃基板设备）公告；港股曦华科技（06155.HK）与芯天下（06678.HK）上市首日分别收涨 106.79% 与 114.23%；以及 12 月 31 日至 1 月 3 日全球假期与日历节点。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2026-12-31
+- **Coverage Window**: 2026-12-30 08:30 CST – 2026-12-31 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2026-12-31/
+- **Status**: AI DAILY · 2026-12-31
+
+## Key Verified Facts
+- **US Market Close (Dec 30)**: SOX -1.49% (9,491.35) (Nasdaq -0.83% / S&P 500 -0.84% / Dow -0.98%)
+- **SK Hynix & ASML**: EUR 6.53B DUV Lithography (Deliveries Through Dec 31, 2028 (Dec 30 Filing))
+- **Sharon AI (SHAZ) 8-K**: USD 330M Financing + USD 920M GPU (80 MW Albury Park & 10.6 MW Contract (Dec 30))
+- **Shanghai 2027–2030 Plan**: >500 EFlops (FP16) Target (400G/800G All-Optical & PUE <1.18 (Dec 30))
+- **A-Share CapEx Filings**: 600183.SH RMB 6.88B / 603311.SH 3.16B (Plus 600126.SH 1.93B, 688525.SH 160M, 688378.SH 248M)
+- **HKEX / A-Share Close (Dec 30)**: HSI +1.01% / SSE +0.59% (06155.HK +106.79% & 06678.HK +114.23% Debuts)
+
+## English Brief
+
+## 1. US & Global AI Compute Infrastructure
+
+- **U.S. Equities & Semiconductors Retreat for Third Straight Session on Hawkish FOMC Minutes (Dec 30 Close)**: On Wednesday, December 30, U.S. benchmarks ended lower in thin year-end volume after afternoon Federal Reserve December FOMC minutes showed broad support for keeping policy restrictive and potential openness to further rate hikes in 2027, lifting Treasury yields and weighing on semiconductor valuations alongside pending U.S. export-control rules. The **PHLX Semiconductor Index (`SOX`) fell -1.49% (-143.45 pts) to 9,491.35**, the **Nasdaq Composite** declined **-0.83% (-206.51 pts) to 24,729.82**, the **S&P 500** dropped **-0.84% (-61.96 pts) to 7,331.44**, and the **Dow Jones Industrial Average** fell **-0.98% (-493.43 pts) to 49,962.51**. Among major AI compute and software names, **NVIDIA (`NVDA`)** declined **-2.46% to USD 136.67**, **Micron Technology (`MU`)** fell **-1.98% to USD 698.22**, **Broadcom (`AVGO`)** closed around **USD 393.69**, and **TSMC (`TSM`)** closed near **USD 341.28**, while **Palantir Technologies (`PLTR`)** gained **+2.10% to +2.42%** (closing around **USD 212.92–213.58** across feeds) alongside routine Form 144 insider-sale notices.
+
+- **SK Hynix Discloses EUR 6.53B ASML DUV Lithography Procurement Contract (Dec 30 Regulatory Filing)**: South Korean memory manufacturer **SK Hynix** disclosed in a December 30 regulatory filing an equipment supply agreement with **ASML** valued at **EUR 6.53 billion** (~KRW 9.31 trillion / ~USD 6.94 billion) for deep ultraviolet (DUV) lithography systems and installation services. Deliveries are scheduled in stages through **December 31, 2028** to support medium- to long-term DRAM and AI-oriented memory capacity, following SK Hynix's earlier March 2026 EUV contract with ASML.
+
+- **Sharon AI (`NASDAQ: SHAZ`) Discloses USD 330M Strategic Financing & USD 920M GPU Contract (Dec 30 Release / Form 8-K)**: Neocloud operator **Sharon AI Holdings** announced on December 30 an oversubscribed **USD 330 million** private placement anchored by funds managed by **Oaktree Capital Management** (8,652,334 units at USD 38.14 per unit, expected to close in early January 2027), earmarking proceeds to order long-lead networking and compute equipment for the first **80 MW** of capacity at Australia's **Albury Technology Park** and invest **USD 100 million** in convertible senior notes of developer Stark Focus Group (to be renamed Barry AI Holdings). Concurrently, Sharon AI disclosed a **4.75-year, USD 920 million** GPU compute agreement covering ~10.6 MW of capacity with a U.S.-based AI customer following updated U.S. export-control compliance adjustments.
+
+- **Hyperscale Data Form 8-K & EnCharge AI 3nm Analog Core Disclosure (Dec 30)**: **Hyperscale Data, Inc.** filed a Form 8-K on December 30 reporting a certificate of elimination covering preferred stock series as part of its ongoing capital-structure adjustments. Separately, **EnCharge AI** announced via Business Wire on December 30 that its first 3nm analog in-memory computing (AIMC) test chip (**EN3T**, fabricated on TSMC N3P) achieved **over 300 TOPS/W** in its compute core at 8-bit precision—more than 10x the energy efficiency of comparable digital cores at the same node.
+
+## 2. HKEX & A-Share AI Infrastructure & Supply Chain Disclosures
+
+- **Shanghai Issues 2027–2030 New Info Infrastructure Action Plan Targeting >500 EFlops AI Compute (Dec 30)**: The Shanghai Municipal Commission of Economy and Informatization issued the *Shanghai High-Quality Development Action Plan for New Information Infrastructure (2027–2030)* on December 30, setting a target for citywide intelligent computing capacity to exceed **500 EFlops (FP16)** by 2030. The plan prioritizes 100,000-GPU-class clusters across Qingpu, Songjiang, Jinshan, Lingang, and Jiading, **400G/800G all-optical inter-DC networks** with sub-1ms optical latency, and baseline new-DC **PUE below 1.18** (targeting <1.15 by 2030).
+
+- **Shengyi Technology (`600183.SH`) Plans RMB 6.88B High-Performance CCL Facility in Suzhou (Dec 30 Disclosure)**: **Shengyi Technology** disclosed plans for wholly owned subsidiary Suzhou Shengyi Technology to invest approximately **RMB 6.88 billion** in its Science & Technology East Zone Phase II plant. Designed for AI server high-speed/high-frequency copper-clad laminates (CCL), IC packaging substrates, and automotive FR-4 materials, the two-phase facility (Phase I RMB 3.83B targeting 2028 production; Phase II RMB 3.05B targeting 2030) targets annual capacity of **65 million sqm of CCL** and **84 million meters of prepreg** upon full ramp-up, subject to EGM approval.
+
+- **Jinhai High-Tech (`603311.SH`) Signs RMB 3.161B Compute Contracts; Hanggang (`600126.SH`) Launches RMB 1.926B 70.4MW Data Center (Dec 30 Evening Filings)**: **Jinhai High-Tech** disclosed that its Hangzhou subsidiary signed two 60-month AI compute agreements totaling **RMB 3.161 billion** (tax-inclusive): a **RMB 2.742 billion** technical service contract covering ~17,000P of core compute resources with Party A, and a **RMB 419.2 million** procurement agreement with Party B. Separately, **Hangzhou Iron & Steel (`600126.SH`)** announced that wholly owned subsidiary Zhejiang Cloud Computing Data Center will independently invest **RMB 1.926 billion** (excluding servers) over ~24 months to build the **70.4 MW** Zhejiang Cloud Computing Data Center South campus.
+
+- **BIWIN Storage (`688525.SH`) & Oled (`688378.SH`) Advance Wafer-Level Packaging & TGV Glass Substrate Builds (Dec 30 Evening Filings)**: **BIWIN Storage** announced a **RMB 160 million** capital injection into controlling subsidiary Guangdong Xincheng Hanqi Semiconductor (at a RMB 2.6 billion pre-money valuation, lifting BIWIN's stake from 52.52% to >=54.48%) alongside up to RMB 40 million from an employee co-investment platform to fund 2.5D, RDL, and Fan-in/Fan-out wafer-level packaging lines. Meanwhile, **Oled (`688378.SH`)** agreed to acquire a **31.05%** stake in Shenzhen Guihua Smart Technology for **RMB 248 million**, extending from OLED/semiconductor materials into **through-glass via (TGV)** laser-drilling and wet-etching equipment already contracted by major glass-substrate customers.
+
+- **HKEX Chip Debuts & Dec 30 Market Closes (A-Share / HKEX / Tracked Issuers)**: On December 30, Mainland equities closed mixed on ~**RMB 1.26 trillion** turnover (**SSE Composite +0.59% to 3,583.57**; **SZSE Component +0.06% to 10,324.18**; **ChiNext -0.19% to 2,195.34**). In Hong Kong, the **Hang Seng Index gained +1.01% to 22,723.81** and **Hang Seng Tech rose +0.37% to 3,525.40** on **HKD 171.634 billion** turnover, highlighted by two semiconductor IPO debuts: edge-AI chip designer **Xihua Tech (`06155.HK`)** closed **+106.79%** at **HKD 80.40** (vs. HKD 38.88 IPO price) and NOR/NAND flash designer **Xintianxia (`06678.HK`)** closed **+114.23%** at **HKD 81.15** (vs. HKD 37.88 IPO price; ~HKD 9.5 billion market cap). ListedFacts-tracked issuers **`300599.SZ`** (Guangdong Xiongsu), **`01729.HK`** (TIME Interconnect), and **`02552.HK`** (Hua Medicine) issued no new material statutory filings on December 30.
+
+## 3. Objective 24–72 Hour Event Calendar (Dec 31, 2026 – Jan 3, 2027)
+
+| Date (UTC+8 / Market) | Entity / Exchange | Scheduled Public Milestone |
+|---|---|---|
+| Thu, Dec 31 (China NBS / SZSE / HKEX / U.S.) | NBS PMI, `301685.SZ`, HKEX, NYSE, Nasdaq, SSE, SZSE | **China NBS December 2026 Official Manufacturing & Non-Manufacturing PMI** release (09:30 CST); **Langgao Tech (`301685.SZ`)** ChiNext IPO subscription (RMB 16.39/share, 19.72x PE — 2026 final A-share IPO subscription); **HKEX New Year's Eve half-day session** (morning trading ends 12:00 HKT, no afternoon or settlement session); **SSE, SZSE, NYSE & Nasdaq** full regular equity sessions (SIFMA recommends 14:00 ET early bond close) |
+| Fri, Jan 1, 2027 (Global Holiday / U.S. Statute) | NYSE, Nasdaq, HKEX, SSE, SZSE, U.S. `S.6088` | **New Year's Day Holiday** — NYSE, Nasdaq, HKEX, SSE, and SZSE all closed; U.S. **Export Controls Modernization Act of 2026 (`S.6088`)** scheduled to take effect without presidential signature |
+| Sat–Sun, Jan 2–3, 2027 (Global Weekend / Holiday) | Global Exchanges | All major U.S., Hong Kong, and Mainland China equity exchanges closed for weekend / A-share New Year holiday (all three regions reopen for regular trading on **Mon, Jan 4, 2027**) |
+
+## 中文专题
+
+## 一、美股与全球 AI 算力基建动态
+
+- **美联储纪要偏鹰拖累美股连续三日收跌，费城半导体指数跌 1.49%（12 月 30 日收盘）**：美东时间 12 月 30 日周三，年底清淡交投下，美联储公布的 12 月 FOMC 会议纪要显示多数官员倾向在更长时间内维持限制性利率且不排除 2027 年进一步加息的可能，叠加美债收益率走高及出口管制生效临近，科技与算力芯片板块整体承压。收盘时，**费城半导体指数（SOX）** 跌 **1.49%（-143.45 点）报 9,491.35 点**，**纳斯达克综合指数**跌 **0.83%（-206.51 点）报 24,729.82 点**，**标普 500 指数**跌 **0.84%（-61.96 点）报 7,331.44 点**，**道琼斯工业平均指数**跌 **0.98%（-493.43 点）报 49,962.51 点**（重回 50,000 点下方）。重点标的中，**英伟达（NVDA）** 收跌 **2.46%** 报 **136.67 美元**，**美光科技（MU）** 跌 **1.98%** 报 **698.22 美元**，**博通（AVGO）** 报约 **393.69 美元**，**台积电（TSM）** 报约 **341.28 美元**；**Palantir（PLTR）** 逆势收涨 **2.10%–2.42%**（不同数据源收盘价报 **212.92–213.58 美元**），同日披露例行 Form 144 内部人减持申报。
+
+- **SK 海力士披露向 ASML 采购 65.3 亿欧元 DUV 光刻设备（12 月 30 日监管文件）**：韩国存储大厂 **SK 海力士** 12 月 30 日提交监管公告，披露与 **ASML** 签署深紫外（DUV）光刻设备及安装改造采购合同，合同总金额达 **65.3 亿欧元**（约合 **9.31 万亿韩元** / 约 **69.4 亿美元**），设备将分批交付至 **2028 年 12 月 31 日**，用于保障中长期 DRAM 及 AI 驱动型存储芯片产能建设（接续今年 3 月签署的 EUV 设备协议）。
+
+- **Sharon AI（NASDAQ: SHAZ）披露 3.3 亿美元战略融资及 9.2 亿美元 GPU 算力合同（12 月 30 日公告 / Form 8-K）**：云算力运营商 **Sharon AI Holdings** 12 月 30 日宣布完成由 **Oaktree Capital Management（橡树资本）** 旗下基金领投的超额认购私募融资，总额 **3.3 亿美元**（发行 8,652,334 个证券单位，每单位 38.14 美元，预计 2027 年 1 月初交割），募集资金将用于为澳大利亚 **Albury Technology Park** 首期 **80 MW** 园区采购长交期网络与算力硬件，并向园区开发商 Stark Focus Group（拟更名为 Barry AI Holdings）认购 **1 亿美元**可转债。同日公司披露与一家美国 AI 企业签署为期 4.75 年、总额 **9.2 亿美元**的 GPU 算力协议（对应约 10.6 MW 容量），并说明了美国出口管制合规后的产能重配。
+
+- **Hyperscale Data 提交 Form 8-K；EnCharge AI 发布 3nm 模拟存内计算能效数据（12 月 30 日）**：**Hyperscale Data** 12 月 30 日向 SEC 提交 Form 8-K 披露注销部分优先股系列的资本结构调整文件。同日，AI 芯片公司 **EnCharge AI** 通过 Business Wire 公布基于台积电 N3P 3nm 工艺的首款模拟存内计算（AIMC）测试芯片 **EN3T** 实测结果：其计算核心在 8-bit 精度下能效突破 **300 TOPS/W**，较同节点数字计算架构提升逾 10 倍。
+
+## 二、港股与 A 股 AI 硬件及产业链晚间披露
+
+- **上海印发 2027–2030 年新型信息基础设施行动方案，目标智算规模超 500 EFlops（12 月 30 日）**：上海市经济信息化委 12 月 30 日正式印发《上海市新型信息基础设施高质量发展行动方案（2027—2030 年）》，明确到 2030 年全市智能算力规模力争突破 **500 EFlops（FP16）**。方案提出在青浦、松江、金山、临港、嘉定等承载区推进**十万卡级超大规模智算集群**，加快建设智算中心间 **400G/800G 全光算力网络**（光层互联时延低于 1 毫秒），并要求新建智算中心基准 **PUE 低于 1.18**（2030 年力争降至 1.15 以下）。
+
+- **生益科技（600183.SH）拟投约 68.8 亿元在苏州建设高性能覆铜板新厂（12 月 30 日披露）**：**生益科技**披露全资子公司苏州生益拟投资建设“科创东区第二工厂”项目，总投资约 **68.8 亿元**（土建约 27.6 亿元、设备等固定资产约 37.8 亿元），聚焦 **AI 服务器高频高速覆铜板**、IC 封装基板材料及汽车高/中 Tg FR-4 基材。项目分两期推进（一期投资约 38.3 亿元预计 2028 年投产，二期约 30.5 亿元预计 2030 年投产），全部达产后预计年产覆铜板 **6,500 万平方米**及商品粘结片 **8,400 万米**，相关议案将提交临时股东会审议。
+
+- **金海高科（603311.SH）签 31.61 亿元算力服务合同；杭钢股份（600126.SH）投建 19.26 亿元数据中心（12 月 30 日晚间公告）**：**金海高科**公告全资子公司金海高科（杭州）近期签署两份 60 个月期算力合同，合计金额达 **31.61 亿元**（含税），包括向 A 公司提供约 **17,000P** 核心算力及技术支持的 **27.42 亿元**合同，以及与 B 公司签署的约 **4.192 亿元**采购协议。同日晚间，**杭钢股份**公告全资子公司浙江云计算数据中心有限公司拟单独投资约 **19.26 亿元**（不含服务器）建设浙江云计算数据中心项目（南区），总体装机能力约 **70.4 MW**，建设期约 24 个月。
+
+- **佰维存储（688525.SH）与奥来德（688378.SH）加码晶圆级封测及 TGV 玻璃基板设备（12 月 30 日晚间公告）**：**佰维存储**公告拟以自有资金 **1.6 亿元**（按投前估值 26 亿元）向控股子公司广东芯成汉奇增资（持股比例由 52.52% 升至不低于 54.48%），员工跟投平台同步增资不超过 4,000 万元，用于推进涵盖 2.5D、RDL、Fan-in/Fan-out 的晶圆级先进封测产线建设。同日，**奥来德**公告拟以 **2.48 亿元**现金受让深圳市圭华智能 **31.05%** 股权，切入已获国内外玻璃基板头部客户订单的 **TGV（玻璃通孔）激光钻孔及湿法蚀刻整线设备**领域。
+
+- **12 月 30 日 A 股/港股收盘及港股半导体新股首日表现**：12 月 30 日 A 股三大指数分化，**上证指数收涨 0.59%（3,583.57 点）**，**深证成指涨 0.06%（10,324.18 点）**，**创业板指跌 0.19%（2,195.34 点）**，两市全天成交额约 **1.26 万亿元**。港股**恒生指数收涨 1.01%（22,723.81 点）**，**恒生科技指数涨 0.37%（3,525.40 点）**，大市成交额 **1,716.34 亿港元**；同日挂牌的两只半导体新股首日均大幅收涨，端侧 AI 芯片商**曦华科技（06155.HK）** 收涨 **106.79%** 报 **80.40 港元**（发行价 38.88 港元），存储芯片商**芯天下（06678.HK）** 收涨 **114.23%** 报 **81.15 港元**（发行价 37.88 港元、总市值约 95 亿港元）。ListedFacts 已建档公司 **`300599.SZ`**（雄塑科技）、**`01729.HK`**（汇聚科技）与 **`02552.HK`**（华领医药）于 12 月 30 日均未见新增重大法定公告。
+
+## 三、未来 24–72 小时客观事件日历（2026 年 12 月 31 日至 2027 年 1 月 3 日）
+
+| 日期与市场 | 主体 / 交易所 | 预定公开节点 |
+|---|---|---|
+| 12 月 31 日（周四）国家统计局 / 深交所 / 港股 / 美股 | 中国官方 PMI、`301685.SZ`、港交所、沪深交易所、纽交所、纳斯达克 | **中国 12 月官方制造业及非制造业 PMI** 发布（09:30 CST）；**朗高科技（301685.SZ）** 创业板网上申购（发行价 16.39 元/股、发行市盈率 19.72 倍，2026 年 A 股收官新股申购）；**港交所除夕半日市**（早市交易至 12:00 HKT 止，无午市且不设交收）；**沪深 A 股、纽交所与纳斯达克股票市场全天正常交易**（美债市场 SIFMA 建议 14:00 ET 提前休市） |
+| 1 月 1 日（周五）全球休市 / 美国法案节点 | 纽交所、纳斯达克、港交所、沪深北交易所、美国 `S.6088` | **2027 年元旦假期**：美股、港股及 A 股全天休市；美国《2026 年出口管制现代化法案》（**S.6088**）按宪法机制预计于当日**不签字自动生效** |
+| 1 月 2 日–3 日（周六–周日）全球周末休市 | 全球主要交易所 | 美股、港股及 A 股周末/元旦假期继续休市（三地主要股票市场均于 **2027 年 1 月 4 日周一**起恢复正常交易） |
+
+## Primary Sources
+- [2026-12-30] CEO Economy — NYSE & Nasdaq Market Close (Dec 30, 2026: S&P 500 7,331.44, Nasdaq 24,729.82, SOX 9,491.35): https://ceoeconomy.com/article/nyse-market-close-2026-12-30
+- [2026-12-30] The Motley Fool — Stock Market Today, Dec. 30: Dow Slides 493.43 pts to 49,962.51; NVDA $136.67 (-2.46%): https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/
+- [2026-12-30] StockTitan — Stock Market Today Live (Dec 30, 2026): Hawkish Fed Minutes Weigh on Equities: https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026
+- [2026-12-30] Kalkine Media — Palantir (NASDAQ: PLTR) Closes Near USD 213.58 on Dec 30, 2026: https://kalkine.ca/news/artificial-intelligence/how-far-has-ai-momentum-carried-palantir-nasdaqpltr-with-shares-at-usd-21358
+- [2026-12-30] BusinessKorea — SK Hynix Signs EUR 6.53B (KRW 9.31T) DUV Lithography Contract with ASML Through 2028: https://www.businesskorea.co.kr/news/articleView.html?idxno=285021
+- [2026-12-30] PR Newswire — Sharon AI (SHAZ) Announces Oversubscribed US$330M Strategic Financing for First 80 MW at Albury Technology Park: https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html
+- [2026-12-30] Investing.com — Form 8-K: Hyperscale Data, Inc. for 30 December 2026: https://in.investing.com/news/stock-market-news/form-8k-hyperscale-data-inc-for-30-december-93CH-5776506
+- [2026-12-30] Morningstar / Business Wire — EnCharge AI's 3nm Analog Core Exceeds 300 TOPS/W: https://www.morningstar.com/news/business-wire/20261230148191/encharge-ais-analog-core-exceeds-300-topsw-over-10-times-the-efficiency-of-digital-cores
+- [2026-12-30] STCN — Shanghai Issues 2027–2030 New Information Infrastructure Action Plan Targeting >500 EFlops AI Compute: https://www.stcn.com/article/detail/4402145.html
+- [2026-12-30] 21Jingji — Shengyi Technology (600183.SH) Subsidiary Plans RMB 6.88B High-Performance CCL Project in Suzhou: https://m.21jingji.com/article/20261230/herald/6d37a4ea65c7f4bfdfc311a1f15a697f.html
+- [2026-12-30] STCN — Jinhai High-Tech (603311.SH) Signs RMB 3.161B 60-Month AI Compute Service Contracts: https://www.stcn.com/article/detail/4402770.html
+- [2026-12-30] Eastmoney — Hangzhou Iron & Steel (600126.SH) Plans RMB 1.926B 70.4 MW Zhejiang Cloud Data Center South: https://finance.eastmoney.com/a/202612303968060657.html
+- [2026-12-30] Caiwen News — BIWIN Storage (688525.SH) Injects RMB 160M into Wafer-Level Advanced Packaging Subsidiary: https://www.caiwennews.com/article/1772577.shtml
+- [2026-12-30] Eastmoney — Oled (688378.SH) Plans RMB 248M Acquisition of 31.05% Stake in TGV Equipment Maker Guihua Smart: https://emwap.eastmoney.com/a/202612303968100960.html
+- [2026-12-30] IFNews — A-Share Dec 30 Close: SSE +0.59% (3,583.57), SZSE +0.06% (10,324.18), ChiNext -0.19% on RMB 1.26T Turnover: https://www.ifnews.com/article/2026/12/31/899054.html
+- [2026-12-30] 21Jingji — Xihua Tech (06155.HK) Closes +106.79% at HKD 80.40 on HKEX Main Board Debut: https://m.21jingji.com/article/20261230/herald/5773b6b4416324e5bafdd0ced14e0b29.html
+- [2026-12-30] Eastmoney — Xintianxia (06678.HK) Closes +114.23% at HKD 81.15 on HKEX Debut (~HKD 9.5B Market Cap): https://emwap.eastmoney.com/a/202612303968096793.html
+- [2026-12-30] Chnfund — HKEX Dec 30 Close: Hang Seng +1.01% (22,723.81), Hang Seng Tech +0.37% (3,525.40), Turnover HKD 171.634B: https://www.chnfund.com/article/AR8f62f58c-50e7-fc88-4de3-3a25d85c5d4a
+- [2026-12-30] HKEX Circular — Holiday & Half-Day Trading Schedule (Dec 31 Half-Day & Jan 1 Holiday): https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf
+- [2026-12-30] STCN — Langgao Tech (301685.SZ) Dec 31 ChiNext IPO Subscription Notice (RMB 16.39/share): https://www.stcn.com/article/detail/4402998.html
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
