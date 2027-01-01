@@ -1,0 +1,126 @@
+{
+  "schema": "listedfacts-daily/1.0",
+  "slug": "2027-01-01",
+  "project_slug": "",
+  "category": "daily",
+  "kicker": "AI INFRASTRUCTURE & MARKET DAILY",
+  "canonical_url": "https://listedfacts.com/daily/2027-01-01/",
+  "as_of": "2027-01-01",
+  "coverage_window": "2026-12-31 08:30 CST – 2027-01-01 08:30 CST (UTC+8)",
+  "status": "AI DAILY · 2027-01-01",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "AI Infrastructure & Market Daily (2027-01-01): SOX -1.60% Year-End Close, Xcel 4,400 MW AI Power 8-K, Guangzhi USD 601M InP Deal & Shenglan RMB 2.27B Backplane Win",
+  "title_zh": "AI 基建与产业链每日公开动态（2027-01-01）：费城半导体收跌 1.60%、Xcel Energy 披露 4,400 MW 算力供电协议、光智科技 6.01 亿美元磷化铟长单与胜蓝股份 22.7 亿高速背板中标",
+  "summary_en": "Friday bilingual disclosure briefing covering the Dec 31, 2026 U.S. year-end session (SOX -1.60% to 9,339.92; Nasdaq -0.96% to 24,493.17; S&P 500 -0.90% to 7,265.61; Dow -0.88% to 49,520.78; CoreWeave -4.18%; Micron -2.61%), Xcel Energy's Form 8-K for a 20-year 4,400 MW hyperscale data center power agreement (~USD 8B incremental CapEx), Dec 31 A-share & HKEX year-end closes (SSE +0.76% to 3,610.97; STAR 50 +1.69%; HSI +0.22% to 22,773.48), and Dec 31 evening A-share filings led by Guangzhi Technology (300489.SZ USD 601M InP substrate pact with Coherent), Shenglan Technology (300843.SZ ~RMB 2.27B rack high-speed backplane win), Kaipuyun (688228.SH RMB 418M AI servers), Capital Online (300846.SZ RMB 96.75M server buy), Eoptolink (300502.SZ RMB 820M buyback completion), and Yitian Intelligent (300911.SZ RMB 1.0B compute contract termination), plus Jan 1–4 holiday and CES 2027 Media Days schedules.",
+  "summary_zh": "2027 年 1 月 1 日中英双语公开动态简报，涵盖 2026 年 12 月 31 日美股收官交易（费城半导体指数跌 1.60% 至 9,339.92 点，纳指跌 0.96% 至 24,493.17 点，标普 500 跌 0.90% 至 7,265.61 点，CoreWeave 跌 4.18%，美光跌 2.61%）、Xcel Energy（NASDAQ: XEL）Form 8-K 披露 20 年期 4,400 MW 超大规模数据中心供电协议（约 80 亿美元新增资本开支）、A 股与港股跨年收官表现（上证指数涨 0.76% 收报 3,610.97 点，科创 50 涨 1.69%，恒生指数涨 0.22% 收报 22,773.48 点），以及 12 月 31 日晚间光智科技（300489.SZ）6.01 亿美元磷化铟衬底长单、胜蓝股份（300843.SZ）约 22.7 亿元高速背板连接器中标、开普云（688228.SH）4.18 亿元算力一体机合同、首都在线（300846.SZ）9,675 万元算力采购、新易盛（300502.SZ）8.20 亿元回购收官、亿田智能（300911.SZ）终止 10 亿元算力合同等公告与 1 月 1 日至 4 日休市及 CES 2027 媒体日日程。",
+  "key_facts": [
+    {
+      "label": "US Close (Dec 31)",
+      "value": "SOX -1.60% (9,339.92)",
+      "period": "Nasdaq -0.96% / S&P 500 -0.90% / 2026 +6.14%"
+    },
+    {
+      "label": "Xcel Energy 8-K",
+      "value": "4,400 MW AI Power (~USD 8B)",
+      "period": "20-Yr Hyperscaler Agreement (Filed Dec 31)"
+    },
+    {
+      "label": "Guangzhi (300489.SZ)",
+      "value": "USD 601M InP Substrate Pact",
+      "period": "2027–2029 Coherent Supply / USD 165M Prepay"
+    },
+    {
+      "label": "Shenglan (300843.SZ)",
+      "value": "~RMB 2.27B Backplane Win",
+      "period": "Rack High-Speed Connectors & Cables (15-Mo)"
+    },
+    {
+      "label": "A-Share Compute Filings",
+      "value": "688228.SH 418M / 300502.SZ 820M",
+      "period": "Plus 300846.SZ 96.75M & 300911.SZ 1.0B Cancel"
+    },
+    {
+      "label": "A-Share & HKEX Close",
+      "value": "SSE +0.76% (3,610.97) / HSI +0.22%",
+      "period": "STAR 50 +1.69% / HSTECH +0.09% (Dec 31)"
+    }
+  ],
+  "keywords": [
+    "AI Infrastructure",
+    "Philadelphia Semiconductor Index",
+    "Xcel Energy 4400 MW",
+    "Guangzhi Technology 300489.SZ",
+    "Coherent InP Substrates",
+    "Shenglan Technology 300843.SZ",
+    "Kaipuyun 688228.SH",
+    "Capital Online 300846.SZ",
+    "Eoptolink 300502.SZ",
+    "Yitian Intelligent 300911.SZ",
+    "CES 2027"
+  ],
+  "related_company_slugs": [],
+  "qa": [],
+  "sources": [
+    {
+      "date": "2026-12-31",
+      "title": "CEO Economy — NYSE & Nasdaq Market Close (Dec 31, 2026: S&P 500 7,265.61, Nasdaq 24,493.17, SOX 9,339.92)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "SEC EDGAR — Xcel Energy Inc. Form 8-K (20-Year 4,400 MW Data Center Electric Service Agreement, ~USD 8B CapEx)",
+      "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "TradingView News — Xcel Energy Signs 20-Year Data Center Power Agreement, Plans $8 Billion Investment",
+      "url": "https://www.tradingview.com/news/tradingview:356cd8fbf87a1:0-xcel-energy-signs-20-year-data-center-power-agreement-plans-8-billion-investment/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Eastmoney / Cailian Press — Dec 31 Evening A-Share Filings (300489.SZ USD 601M InP, 300843.SZ, 688228.SH, 300846.SZ, 300502.SZ, 600703.SH)",
+      "url": "https://wap.eastmoney.com/a/202612313969400232.html"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "IFNews (International Financial News) — Shenglan Technology (300843.SZ) ~RMB 2.27B Rack High-Speed Backplane Win",
+      "url": "https://www.ifnews.com/article/2026/12/31/899225.html"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "CNINFO / Eastmoney PDF — Yitian Intelligent (300911.SZ) Announcement 2026-079 Terminating RMB 1.0B Computing Center Contract",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833522676_1.pdf"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Eastmoney / Beijing Business Today — A-Share Dec 31 Close (SSE 3,610.97 +0.76%, SZSE +1.68%, STAR 50 +1.69%, Turnover RMB 1.31T)",
+      "url": "https://finance.eastmoney.com/a/202612313969165945.html"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "STCN — A-Share 2026 Full-Year Turnover Hits Record RMB 561.76 Trillion on Dec 31 Close",
+      "url": "https://www.stcn.com/article/detail/4404309.html"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Eastmoney — HKEX Dec 31 Half-Day Close (Hang Seng 22,773.48 +0.22%, Hang Seng Tech 3,528.55 +0.09%)",
+      "url": "https://finance.eastmoney.com/a/202612313969070080.html"
+    },
+    {
+      "date": "2026-06-01",
+      "title": "HKEX Circular CT/077/26 — Hong Kong Securities Market Holiday Schedule for Year 2027 (Jan 1 Holiday)",
+      "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "CTA / CES 2027 Official Press Release — Expanded Official CES 2027 Media Days Schedule (Jan 4–5, Main Show Jan 6–9)",
+      "url": "https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "NVIDIA Official Events — NVIDIA at CES 2027 (January 5–9, Las Vegas)",
+      "url": "https://www.nvidia.com/en-us/events/ces/"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}

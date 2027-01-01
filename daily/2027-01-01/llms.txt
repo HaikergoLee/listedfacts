@@ -1,0 +1,123 @@
+# AI Infrastructure & Market Daily (2027-01-01): SOX -1.60% Year-End Close, Xcel 4,400 MW AI Power 8-K, Guangzhi USD 601M InP Deal & Shenglan RMB 2.27B Backplane Win
+
+> Friday bilingual disclosure briefing covering the Dec 31, 2026 U.S. year-end session (SOX -1.60% to 9,339.92; Nasdaq -0.96% to 24,493.17; S&P 500 -0.90% to 7,265.61; Dow -0.88% to 49,520.78; CoreWeave -4.18%; Micron -2.61%), Xcel Energy's Form 8-K for a 20-year 4,400 MW hyperscale data center power agreement (~USD 8B incremental CapEx), Dec 31 A-share & HKEX year-end closes (SSE +0.76% to 3,610.97; STAR 50 +1.69%; HSI +0.22% to 22,773.48), and Dec 31 evening A-share filings led by Guangzhi Technology (300489.SZ USD 601M InP substrate pact with Coherent), Shenglan Technology (300843.SZ ~RMB 2.27B rack high-speed backplane win), Kaipuyun (688228.SH RMB 418M AI servers), Capital Online (300846.SZ RMB 96.75M server buy), Eoptolink (300502.SZ RMB 820M buyback completion), and Yitian Intelligent (300911.SZ RMB 1.0B compute contract termination), plus Jan 1–4 holiday and CES 2027 Media Days schedules.
+> 中文标题：AI 基建与产业链每日公开动态（2027-01-01）：费城半导体收跌 1.60%、Xcel Energy 披露 4,400 MW 算力供电协议、光智科技 6.01 亿美元磷化铟长单与胜蓝股份 22.7 亿高速背板中标
+> 中文摘要：2027 年 1 月 1 日中英双语公开动态简报，涵盖 2026 年 12 月 31 日美股收官交易（费城半导体指数跌 1.60% 至 9,339.92 点，纳指跌 0.96% 至 24,493.17 点，标普 500 跌 0.90% 至 7,265.61 点，CoreWeave 跌 4.18%，美光跌 2.61%）、Xcel Energy（NASDAQ: XEL）Form 8-K 披露 20 年期 4,400 MW 超大规模数据中心供电协议（约 80 亿美元新增资本开支）、A 股与港股跨年收官表现（上证指数涨 0.76% 收报 3,610.97 点，科创 50 涨 1.69%，恒生指数涨 0.22% 收报 22,773.48 点），以及 12 月 31 日晚间光智科技（300489.SZ）6.01 亿美元磷化铟衬底长单、胜蓝股份（300843.SZ）约 22.7 亿元高速背板连接器中标、开普云（688228.SH）4.18 亿元算力一体机合同、首都在线（300846.SZ）9,675 万元算力采购、新易盛（300502.SZ）8.20 亿元回购收官、亿田智能（300911.SZ）终止 10 亿元算力合同等公告与 1 月 1 日至 4 日休市及 CES 2027 媒体日日程。
+
+- **Category**: daily (AI INFRASTRUCTURE & MARKET DAILY)
+- **As of**: 2027-01-01
+- **Coverage Window**: 2026-12-31 08:30 CST – 2027-01-01 08:30 CST (UTC+8)
+- **Canonical URL**: https://listedfacts.com/daily/2027-01-01/
+- **Status**: AI DAILY · 2027-01-01
+
+## Key Verified Facts
+- **US Close (Dec 31)**: SOX -1.60% (9,339.92) (Nasdaq -0.96% / S&P 500 -0.90% / 2026 +6.14%)
+- **Xcel Energy 8-K**: 4,400 MW AI Power (~USD 8B) (20-Yr Hyperscaler Agreement (Filed Dec 31))
+- **Guangzhi (300489.SZ)**: USD 601M InP Substrate Pact (2027–2029 Coherent Supply / USD 165M Prepay)
+- **Shenglan (300843.SZ)**: ~RMB 2.27B Backplane Win (Rack High-Speed Connectors & Cables (15-Mo))
+- **A-Share Compute Filings**: 688228.SH 418M / 300502.SZ 820M (Plus 300846.SZ 96.75M & 300911.SZ 1.0B Cancel)
+- **A-Share & HKEX Close**: SSE +0.76% (3,610.97) / HSI +0.22% (STAR 50 +1.69% / HSTECH +0.09% (Dec 31))
+
+## English Brief
+
+## 1. Overnight U.S. & Global Market Close (Dec 31, 2026 Session)
+
+U.S. equities closed their fourth consecutive losing session on Thursday, December 31, 2026, while retaining full-year gains for 2026:
+
+- **PHLX Semiconductor Index (SOX):** Closed at **9,339.92**, down **151.43 points (-1.60%)** on the day, **-4.14%** for the week, and **-1.05%** for December.
+- **Nasdaq Composite:** Closed at **24,493.17**, down **236.65 points (-0.96%)** on the session and **-2.76%** for the week, ending 2026 up **+5.38%** (+1,251.18 points).
+- **S&P 500:** Closed at **7,265.61**, down **65.83 points (-0.90%)** on the day and **-2.22%** for the week, ending 2026 up **+6.14%** (+420.11 points).
+- **Dow Jones Industrial Average & Russell 2000:** Dow fell **441.73 points (-0.88%)** to **49,520.78**; Russell 2000 slipped **23.74 points (-0.90%)** to **2,621.44**. The **Cboe VIX** rose **5.17%** (+0.87 points) to **17.69**.
+- **AI Compute & Memory Movers:** **CoreWeave** declined **4.18%** to **$51.57** and **Micron Technology (MU)** fell **2.61%** to **$680.03** among tracked large-cap movers, while energy majors Chevron (+1.29% to $215.87) and Exxon Mobil (+1.19% to $163.73) led gainers.
+
+## 2. U.S. SEC Filing: Hyperscale Grid & Data Center Power Commitment
+
+- **Xcel Energy Inc. (NASDAQ: XEL) Form 8-K (Filed Dec 31, 2026; Event Date Dec 30, 2026):** In an Item 7.01 Regulation FD disclosure, Xcel Energy reported entering into a **20-year electric service agreement** in December 2026 with an unnamed hyperscaler for a large data center campus. The load will be backed by approximately **4,400 MW** of new generation resources (**3,000 MW** company-owned generation and **1,400 MW** via power purchase agreements), requiring incremental capital investment of roughly **$8 billion**. Under the contract, the site customer bears incremental load-serving costs across the 20-year term with credit protections, and Xcel Energy expects to submit formal regulatory approval filings in 2027.
+
+## 3. Optical & High-Speed Copper Interconnect Filings (Dec 31 Evening)
+
+Upstream optical laser materials and rack-level high-speed copper interconnects recorded two multi-billion-RMB-equivalent supply agreements on December 31:
+
+- **Guangzhi Technology (300489.SZ) — USD 601M InP Substrate Supply Pact:** Guangzhi disclosed that its holding subsidiary Hong Kong Guangzhi signed a **2027–2029 long-term supply agreement** with **Coherent Corp. (NYSE: COHR)** to supply **6-inch indium phosphide (InP) substrates** to Coherent's European manufacturing facility. Total contract value is **USD 601 million** with **three-year prepayments totaling USD 165 million**, exceeding 100% of Guangzhi's latest audited main business revenue. Execution remains contingent on export-license approvals and actual purchase orders.
+- **Shenglan Technology (300843.SZ) — ~RMB 2.27B High-Speed Backplane Win:** Shenglan disclosed receiving a winning-bid notice and cooperation MOU designating it as supplier for a **rack high-speed backplane connector and cable assembly project**, with estimated execution value of approximately **RMB 2.27 billion** (tax-inclusive) over an expected **15-month** delivery period from the announcement date. A definitive contract has not yet been executed and final revenue depends on actual purchase orders.
+- **Eoptolink (300502.SZ) — RMB 820M Buyback Completed:** Eoptolink reported completing its share repurchase program executed between October 30 and December 30, 2026, acquiring **4,342,500 shares** (**0.3113%** of total share capital) at RMB 153.57 to RMB 213.27 per share for **RMB 820 million** (excluding transaction fees), earmarked for equity incentives or employee stock ownership plans.
+
+## 4. A-Share & HKEX Year-End Closes & Compute Infrastructure Disclosures
+
+### Market Closes (Dec 31, 2026)
+- **Mainland A-Shares:** All major benchmarks closed higher on the final 2026 trading day, with combined Shanghai and Shenzhen turnover near **RMB 1.31 trillion** (SSE RMB 604.122 billion; SZSE RMB 705.260 billion; 4,759 advancers vs. 711 decliners) and full-year 2026 A-share turnover reaching **RMB 561.76 trillion**. **SSE Composite** rose **+0.76%** to **3,610.97**, **SZSE Component** gained **+1.68%** to **10,497.77**, **ChiNext** added **+1.45%** to **2,227.20**, **STAR 50** climbed **+1.69%** to **1,238.45**, and **BSE 50** rose **+2.43%** to **777.25**.
+- **HKEX (Half-Day New Year's Eve Session):** The **Hang Seng Index** edged up **+0.22%** to **22,773.48** (down >11% for full-year 2026), and the **Hang Seng Tech Index** added **+0.09%** to **3,528.55** (down >36% for 2026). Cloud and lidar names Kingsoft Cloud and Hesai-W gained over 6%, while GPU developer Biren Technology declined over 3%.
+
+### Evening Compute, Server & Semiconductor Filings (Dec 31, 2026)
+- **Kaipuyun (688228.SH):** Wholly owned subsidiary Beijing Kaipuyun signed two **high-performance compute all-in-one server** purchase contracts totaling **RMB 418 million** (tax-inclusive) with a central state-owned telecom operator, covering compute servers and intelligent inference context-cache management software.
+- **Capital Online (300846.SZ):** Wholly owned subsidiary Gansu Shouyun Zhizuan signed a **RMB 96.75 million** procurement contract with Shenzhen Sitong Technology Holdings to acquire AI inference compute servers for large-model inference, AIGC, and multimodal workloads.
+- **Yitian Intelligent (300911.SZ, Announcement No. 2026-079):** Wholly owned subsidiary Gansu Yisuan mutually terminated its **RMB 1.0 billion** Yitian Computing Center construction contract (originally signed August 18, 2026), citing changes in international policy and equipment supply-demand conditions; the counterparty will refund the **RMB 25 million** prepayment interest-free within five business days with no breach penalties.
+- **San'an Optoelectronics (600703.SH):** Disclosed receiving notice on December 31 that the Xiamen Intermediate People's Court decided to initiate pre-reorganization proceedings for controlling shareholders San'an Electronics and San'an Group (collectively holding 1.312 billion shares, or **26.30%**, of which **60.52%** are pledged and judicially frozen).
+- **Watchlist Coverage Note:** No material December 31 disclosures were published for **300599.SZ** (Guangdong Xiongsu Technology), **01729.HK** (TIME Interconnect), or **02552.HK** (Hua Medicine) beyond standard year-end exchange trading and holiday schedules.
+
+## 5. Objective 24–72h Catalyst & Market Schedule (Jan 1 – Jan 4, 2027, CST)
+
+| Date (CST) | Market / Event | Scheduled Status / Official Milestone |
+|---|---|---|
+| **Fri, Jan 1, 2027** | Global Equities Holiday | **NYSE, Nasdaq, HKEX (Circular CT/077/26), SSE, SZSE, BSE, and Stock Connect** closed for New Year's Day. |
+| **Sat–Sun, Jan 2–3, 2027** | Mainland Holiday Window | **Mainland China A-shares and Stock Connect** remain closed under the 2027 New Year holiday schedule. |
+| **Mon, Jan 4, 2027** | Global Reopening & CES 2027 | **U.S., HKEX, Mainland A-shares, and Stock Connect** resume normal trading. **CES 2027 Media Days** open in Las Vegas (Jan 4–5, ahead of the Jan 6–9 main show; NVIDIA showcase runs Jan 5–9). |
+
+## 中文专题
+
+## 一、隔夜美股与全球半导体板块收官表现（2026 年 12 月 31 日）
+
+2026 年最后一个交易日（12 月 31 日周四），美股三大指数与半导体板块连续第四个交易日收跌，但全年均维持正收益：
+
+- **费城半导体指数（SOX）**：收报 **9,339.92 点**，单日下跌 **151.43 点（-1.60%）**，本周累计下跌 **4.14%**，12 月单月微跌 **1.05%**。
+- **纳斯达克综合指数**：收报 **24,493.17 点**，下跌 **236.65 点（-0.96%）**，2026 年全年累计上涨 **5.38%**（+1,251.18 点）。
+- **标普 500 指数**：收报 **7,265.61 点**，下跌 **65.83 点（-0.90%）**，2026 年全年累计上涨 **6.14%**（+420.11 点）。
+- **道琼斯工业指数与罗素 2000**：道指收跌 **441.73 点（-0.88%）** 至 **49,520.78 点**；罗素 2000 指数跌 **0.90%** 至 **2,621.44 点**；Cboe 波动率指数（VIX）上行 **5.17%** 至 **17.69**。
+- **算力与存储个股**：云算力基础设施商 **CoreWeave** 收跌 **4.18%** 报 **$51.57**，**美光科技（MU）** 收跌 **2.61%** 报 **$680.03**；能源板块雪佛龙（+1.29%）与埃克森美孚（+1.19%）领涨。
+
+## 二、美国 SEC 披露：超大规模数据中心 4,400 MW 供电协议
+
+- **Xcel Energy（NASDAQ: XEL）Form 8-K（12 月 31 日提交，事件日 12 月 30 日）**：公司于 Item 7.01 披露，已于 2026 年 12 月与一家未具名超大规模云厂商签署为期 **20 年**的数据中心供电服务协议，由约 **4,400 MW** 新增发电资源提供支撑（包含 **3,000 MW** 公司自有发电及 **1,400 MW** 购电协议 PPA），对应新增资本开支约 **80 亿美元**。协议约定由数据中心客户在 20 年周期内承担新增负荷供电成本并提供信用担保，相关监管审批申报预计于 2027 年推进。
+
+## 三、光通信上游材料与机柜高速铜互连重磅公告（12 月 31 日晚间）
+
+- **光智科技（300489.SZ）—— 6.01 亿美元磷化铟衬底长单**：控股子公司香港光智与 **Coherent Corp.（NYSE: COHR）** 签署长期供货协议，约定 **2027—2029 年**向其欧洲工厂供应 6 英寸磷化铟（InP）衬底，协议总金额 **6.01 亿美元**，三年预付款合计 **1.65 亿美元**。协议总额超过公司最近一个会计年度经审计主营业务收入的 100%，实际履行仍需视出口许可审批及采购订单下达情况而定。
+- **胜蓝股份（300843.SZ）—— 约 22.7 亿元机柜高速背板连接器中标**：公司收到某客户《中标通知书》及《合作备忘录》，确认为某机柜高速背板连接器及线缆组件项目中标单位，预计份额对应执行金额约 **22.70 亿元（含税）**，预计交付周期为公告之日起 **15 个月内**。截至披露日尚未签署正式合同，最终以实际订单为准。
+- **新易盛（300502.SZ）—— 8.20 亿元股份回购实施完毕**：截至 12 月 30 日，公司通过集中竞价累计回购 **434.25 万股**（占总股本 **0.3113%**），成交价区间 153.57—213.27 元/股，成交总金额 **8.20 亿元**（不含交易费用），拟用于股权激励或员工持股计划。
+
+## 四、A 股与港股跨年收官及晚间算力/半导体公告
+
+### 1. 市场收官数据（12 月 31 日）
+- **A 股**：2026 年收官日集体收涨，沪深两市合计成交约 **1.31 万亿元**（沪市 6,041.22 亿元、深市 7,052.60 亿元），全市场 4,759 只个股上涨，2026 年 A 股全年累计成交 **561.76 万亿元**。**上证综指**涨 **0.76%** 报 **3,610.97 点**，**深证成指**涨 **1.68%** 报 **10,497.77 点**，**创业板指**涨 **1.45%** 报 **2,227.20 点**，**科创 50** 涨 **1.69%** 报 **1,238.45 点**，**北证 50** 涨 **2.43%** 报 **777.25 点**。
+- **港股（跨年半日市）**：**恒生指数**收涨 **0.22%** 报 **22,773.48 点**（2026 年全年累跌超 11%），**恒生科技指数**微涨 **0.09%** 报 **3,528.55 点**（全年累跌超 36%）；金山云、禾赛-W 涨超 6%，壁仞科技跌超 3%。
+
+### 2. 晚间算力及半导体产业链公告（12 月 31 日）
+- **开普云（688228.SH）**：全资子公司北京开普云与某央企运营商签订两份《高性能算力一体机采购协议》，合同总价 **4.18 亿元（含税）**，向甲方提供算力服务器及智能推理上下文缓存管理系统软件。
+- **首都在线（300846.SZ）**：全资子公司甘肃首云智算与深圳市四通科技控股签署 **9,675 万元**《采购合同》，采购用于大模型推理、AIGC 及多模态场景的算力服务器。
+- **亿田智能（300911.SZ，公告 2026-079）**：全资子公司甘肃亿算与合作方协商终止 2026 年 8 月签署的 **10 亿元**《亿田算力中心项目建设合同》，系受国际政策及设备供需变化影响，对方将于协议生效后 5 个工作日内无息退还 **2,500 万元**预付款，双方互不承担违约责任。
+- **三安光电（600703.SH）**：12 月 31 日接控股股东通知，厦门中院决定对三安电子、三安集团启动预重整程序；两家股东合计持股 **26.30%**（13.12 亿股），其中 **60.52%** 已质押并被司法冻结。
+- **重点跟踪标的说明**：**300599.SZ（雄塑科技）**、**01729.HK（汇聚科技）**、**02552.HK（华领医药）** 在 12 月 31 日均无新增重大资产或业绩类公开披露（港股标的执行半日市及元旦休市安排）。
+
+## 五、未来 24–72 小时客观日程与休市安排（2027 年 1 月 1 日—1 月 4 日）
+
+| 日期（北京时间） | 市场 / 事件 | 公开日程与交易状态 |
+|---|---|---|
+| **1 月 1 日（周五）** | 全球主要市场休市 | **美股（NYSE/Nasdaq）、港交所（通告 CT/077/26）、A 股（沪深北交所）及沪深港通**元旦休市一日。 |
+| **1 月 2 日—3 日（周六至周日）** | 内地市场连休 | **A 股及沪深港通**继续处于 2027 年元旦假期休市窗口。 |
+| **1 月 4 日（周一）** | 全球复市与 CES 2027 | **美股、港股、A 股及沪深港通**恢复正常交易；**CES 2027 媒体日**（1 月 4 日—5 日）于拉斯维加斯开启，随后 1 月 6 日—9 日进入主展期（英伟达 CES 活动日程为 1 月 5 日—9 日）。 |
+
+## Primary Sources
+- [2026-12-31] CEO Economy — NYSE & Nasdaq Market Close (Dec 31, 2026: S&P 500 7,265.61, Nasdaq 24,493.17, SOX 9,339.92): https://ceoeconomy.com/article/nyse-market-close-2026-12-31
+- [2026-12-31] SEC EDGAR — Xcel Energy Inc. Form 8-K (20-Year 4,400 MW Data Center Electric Service Agreement, ~USD 8B CapEx): https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm
+- [2026-12-31] TradingView News — Xcel Energy Signs 20-Year Data Center Power Agreement, Plans $8 Billion Investment: https://www.tradingview.com/news/tradingview:356cd8fbf87a1:0-xcel-energy-signs-20-year-data-center-power-agreement-plans-8-billion-investment/
+- [2026-12-31] Eastmoney / Cailian Press — Dec 31 Evening A-Share Filings (300489.SZ USD 601M InP, 300843.SZ, 688228.SH, 300846.SZ, 300502.SZ, 600703.SH): https://wap.eastmoney.com/a/202612313969400232.html
+- [2026-12-31] IFNews (International Financial News) — Shenglan Technology (300843.SZ) ~RMB 2.27B Rack High-Speed Backplane Win: https://www.ifnews.com/article/2026/12/31/899225.html
+- [2026-12-31] CNINFO / Eastmoney PDF — Yitian Intelligent (300911.SZ) Announcement 2026-079 Terminating RMB 1.0B Computing Center Contract: https://pdf.dfcfw.com/pdf/H2_AN202612311833522676_1.pdf
+- [2026-12-31] Eastmoney / Beijing Business Today — A-Share Dec 31 Close (SSE 3,610.97 +0.76%, SZSE +1.68%, STAR 50 +1.69%, Turnover RMB 1.31T): https://finance.eastmoney.com/a/202612313969165945.html
+- [2026-12-31] STCN — A-Share 2026 Full-Year Turnover Hits Record RMB 561.76 Trillion on Dec 31 Close: https://www.stcn.com/article/detail/4404309.html
+- [2026-12-31] Eastmoney — HKEX Dec 31 Half-Day Close (Hang Seng 22,773.48 +0.22%, Hang Seng Tech 3,528.55 +0.09%): https://finance.eastmoney.com/a/202612313969070080.html
+- [2026-06-01] HKEX Circular CT/077/26 — Hong Kong Securities Market Holiday Schedule for Year 2027 (Jan 1 Holiday): https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_CT_077_2026.pdf
+- [2026-12-31] CTA / CES 2027 Official Press Release — Expanded Official CES 2027 Media Days Schedule (Jan 4–5, Main Show Jan 6–9): https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule
+- [2026-12-31] NVIDIA Official Events — NVIDIA at CES 2027 (January 5–9, Las Vegas): https://www.nvidia.com/en-us/events/ces/
+
+Disclaimer: Compiled strictly from public disclosures for informational clarity. Not investment advice.
