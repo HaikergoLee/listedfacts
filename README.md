@@ -22,6 +22,7 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[China's 2027 Excise Tax Shift, the Real Local Fiscal Math, and What Japan's 1995–2015 Market Actually Rewards · 2027 消费税后移落地：重算央地财政账，再看日本 1995–2015 的股市切换](https://listedfacts.com/briefs/china-fiscal-restructuring-tax-transition-japan-lessons-2027/)** — [llms.txt](https://listedfacts.com/briefs/china-fiscal-restructuring-tax-transition-japan-lessons-2027/llms.txt)
 - **[Why Small-Batch Factories and Edge Silicon Are Winning While Consumer AI Hardware Struggles · 同样吃 AI 硬件的饭，为什么嘉立创、乐鑫大赚，影石净利却掉了九成？](https://listedfacts.com/briefs/ai-prototype-deflation-flexible-manufacturing-2027/)** — [llms.txt](https://listedfacts.com/briefs/ai-prototype-deflation-flexible-manufacturing-2027/llms.txt)
 - **[Why Trump Bashed a 331–0 China Chip Bill Yet Let It Pass: 2027–2028 Geopolitics & China's 5-Layer AI Cash-Flow Reality · 331:0全票通过却被特朗普痛批：《MATCH法案》如何重塑2027—2028中国AI基建现金流？](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/)** — [llms.txt](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/llms.txt)
 - **[US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/)** — [llms.txt](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/llms.txt)

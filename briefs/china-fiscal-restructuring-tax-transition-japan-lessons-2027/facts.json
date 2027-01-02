@@ -1,0 +1,104 @@
+{
+  "schema": "listedfacts-brief/1.0",
+  "slug": "china-fiscal-restructuring-tax-transition-japan-lessons-2027",
+  "project_slug": "",
+  "category": "industry",
+  "kicker": "MACRO & FISCAL STRATEGY · 2027 OUTLOOK",
+  "canonical_url": "https://listedfacts.com/briefs/china-fiscal-restructuring-tax-transition-japan-lessons-2027/",
+  "as_of": "2027-01-02",
+  "coverage_window": "",
+  "status": "MOF 2025 Final & Notice No. 31 Verified · 2027-01-02",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title_en": "China's 2027 Excise Tax Shift, the Real Local Fiscal Math, and What Japan's 1995–2015 Market Actually Rewards",
+  "title_zh": "2027 消费税后移落地：重算央地财政账，再看日本 1995–2015 的股市切换",
+  "summary_en": "On January 1, 2027, China shifted excise tax collection on passenger vehicles, motorcycles, yachts, and jewelry to the retail stage under Notice No. 31. Against China's 2025 final budget, where local governments carry 85.0% of public spending while domestic excise taxes total just RMB 1.69 trillion (91%+ from tobacco, oil, and alcohol), neither retail excise tweaks nor an eventual residential property tax (estimated at RMB 1–2 trillion) replaces lost peak land revenues. This briefing walks through the real fiscal arithmetic, international local-tax models, sovereign r − g debt dynamics, and what Japan's 1995–2015 debt cleanup actually rewarded in equities.",
+  "summary_zh": "2027 年 1 月 1 日，财政部 31 号公告落地，小汽车、摩托车、游艇和贵重首饰的消费税正式后移至零售环节。对照财政部 2025 年完整决算，地方承担全国 85.0% 的一般公共预算支出，而国内消费税总盘只有 1.69 万亿元、烟油酒占了九成以上，房产税成熟期测算也就 1–2 万亿元。这篇笔记从这笔算术账出发，对照美、德、英、日的地方税制与债务动力学，再细拆日本 1995–2015 年地方化债周期里的股市风格切换。",
+  "key_facts": [
+    {
+      "label_en": "2025 Local Spending Share",
+      "label_zh": "2025 地方一般公共预算支出占比",
+      "value_en": "85.0% (RMB 24.44T) vs. Central direct spend 15.0% (RMB 4.30T)",
+      "value_zh": "地方承担 85.0%（24.44 万亿），中央本级仅 15.0%（4.30 万亿）"
+    },
+    {
+      "label_en": "2025 Domestic Excise vs. VAT",
+      "label_zh": "2025 消费税 vs 增值税体量",
+      "value_en": "Excise tax RMB 1.69T (9.56%, 91%+ tobacco/oil/alcohol) vs. VAT RMB 6.89T (39.1%)",
+      "value_zh": "消费税 1.69 万亿（占税收 9.56%，烟油酒超 91%）vs 增值税 6.89 万亿（39.1%）"
+    },
+    {
+      "label_en": "Notice No. 31 (Jan 1, 2027)",
+      "label_zh": "2027-01-01 31 号公告首批后移",
+      "value_en": "Autos, motorcycles, yachts & jewelry (~6%–8% of excise pool) shifted to retail; temporarily central",
+      "value_zh": "小汽车、摩托、游艇、珠宝（占消费税约 6%–8%）后移至零售，过渡期暂归中央"
+    },
+    {
+      "label_en": "Japan 1995–2015 Benchmark",
+      "label_zh": "日本 1995–2015 化债与破箱锚",
+      "value_en": "Bank NPLs 8.4% → 2.9% (Takenaka); Ito Review 8% ROE + GPIF equities 12% → 25%",
+      "value_zh": "竹中计划大行不良率 8.4% → 2.9%；《伊藤报告》8% ROE + GPIF 日股仓位 12% → 25%"
+    }
+  ],
+  "keywords": [
+    "China consumption tax reform 2027",
+    "MOF Notice No. 31 retail shift",
+    "China central local fiscal balance 2025",
+    "China VAT 6.89 trillion",
+    "China residential property tax ceiling",
+    "Japan 1995 2015 local debt cleanup",
+    "Takenaka Plan NPL 8.4 to 2.9",
+    "Ito Review 8% ROE GPIF",
+    "r minus g sovereign debt dynamics",
+    "2027 消费税后移",
+    "央地财政重构",
+    "财政部 31 号公告",
+    "房产税测算",
+    "增值税分成",
+    "日本化债股市复盘",
+    "日经 225 风格切换"
+  ],
+  "related_company_slugs": [],
+  "qa": [
+    {
+      "q_en": "Why can't China's 2027 retail consumption tax shift plug the local land-finance gap on its own?",
+      "a_en": "China's domestic consumption tax totaled RMB 1.686 trillion in 2025 (9.56% of tax revenue) with over 91% coming from tobacco, refined oil, and alcohol. Notice No. 31 shifts four categories representing roughly 6%–8% of the pool to retail while keeping receipts temporarily central. Rebalancing the RMB 6.89 trillion domestic VAT split and shifting cross-regional spending upward are the true multi-trillion levers.",
+      "q_zh": "为什么 2027 年消费税后移短期无法独自填补地方土地收入缺口？",
+      "a_zh": "2025 年国内消费税总盘只有 1.69 万亿元（占全国税收 9.56%），其中烟草、成品油和酒类合计超 91%。31 号公告首批后移的 4 个品目仅占约 6%–8% 且过渡期暂归中央，其核心作用是扭转地方重生产轻消费的激励；真正万亿级财力重构需要上收跨区域刚性支出并微调 6.89 万亿增值税分成。"
+    },
+    {
+      "q_en": "What is the realistic revenue limit of a nationwide residential property tax in China?",
+      "a_en": "Even after broad exemptions at a 0.5%–1.0% effective rate, mainstream academic estimates place mature collections at roughly RMB 1–2 trillion annually, heavily concentrated in Tier 1 and strong Tier 2 housing markets rather than fiscally strained lower-tier counties.",
+      "q_zh": "居民房产税长期落地的话，真实创收上限有多大？",
+      "a_zh": "扣除首套刚需与人均免税面积、按 0.5%–1.0% 综合有效税率测算，学界估计成熟期全国年化规模约 1–2 万亿元，且税源高度集中在一二线高房价城市，难以单靠它解决三四线与人口流出县的财力缺口。"
+    },
+    {
+      "q_en": "Which Japanese equities actually compounded through Japan's 1995–2015 debt cleanup?",
+      "a_en": "During the 1995–2003 delay phase, construction firms and uncleared banks were chronic value traps. Durable compounders came from value-for-money efficiency retailers (Fast Retailing, Nitori) and global industrial/materials leaders (Keyence, Shin-Etsu). Megabanks only re-rated after the Takenaka Plan cut NPLs from 8.4% to 2.9%, and the 2012–2015 range breakout required nominal reflation alongside the 2014 Ito Review (8% ROE) and GPIF equity allocation doubling.",
+      "q_zh": "日本 1995–2015 年化债周期里，真正穿越周期的股票有哪些共同特征？",
+      "a_zh": "1995–2003 年拖延期里传统建筑和未出清银行反复成为估值陷阱；真正穿越二十年周期的是全球出海隐形冠军（基恩士、信越化学）与平价效率零售龙头（迅销/优衣库、似鸟）。银行股直到竹中计划把不良率压至 2.9% 后才在 2003–2007 反转，而 2012–2015 的破箱重估则由名义增速回暖叠加 8% ROE 治理改革与长钱入市共同推动。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Finance of China — 2025 Final Fiscal Revenue & Expenditure Report (mof.gov.cn)",
+      "url": "https://www.mof.gov.cn/"
+    },
+    {
+      "label": "MOF / GAC / STA Notice No. 31 (2026) — Consumption Tax Retail Collection Adjustment (effective Jan 1, 2027)",
+      "url": "https://www.mof.gov.cn/"
+    },
+    {
+      "label": "IMF World Economic Outlook (2025–2026) — General Government Gross Debt Database",
+      "url": "https://www.imf.org/en/Publications/WEO"
+    },
+    {
+      "label": "Japan Ministry of Internal Affairs and Communications (MIC) — White Paper on Local Public Finance & Heisei Mergers",
+      "url": "https://www.soumu.go.jp/english/"
+    },
+    {
+      "label": "Japan METI — Ito Review (8% ROE Benchmark, 2014) & GPIF Asset Allocation Disclosures",
+      "url": "https://www.gpif.go.jp/en/"
+    }
+  ],
+  "disclaimer": "Strictly factual summary of public disclosures. Not investment advice."
+}
