@@ -220,17 +220,26 @@
     .ann-list a { color:var(--ink); text-decoration:none; }
     .ann-list a:hover { color:var(--accent); text-decoration:underline; }
     .disclaimer { margin-top:34px; padding:18px 20px; background:#f1f5f9; border-radius:12px; font-size:12.5px; color:var(--muted); }
-    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; gap:8px; }
+    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    .breadcrumb-left { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .breadcrumb a { color:#0b1324; text-decoration:none; font-weight:800; display:inline-flex; align-items:center; gap:7px; letter-spacing:-0.02em; }
     .breadcrumb a em { font-style:normal; color:#059669; font-weight:700; }
     .breadcrumb a:hover { opacity:.85; }
+    .nav-search-link { display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:600; color:#1d4ed8 !important; background:#eff6ff; border:1px solid #bfdbfe; padding:4px 11px; border-radius:999px; }
+    .nav-search-link:hover { background:#dbeafe; opacity:1 !important; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:14px; }
+    .hero-tag { display:inline-block; font-size:11.5px; font-weight:600; color:#e2e8f0; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.22); padding:3px 10px; border-radius:999px; text-decoration:none; transition:.15s; }
+    .hero-tag:hover { background:rgba(255,255,255,.24); color:#fff; }
     body.lang-en .zh-p, body.lang-en .zh-title, body.lang-en .pos-zh, body.lang-en .qa-q-zh { display:none; }
     body.lang-zh .en-p, body.lang-zh .pos-en { display:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <span>300599.SZ · 雄塑科技</span></nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <div class="breadcrumb-left"><a href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <span>300599.SZ · 雄塑科技</span></div>
+      <a class="nav-search-link" href="https://listedfacts.com/?focus=search">🔍 Search / 搜索全站</a>
+    </nav>
     <header class="hero">
       <div class="hero-top">
         <div>
@@ -246,6 +255,7 @@
       </div>
       <p class="pos-en" lang="en">Guangdong Xiongsu Technology Group Co., Ltd. (SZSE: 300599.SZ) is a polymer piping manufacturer with a clean 10.33% debt-to-asset ratio (Q3 2026) executing an RMB 608 million all-cash acquisition of a 76% controlling stake in Shenzhen Xinyuan New Materials Co., Ltd., a high-margin domestic specialist in nano-silver and sintered copper thermal packaging materials for SiC/IGBT power semiconductors. On December 21, 2026 (SZSE Announcement 2026-057, disclosed December 22, 2026), non-related shareholders overwhelmingly approved the acquisition with 99.6096% of valid votes (99.6018% among minority voters), advancing the all-cash deal directly into staged settlement and financial consolidation.</p>
       <p class="pos-zh" lang="zh-Hans">广东雄塑科技集团股份有限公司（300599.SZ，深交所创业板）原主营新型化学建材管材（2026Q3 资产负债率仅 10.33%），正通过现金收购深圳芯源新材料有限公司 76% 股权（现金对价 6.08 亿元）战略切入功率半导体纳米金属烧结银/烧结铜高导热封装材料赛道。2026年12月21日第二次临时股东会（12月22日公告 2026-057）在控股股东黄淦雄回避 5,398.74 万股后，获非关联股东 99.6096%（中小股东 99.6018%）高票通过，无需证监会重组委前置审批，已正式进入付款、工商过户与并表倒计时。</p>
+      <div class="hero-tags" aria-label="Article tags"><a class="hero-tag" href="https://listedfacts.com/?tag=A-Shares" title="A股">#A-Shares</a><a class="hero-tag" href="https://listedfacts.com/?tag=Semiconductors" title="半导体">#Semiconductors</a><a class="hero-tag" href="https://listedfacts.com/?tag=Power%20%26%20Thermal" title="电源与热管理">#Power &amp; Thermal</a><a class="hero-tag" href="https://listedfacts.com/?tag=M%26A%20%26%20Events" title="并购与事件">#M&amp;A &amp; Events</a></div>
       <div class="meta-bar">
         <span>Market Cap (2026-12-29): <strong>31.26 亿元人民币</strong></span>
         <span>Price: <strong>8.73 RMB</strong></span>

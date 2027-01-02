@@ -238,17 +238,26 @@
     .ann-list a { color:var(--ink); text-decoration:none; }
     .ann-list a:hover { color:var(--accent); text-decoration:underline; }
     .disclaimer { margin-top:34px; padding:18px 20px; background:#f1f5f9; border-radius:12px; font-size:12.5px; color:var(--muted); }
-    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; gap:8px; }
+    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    .breadcrumb-left { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
     .breadcrumb a { color:#0b1324; text-decoration:none; font-weight:800; display:inline-flex; align-items:center; gap:7px; letter-spacing:-0.02em; }
     .breadcrumb a em { font-style:normal; color:#059669; font-weight:700; }
     .breadcrumb a:hover { opacity:.85; }
+    .nav-search-link { display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:600; color:#1d4ed8 !important; background:#eff6ff; border:1px solid #bfdbfe; padding:4px 11px; border-radius:999px; }
+    .nav-search-link:hover { background:#dbeafe; opacity:1 !important; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:14px; }
+    .hero-tag { display:inline-block; font-size:11.5px; font-weight:600; color:#e2e8f0; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.22); padding:3px 10px; border-radius:999px; text-decoration:none; transition:.15s; }
+    .hero-tag:hover { background:rgba(255,255,255,.24); color:#fff; }
     body.lang-en .zh-p, body.lang-en .zh-title, body.lang-en .pos-zh, body.lang-en .qa-q-zh { display:none; }
     body.lang-zh .en-p, body.lang-zh .pos-en { display:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <span>01729.HK · 汇聚科技</span></nav>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <div class="breadcrumb-left"><a href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <span>01729.HK · 汇聚科技</span></div>
+      <a class="nav-search-link" href="https://listedfacts.com/?focus=search">🔍 Search / 搜索全站</a>
+    </nav>
     <header class="hero">
       <div class="hero-top">
         <div>
@@ -264,6 +273,7 @@
       </div>
       <p class="pos-en" lang="en">TIME Interconnect Technology Limited (HKEX: 01729.HK) is a Hong Kong-listed interconnect and JDM/ODM server manufacturing platform controlled by Luxshare Precision Industry (002475.SZ; 61.85% as of June 30, 2026) and added to the Hang Seng TECH Index effective December 7, 2026. In H1 2026, revenue reached HKD 10,066.1 million (+107.4% YoY, including DJC Group copper-wire consolidation) and profit reached HKD 827.8 million (+163.9% YoY). Cable assembly generated 60.0% of reportable segment profit (led by HKD 1,156.3M data-center optical fiber assemblies), while full acquisition of Leoni LCS in July 2026 underpins its disclosed 800V DC liquid-cooled power cable roadmap.</p>
       <p class="pos-zh" lang="zh-Hans">汇聚科技（01729.HK）是立讯精密（002475.SZ，截至2026-06-30持股61.85%）控股的港股主板互连与服务器制造平台，2026年12月7日起正式纳入恒生科技指数成份股。2026H1收益100.66亿港元（+107.4%，含德晋昌铜线并表）、期内溢利8.28亿港元（+163.9%）；电线组件贡献60.0%分部利润（其中数据中心MPO光纤11.56亿港元，+22.8%），2026年7月全资收购Time Singapore / Leoni LCS后披露切入AI数据中心800V直流液冷电力电缆。</p>
+      <div class="hero-tags" aria-label="Article tags"><a class="hero-tag" href="https://listedfacts.com/?tag=HKEX" title="港股">#HKEX</a><a class="hero-tag" href="https://listedfacts.com/?tag=AI%20Infrastructure" title="AI 基建">#AI Infrastructure</a><a class="hero-tag" href="https://listedfacts.com/?tag=Power%20%26%20Thermal" title="电源与热管理">#Power &amp; Thermal</a><a class="hero-tag" href="https://listedfacts.com/?tag=M%26A%20%26%20Events" title="并购与事件">#M&amp;A &amp; Events</a></div>
       <div class="meta-bar">
         <span>Market Cap (2026-12-18): <strong>210.24 亿港元</strong></span>
         <span>Price: <strong>9.385 HKD</strong></span>

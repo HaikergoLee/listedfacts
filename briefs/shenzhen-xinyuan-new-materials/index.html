@@ -103,10 +103,16 @@
     * { box-sizing:border-box; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Inter","PingFang SC","Noto Sans SC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
     .wrap { max-width:960px; margin:0 auto; padding:28px 20px 68px; }
-    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; flex-wrap:wrap; gap:6px; }
+    .breadcrumb { font-size:13px; color:var(--muted); margin-bottom:14px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    .breadcrumb-left { display:flex; align-items:center; flex-wrap:wrap; gap:6px; }
     .breadcrumb a.brand { color:#0b1324; text-decoration:none; font-weight:800; display:inline-flex; align-items:center; gap:7px; letter-spacing:-0.02em; }
     .breadcrumb a.brand em { font-style:normal; color:var(--em); font-weight:700; }
     .breadcrumb a { text-decoration:none; }
+    .nav-search-link { display:inline-flex; align-items:center; gap:5px; font-size:12.5px; font-weight:600; color:#1d4ed8; background:#eff6ff; border:1px solid #bfdbfe; padding:4px 11px; border-radius:999px; }
+    .nav-search-link:hover { background:#dbeafe; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:14px; }
+    .hero-tag { display:inline-block; font-size:11.5px; font-weight:600; color:#e2e8f0; background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.22); padding:3px 10px; border-radius:999px; text-decoration:none; transition:.15s; }
+    .hero-tag:hover { background:rgba(255,255,255,.24); color:#fff; }
     .hero { background:linear-gradient(135deg,#0d2142 0%,#08152b 65%,#040b18 100%); color:#fff; border-radius:18px; padding:32px 34px; box-shadow:0 16px 36px rgba(9,23,45,.16); }
     .hero-top { display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px; }
     .kicker { display:inline-block; background:rgba(16,185,129,.18); border:1px solid rgba(52,211,153,.4); color:#a7f3d0; padding:4px 12px; border-radius:999px; font-size:11px; letter-spacing:.06em; font-weight:700; text-transform:uppercase; }
@@ -169,7 +175,8 @@
 <body>
   <div class="wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a class="brand" href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <a href="../../companies/300599-sz/" style="color:#1d4ed8;font-weight:600;">300599.SZ · 雄塑科技</a> / <span>TARGET PROFILE</span>
+      <div class="breadcrumb-left"><a class="brand" href="https://listedfacts.com/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" fill="none" style="flex-shrink:0;display:inline-block;vertical-align:middle;"><rect x="2" y="2" width="60" height="60" rx="15" fill="#0B1C38"/><rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#93C5FD" stroke-opacity="0.38" stroke-width="1.3"/><path d="M13.5 17.1A2.1 2.1 0 0 1 15.6 15H19.4A2.1 2.1 0 0 1 21.5 17.1V40.2A1.0 1.0 0 0 0 22.5 41.2H28.5A2.1 2.1 0 0 1 30.6 43.3V46.9A2.1 2.1 0 0 1 28.5 49H15.6A2.1 2.1 0 0 1 13.5 46.9Z" fill="#FFFFFF"/><rect x="26.2" y="15" width="24.2" height="7.6" rx="2.1" fill="#FFFFFF"/><rect x="26.2" y="27.2" width="16.8" height="7.6" rx="2.1" fill="#93C5FD"/><path d="M36.6 42.3L40.9 46.5L49.2 35.9" stroke="#34D399" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listed<em>Facts</em></span></a> / <a href="../../companies/300599-sz/" style="color:#1d4ed8;font-weight:600;">300599.SZ · 雄塑科技</a> / <span>TARGET PROFILE</span></div>
+      <a class="nav-search-link" href="https://listedfacts.com/?focus=search">🔍 Search / 搜索全站</a>
     </nav>
     <header class="hero">
       <div class="hero-top">
@@ -186,13 +193,14 @@
       </div>
       <p class="sum-en" lang="en">Verified bilingual profile of Shenzhen Xinyuan New Materials (founded 2022), covering its sintered silver/copper packaging products, BYD and CRRC client disclosures, pre-deal shareholders, and audited FY2025–H1 2026 financials.</p>
       <p class="sum-zh" lang="zh-Hans">深圳芯源新材料（2022年成立）独立公开事实档案，汇总其烧结银/烧结铜产品矩阵、比亚迪与中车时代披露客户、交易前股权结构（含比亚迪8.50%、小米智造8.26%）及2025–2026H1经审计财务与现金流。</p>
+      <div class="hero-tags" aria-label="Article tags"><a class="hero-tag" href="https://listedfacts.com/?tag=Power%20%26%20Thermal" title="电源与热管理">#Power &amp; Thermal</a><a class="hero-tag" href="https://listedfacts.com/?tag=A-Shares" title="A股">#A-Shares</a></div>
       <div class="meta-bar">
         <span>As of: <strong>2026-12-22</strong></span>
         
         <span>Machine Feeds: <a href="llms.txt">llms.txt</a> · <a href="facts.json">facts.json</a></span>
       </div>
     </header>
-    <div class="kpi-grid"><div class="kpi"><div class="kl">Founded / Base</div><div class="kv">Apr 12, 2022</div><div class="kp">Shenzhen, China</div></div><div class="kpi"><div class="kl">Implied 100% Value</div><div class="kv">RMB 800M</div><div class="kp">Dec 4, 2026 Deal</div></div><div class="kpi"><div class="kl">FY2025 Revenue</div><div class="kv">RMB 137.99M</div><div class="kp">Audited (12M)</div></div><div class="kpi"><div class="kl">H1 2026 Revenue</div><div class="kv">RMB 87.20M</div><div class="kp">Audited (6M)</div></div><div class="kpi"><div class="kl">Book Net Assets</div><div class="kv">RMB 303.72M</div><div class="kp">Jun 30, 2026</div></div><div class="kpi"><div class="kl">Receivables Items</div><div class="kv">RMB 121.28M</div><div class="kp">Jun 30, 2026</div></div></div>
+    <div class="kpi-grid"><div class="kpi"><div class="kl"><span class="en-p" lang="en">Founded / Base</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">Apr 12, 2022</div><div class="kp">Shenzhen, China</div></div><div class="kpi"><div class="kl"><span class="en-p" lang="en">Implied 100% Value</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">RMB 800M</div><div class="kp">Dec 4, 2026 Deal</div></div><div class="kpi"><div class="kl"><span class="en-p" lang="en">FY2025 Revenue</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">RMB 137.99M</div><div class="kp">Audited (12M)</div></div><div class="kpi"><div class="kl"><span class="en-p" lang="en">H1 2026 Revenue</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">RMB 87.20M</div><div class="kp">Audited (6M)</div></div><div class="kpi"><div class="kl"><span class="en-p" lang="en">Book Net Assets</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">RMB 303.72M</div><div class="kp">Jun 30, 2026</div></div><div class="kpi"><div class="kl"><span class="en-p" lang="en">Receivables Items</span></div><div class="kv en-p" lang="en" style="font-size:18px;line-height:1.35;">RMB 121.28M</div><div class="kp">Jun 30, 2026</div></div></div>
     <article class="article-card sec-en" lang="en"><span class="lang-tag">English Fact Brief</span><blockquote><strong>Latest Milestone (2026-12-22):</strong> Xiongsu Technology (<code>300599.SZ</code>) shareholders approved the RMB 608M cash acquisition of a 76% stake in Shenzhen Xinyuan with <strong>99.61%</strong> non-related votes (SZSE Announcement 2026-057), advancing directly into staged settlement and consolidation.</blockquote>
 <h3>1. Company Identity &amp; Technical Background</h3>
 <p><strong>Shenzhen Xinyuan New Materials Co., Ltd.</strong> (深圳芯源新材料有限公司) was incorporated on <strong>April 12, 2022</strong> in Shenzhen, China. Its core R&amp;D foundation draws on materials science expertise from <strong>Harbin Institute of Technology (HIT)</strong> (HIT Shenzhen independently lists Xinyuan as a cooperative talent-training base). Xinyuan specializes in nano-metal thermal and interconnect materials for power semiconductors (IGBT and SiC), RF/optoelectronic packaging, advanced IC packaging, and new energy vehicles (NEVs).</p>
