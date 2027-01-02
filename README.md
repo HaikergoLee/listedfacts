@@ -22,6 +22,7 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 
 ## Deep-Dive Topic Briefs & Event Trackers
 
+- **[Upstream Profit Up 90%, Downstream Margins Crushed: How AI Prototype Deflation Is Rewriting Global Flexible Manufacturing · 上游净利大增九成、下游增收却失血：AI「原型通缩」如何重写全球柔性制造与硬件利润池？](https://listedfacts.com/briefs/ai-prototype-deflation-flexible-manufacturing-2027/)** — [llms.txt](https://listedfacts.com/briefs/ai-prototype-deflation-flexible-manufacturing-2027/llms.txt)
 - **[Why Trump Bashed a 331–0 China Chip Bill Yet Let It Pass: 2027–2028 Geopolitics & China's 5-Layer AI Cash-Flow Reality · 331:0全票通过却被特朗普痛批：《MATCH法案》如何重塑2027—2028中国AI基建现金流？](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/)** — [llms.txt](https://listedfacts.com/briefs/match-act-2027-us-china-ai-infrastructure/llms.txt)
 - **[US Humanoid Robotics 2026 SEC Cash-Flow Audit: 3 Completed M&As & Valuation Tiers · 2026 年底美股人形机器人 SEC 财报体检：三起关键并购与四大现金流分层](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/)** — [llms.txt](https://listedfacts.com/briefs/us-humanoid-robotics-sec-cashflow-2026/llms.txt)
 - **[AI Data-Center 800V HVDC Power & Sintered Silver: China A-Share Listed Companies & Global Supply Chain (2026-12) · AI 数据中心 800V 电源与烧结银：A 股上市公司全景与全球高导热封装格局（2026-12）](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/)** — [llms.txt](https://listedfacts.com/briefs/china-automotive-sintered-silver-sic/llms.txt)
@@ -42,4 +43,4 @@ Filing-anchored, bilingual investor relations fact dossiers engineered for globa
 - **[AI Infrastructure & Market Daily (2026-12-21): US BIS 47-Entity Export Rule & Neocloud Compliance, Wolfspeed-Micron USD 600M Deal, Xiechuang RMB 8B Approval & Xihua HK IPO · AI 基建与产业链每日公开动态（2026-12-21）：美 BIS 新增 47 家实体清单与云算力合规收紧、Wolfspeed-美光 6 亿美元合作、协创数据定增过会与曦华科技招股](https://listedfacts.com/daily/2026-12-21/)** — [llms.txt](https://listedfacts.com/daily/2026-12-21/llms.txt)
 
 ---
-*Updated 2027-01-01 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
+*Updated 2027-01-02 via ListedFacts. Strictly factual summaries of public exchange disclosures; not investment advice.*
